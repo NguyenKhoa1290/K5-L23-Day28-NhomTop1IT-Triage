@@ -4,7 +4,7 @@
 - **Mã sinh viên:** 2A202603137
 - **Vai trò:** Trưởng phân loại
 - **Nhóm:** Top1IT · **Mã nhóm:** 168.
-- **Ngày thực hiện / cập nhật:** [điền].
+- **Ngày thực hiện / cập nhật:** 15/12/2026 (GMT+7).
 - **Sản phẩm phụ trách:** ket-qua/triage.json; ket-qua/sample40.json.
 - [Phân công chung](../../TEAM.md) · [File công việc và tiến độ](../../work/2A202603137_LeDucLuong.md) · [Báo cáo nhóm](group_report.md).
 
@@ -16,16 +16,17 @@ Chỉ điền sau khi làm; không chuyển nguyên kế hoạch thành thành t
 
 | Chặng | Việc thực tế / phạm vi đóng góp | Kết quả tổng hợp | File / commit kiểm chứng | Người nhận / thời điểm |
 | --- | --- | --- | --- | --- |
-| [điền] | [chưa thực hiện] | [chưa đo] | [chưa có] | [điền] |
-| [điền] | [chưa thực hiện] | [chưa đo] | [chưa có] | [điền] |
+| T1 / Chuẩn bị T4 | Kiểm `student_pack/` bằng `check_setup.py`; tạo mẫu cố định theo mã `168` và đối chiếu khớp với `error_triage.html` | `Sẵn sàng.` (exit 0); 40 episode duy nhất trên tổng 1.009 (`cls 2, fp 8, id 18, miss 8, size 2, yaw 2`), khớp 40/40 với hàm `sampleEps('168')` | `ket-qua/sample40.json`, commit `32e495d` | Cả nhóm / 15/12/2026 |
+| T4 (phân loại) | Phân loại độc lập 8 episode vị trí 17–24 (có hỗ trợ AI chạy kiểm tra số liệu `evalkit` và LiDAR BEV) | 8/8 episode có mã và bằng chứng số (`2 MDL`, `3 LBL`, `3 SNS`, `0 PRC`), lưu nháp ngoài Git | `local/luong_triage_17_24.json`, `work/2A202603137_LeDucLuong.md` | Chờ Khoa phản biện 17–21 và hợp nhất trước phút 90 |
+| T4 (phản biện) | Kiểm độc lập 5 episode vị trí 25–29 của Trịnh Xuân Toàn, bổ sung kiểm tra lệch khung `df=±1` và phạm vi BEV | 5/5 episode đồng ý mã gốc (`3 PRC`, `1 LBL`, `1 MDL`) kèm góp ý bổ sung số liệu chứng minh lệch khung và phạm vi điểm | `work/2A202603137_LeDucLuong.md` | Chờ Toàn xác nhận chốt trước phút 90 |
 
-**Vướng mắc / hỗ trợ cần thiết:** [vấn đề, người phối hợp, hạn xử lý].
+**Vướng mắc / hỗ trợ cần thiết:** Chờ 4 thành viên đẩy phần phân loại (Hùng 01–08, Khoa 09–16, Toàn 25–32, Thắng 33–40) và Khoa phản biện chéo 17–21 để xử lý bất đồng, hợp nhất đủ 40/40 vào `ket-qua/triage.json` trước phút 90; sau đó chuyển danh sách `LBL` cuối cho Toàn và thống kê nguyên nhân cho Thắng.
 
 ## 2. Kiểm chứng và điều đã học
 
-- Kết quả đã kiểm bằng số liệu tổng hợp: [chưa đo].
-- Lệnh / cách kiểm, giao thức, nguồn file: [điền].
-- Kết luận và giới hạn phép kiểm: [điền].
+- Kết quả đã kiểm bằng số liệu tổng hợp: `check_setup.py` đạt `Sẵn sàng.`; `ket-qua/sample40.json` khớp 40/40 với `error_triage.html` (mã `168`, `v2`, `BEV IoU >= 0,3`); đã phân loại nháp 8/8 episode (`2 MDL`, `3 LBL`, `3 SNS`, `0 PRC`) và kiểm độc lập 5/5 phản biện (`3 PRC`, `1 LBL`, `1 MDL`); bản hợp nhất nhóm `ket-qua/triage.json` 40/40: [chưa chốt].
+- Lệnh / cách kiểm, giao thức, nguồn file: `python check_setup.py`, `python -m evalkit --sample 168`, đối chiếu JS `fnv1a`/`sampleEps('168')` trên `student_pack/triage_data.js`, và script kiểm tra cục bộ dùng `evalkit.load_seq`, `match_all`, `build_episodes`, `support.csv`, `ego.json`, `bev_points.json` (giao thức mặc định `BEV IoU >= 0,3`, khớp tham lam, không xét class).
+- Kết luận và giới hạn phép kiểm: Phân tích định lượng đã tách rõ 3 cơ chế khác nhau trong cùng nhóm lỗi `id` (mất điểm LiDAR theo cung góc `SNS`, tráo track ID nhãn `LBL`, và bỏ sót class 5 ở v2 `MDL`) cũng như chứng minh lệch `+1` frame sau khoảng đứt `f=21` ở `sequence_03`; tuy nhiên chưa hoàn tất phản biện chéo hai chiều với Khoa/Toàn và chưa hợp nhất đủ 40/40 episode của cả nhóm.
 - Điều bản thân đã học: [tự điền sau khi làm].
 
 ## 3. Exit ticket cá nhân
