@@ -26,7 +26,7 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 
 ## 2. Phân loại 8 episode — phút 45–90
 
-- [ ] Nhận episode thứ tự **25–32** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168 (đã đối chiếu trước bằng `evalkit` mã `168` trong lúc chờ Lượng đẩy `ket-qua/sample40.json`).
+- [x] Nhận episode thứ tự **25–32** từ cùng bản `ket-qua/sample40.json` đã chốt theo mã 168 (đã đối chiếu khớp 100% với bản Lượng vừa đẩy trên `main`).
 - [x] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode (lưu tạm tại `local/toan_triage_25_32.json`).
 - [ ] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng.
 - [ ] Xuất phần triage, bàn giao cho Lượng trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
@@ -67,10 +67,10 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 3/17 mục = 17.6%. Đã giải nén `student_pack.zip` kiểm `Sẵn sàng.`, hoàn thành phân loại 8/8 episode (lưu tạm ở `local/toan_triage_25_32.json`) và kiểm độc lập 5/5 episode phản biện chéo bằng `evalkit`.
+**Tiến độ checklist:** 4/17 mục = 23.5%. Đã giải nén `student_pack.zip` kiểm `Sẵn sàng.`, đối chiếu khớp `ket-qua/sample40.json` (mã `168`), hoàn thành phân loại 8/8 episode (lưu tạm ở `local/toan_triage_25_32.json`) và kiểm độc lập 5/5 episode phản biện chéo bằng `evalkit`.
 
 **Phân loại:** 8/8 (bản nháp tại `local/toan_triage_25_32.json`) · **Phản biện:** 5/5 (đã kiểm số liệu, chờ trao đổi Thắng & Lượng) · **Bàn giao gần nhất:** [chưa bàn giao].
 
-**Vướng mắc hiện tại:** `ket-qua/sample40.json` và danh sách ứng viên `LBL` từ Lượng chưa được chốt trên repo nên chưa thể hoàn thiện `ket-qua/fixes.csv` (T5). Ghi thêm vấn đề của phần việc mình tại đây: [chưa có].
+**Vướng mắc hiện tại:** Lượng đã chốt `ket-qua/sample40.json`, nhưng chưa có `ket-qua/triage.json` và danh sách ứng viên `LBL` để chốt `ket-qua/fixes.csv` (T5). Ghi thêm vấn đề của phần việc mình tại đây: [chưa có].
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
