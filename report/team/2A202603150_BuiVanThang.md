@@ -47,3 +47,5 @@ Theo [mẫu của đề](../../templates/exit_ticket.md); mỗi người tự tr
 ## Cập nhật đầu vào sau pull
 
 Đã nhận phản biện Toàn 33–37 và tiếp nhận Lượng 33–40 (#40 giữ SNS kèm yếu tố chồng lấn), nguồn commit 3c32024/7a6436d. Toàn bỏ thao tác xóa vùng nghi SNS, bản fixes mới còn 29 thao tác (10 delete_label, 10 merge, 4 split, 5 set_class), nguồn 7498139. Các con số 30 thao tác ở phần ghi nhận trước đó là trạng thái lịch sử đã được thay thế; báo cáo nhóm/PDF hiện dùng 29. Đã dùng phương án Rework mô hình/nhãn/đồng bộ, Hold nguyên nhân vật lý cảm biến và trọng số từ bàn giao Khoa 6245656. Chưa có triage 40/40 hoặc bằng chứng đã nộp.
+
+Đã tiếp nhận kiểm độc lập bản fixes mới của Khoa (cde4e40): 29/29 hợp lệ, 0 lỗi. Đã xử lý góp ý PDF e98d70e: cập nhật trạng thái tiếp nhận T4, phân biệt Hold phát hành với Rework phần lỗi, thống nhất báo cáo/quyết định/slide. Báo cáo nhóm được rút gọn và kiểm bản dàn A4 đúng 1 trang (Arial 9pt, bảng 8,2pt, lề ngang 30pt/dọc 24pt); bản kiểm giữ trong local/group_report_preview.pdf. PDF trình bày vẫn đúng 5 trang, kiểm lại trực quan không tràn/chồng chữ.

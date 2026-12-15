@@ -28,6 +28,8 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 - [x] Xuất PDF nháp 5 trang tại ket-qua/present.pdf; render và kiểm trực quan cả 5 trang, chưa thay trạng thái bản cuối.
 - [x] Viết 3 phát hiện có số, khuyến nghị và bảng quyết định đề xuất; giữ rõ phần chờ triage 40/40/đồng thuận nhóm.
 
+- [x] Rút gọn báo cáo nhóm, kiểm bản dàn A4 đạt 1 trang; cập nhật góp ý Khoa về 29/29 fixes và phạm vi Hold/Rework trên báo cáo, quyết định, PDF.
+
 ## 2. Phân loại 8 episode — phút 45–90
 
 - [x] Nhận episode thứ tự **33–40** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
@@ -71,12 +73,12 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 11/20 mục = 55.0%. Có PDF nháp, trọng số, 3 phát hiện và quyết định theo bàn giao Khoa; phần 33–40 đã được tiếp nhận. Các mục chốt T4 cả nhóm/nộp bài vẫn chưa tick.
+**Tiến độ checklist:** 12/21 mục = 57.1%. Đã kiểm báo cáo dàn A4 1 trang, PDF nháp 5 trang và cập nhật góp ý Khoa; chờ triage cuối, phản biện Hùng và bước tự nộp/trình bày.
 
-**Phân loại:** 8/8 (đã bàn giao JSON tại [2A202603150_triage.md](2A202603150_triage.md), trùng `5/5` đề xuất của Toàn cho `33–37`, chờ Toàn/Lượng xác nhận chốt) · **Phản biện:** 5/5 (đã kiểm độc lập `01–05`, đồng ý `5/5` mã nháp Hùng, chờ Hùng/Lượng chốt) · **Bàn giao gần nhất:** Lượng & Toàn / [2A202603150_triage.md](2A202603150_triage.md) (`33–40` + phản biện `01–05`); nhóm / bản khung T6 ([group_report.md](../report/team/group_report.md), [decision.md](../ket-qua/decision.md), [present_plan_168.md](present_plan_168.md)) / 15/12/2026 (GMT+7).
+**Phân loại:** 8/8 (đã bàn giao JSON tại [2A202603150_triage.md](2A202603150_triage.md), trùng `5/5` đề xuất của Toàn cho `33–37`, Toàn chốt 33–37, Lượng tiếp nhận 33–40 tại 7a6436d) · **Phản biện:** 5/5 (đã kiểm độc lập `01–05`, đồng ý `5/5` mã nháp Hùng, chờ Hùng/Lượng chốt) · **Bàn giao gần nhất:** Lượng & Toàn / [2A202603150_triage.md](2A202603150_triage.md) (`33–40` + phản biện `01–05`); nhóm / bản khung T6 ([group_report.md](../report/team/group_report.md), [decision.md](../ket-qua/decision.md), [present_plan_168.md](present_plan_168.md)) / 15/12/2026 (GMT+7).
 
-**Cập nhật tiếp nhận:** Toàn đã chốt 33–37 (3c32024); Lượng tiếp nhận đủ 33–40 và xác nhận #40 SNS, giữ ghi chú f23 có 21 điểm (7a6436d). Khoa bàn giao phương án Rework mô hình/nhãn/đồng bộ, Hold nguyên nhân vật lý cảm biến và trọng số 4–5=2, 1–3=1 (6245656).
+**Cập nhật tiếp nhận:** Toàn đã chốt 33–37 (3c32024); Lượng tiếp nhận đủ 33–40 và xác nhận #40 SNS, giữ ghi chú f23 có 21 điểm (7a6436d). Khoa bàn giao phương án Hold phát hành kèm Rework mô hình/nhãn/đồng bộ, Hold nguyên nhân vật lý cảm biến và trọng số 4–5=2, 1–3=1 (6245656).
 
-**Vướng mắc hiện tại:** Lượng chờ Hùng 01–08 để hợp nhất đủ 40/40; Hùng/Lượng chưa chốt đủ phản biện của Thắng. Toàn đổi fixes còn 29 thao tác (bỏ xóa vùng nghi SNS), Khoa cần kiểm lại bản mới. T6 có PDF nháp, dùng quyết định và trọng số theo bàn giao Khoa, còn chờ thống kê T4 cuối để xuất bản chốt. Chưa có bằng chứng trình bày/gửi exit ticket/LMS.
+**Vướng mắc hiện tại:** Lượng chờ Hùng 01–08 để hợp nhất đủ 40/40; Hùng/Lượng chưa chốt đủ phản biện của Thắng. Toàn đổi fixes còn 29 thao tác (bỏ xóa vùng nghi SNS), Khoa đã kiểm lại bản 29/29 hợp lệ, 0 lỗi (cde4e40). T6 có PDF nháp, dùng quyết định và trọng số theo bàn giao Khoa, còn chờ thống kê T4 cuối để xuất bản chốt. Chưa có bằng chứng trình bày/gửi exit ticket/LMS.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.

@@ -10,7 +10,7 @@ Bản chuẩn bị có hỗ trợ AI, chưa xác nhận đã tập nói, đượ
 | 2 | 1:00–2:00 | Hùng | Recall giảm 3,59 điểm, precision giảm 0,97 điểm; IDSW tăng 45, Frag tăng 18. |
 | 3 | 2:00–3:15 | Hùng / Thắng | Class 5 mất 210/245 TP; trọng số 1–3=1, 4–5=2 làm mức giảm thành 5,42 điểm. Nêu lý do còn chờ nhóm xác nhận. |
 | 4 | 3:15–4:45 | Lượng / Toàn | Chỉ báo phần triage đã có; 29 thao tác sửa, căn cứ và giới hạn schema. Không đọc số cả nhóm khi chưa có bản hợp nhất. |
-| 5 | 4:45–6:00 | Thắng | Đề xuất Rework, căn cứ PRC theo đối chiếu lệch frame; điều kiện đo lại, ai tiếp nhận và điểm còn chờ. |
+| 5 | 4:45–6:00 | Thắng | Hold phát hành kèm Rework phần lỗi, căn cứ PRC theo đối chiếu lệch frame; điều kiện đo lại, ai tiếp nhận và điểm còn chờ. |
 
 ## Chất vấn 2 phút: căn cứ cần nắm
 
