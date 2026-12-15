@@ -21,7 +21,7 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 - [x] Đã xác nhận mã 168, kiểm student_pack đạt và chuyển nhóm khỏi quy trình gán VF; minh chứng tại student_pack_review.md. Việc chuẩn bị có hỗ trợ AI.
 - [x] T1: nhóm trưởng chốt Top1IT, mã 168, giữ phân công hiện tại và bắt đầu lúc 11:07:39 ngày 15/12/2026 (GMT+7); TEAM.md đã cập nhật, thiết lập đạt.
 - [ ] Cả buổi: theo dõi bàn giao của Hùng → Lượng → Toàn → Thắng; ghi vướng mắc và bảo đảm mỗi người dùng cùng bản mẫu 168.
-- [ ] T4 · trước phút 90: kiểm Lượng hợp nhất đúng 40 episode, đúng mẫu, bằng chứng có số 40/40; đủ nhật ký ít nhất 5 phản biện/người và các bất đồng đã được xử lý.
+- [x] T4: nhận bản hợp nhất 959a436, kiểm đúng 40/40 ID theo mẫu/thứ tự, evidence số 40/40 và mã hợp lệ; nhật ký phản biện 5/người đã có trên Git. Giữ LBL tạm, giới hạn SNS/PRC và chưa xác nhận đã gửi coach.
 - [x] T5: đã kiểm bản 30 và nêu góp ý; Toàn xử lý ở 7498139, Khoa kiểm lại **29/29 hợp lệ, 0 lỗi**, đã bỏ xóa L1488 nghi SNS; [kết quả kiểm hiện hành](2A202603168_fixes_review.md). Bản 29 sẵn cho bước chuẩn bị nộp, chưa ghi đã nộp. Quyền coach/phần nộp do người dùng tự thực hiện.
 - [ ] T5 · phần người dùng tự nộp: kiểm/chốt commit fixes.csv và tag fixes-d28 theo SUBMISSION.md. AI chỉ chuẩn bị/kiểm hồ sơ và push commit tiến độ; không tự đánh dấu đã nộp.
 - [ ] T6: kiểm đủ T1–T6, 5 báo cáo cá nhân và PDF, push hồ sơ đã kiểm; tag nop-d28 và gửi bài do người dùng tự thực hiện.
@@ -33,7 +33,7 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 - [x] Ghi mã tạm và phép đo phân biệt cho trường hợp chưa chắc chắn; bàn giao ghi chú cho Lượng qua [phần triage của Khoa](2A202603168_triage.md), không tự nhận đã được reviewer chốt.
 - [x] Xuất phần triage 09–16 và bàn giao cho Lượng qua [mảng JSON cùng evidence](2A202603168_triage.md); có 8/8 mã và bằng chứng số.
 - [x] Nhận phản biện 09–13 của Hùng (b6d8644), đối chiếu và chấp nhận 5/5 mã; giữ LBL tạm ở vị trí 13 và yêu cầu chưa sửa class. Đã ghi phản hồi cho Lượng trong phần bàn giao.
-- [ ] Kiểm bản hợp nhất cuối của Lượng giữ đúng 8 ID/evidence của Khoa, ghi chú mã tạm và phản biện đã thống nhất.
+- [x] Kiểm bản hợp nhất 959a436: 8/8 ID, mã và toàn bộ evidence của Khoa được giữ nguyên, ca LBL tạm có phép đo tiếp theo; phản biện 17–21 đã chốt với Lượng.
 
 Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo episode lưu trong hồ sơ triage được phép; file báo cáo cá nhân chỉ dùng số tổng hợp.
 
@@ -72,11 +72,11 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 15/22 mục = 68.2%. Các mục người dùng tự nộp được giữ nguyên chưa tick, không thuộc hành động AI tự thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 17/22 mục = 77.3%. Các mục người dùng tự nộp được giữ nguyên chưa tick, không thuộc hành động AI tự thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
 **Phân loại:** 8/8 có mã/bằng chứng số, đã tiếp nhận 5 phản biện của Hùng; 1 LBL giữ mã tạm · **Phản biện:** 5/5 đã chốt với Lượng (2554966) · **Bàn giao:** [triage và phản biện Khoa](2A202603168_triage.md).
 
-**Trạng thái hiện tại:** đã nhận/chấp nhận 5 phản biện của Hùng; chờ phần còn lại để Lượng hợp nhất đủ 40/40, bản fixes 29 đã xử lý góp ý và kiểm đạt; còn chờ hồ sơ cuối của Thắng. Đã kiểm độc lập metrics/slices hiện có: 10 dòng sequence, 40 ô recall theo lát và số có trọng số khớp; [bảng kiểm điều phối](2A202603168_coordinator_audit.md). Tiếp tục pull main để kiểm bàn giao mới.
+**Trạng thái hiện tại:** T4 đã kiểm đạt 40/40 (17 MDL, 10 LBL, 8 SNS, 5 PRC), fixes 29/29 đã kiểm. Chờ Thắng thay số nháp bằng thống kê cuối và xuất lại báo cáo/PDF để kiểm T6; người dùng tự nộp.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
 
@@ -104,3 +104,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 - Kiểm de9c600: Hùng đã ghi gửi 8/8 nhưng chưa có JSON di động trên Git; Khoa chuẩn hóa [bản hỗ trợ 01–08](2A202603168_support_01_08.md) từ mã Hùng/phản biện Thắng và đo độc lập bổ sung để Lượng tiếp nhận, không giả bản xuất trình duyệt Hùng.
 
 - Đã kiểm lại PDF 5 trang sau 03c4908: xử lý đầy đủ góp ý 29 thao tác, phạm vi Hold/Rework và giới hạn PRC; bố cục đạt. Chưa tick hồ sơ cuối vì thiếu triage.json 40/40.
+
+- Nhận 959a436: đã kiểm 40/40 mẫu đúng thứ tự, 40 evidence có số; 8/8 phần Khoa giữ nguyên cả mã/evidence. Tỉ lệ mẫu: MDL 42,5%, LBL 25%, SNS 20%, PRC 12,5%; không phân rã suy giảm recall từ các tỉ lệ này.

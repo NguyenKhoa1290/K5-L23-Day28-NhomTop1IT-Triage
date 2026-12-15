@@ -47,3 +47,5 @@ Khoa rà nội dung dưới đây và tự gửi theo kênh lớp; chưa ghi nh�
 Đã kiểm bản fixes 30 thao tác của Toàn: checker giao diện báo 30/30 hợp lệ, 0 lỗi; tác động dự kiến xóa 60 hộp và sửa class ở 6 frame. Phát hiện một thao tác xóa 8 hộp còn có dấu hiệu mất điểm theo vùng, đã [bàn giao góp ý kiểm sửa nhãn](../../work/2A202603168_fixes_review.md); chưa coi bản này là đã chốt hoặc có cải thiện chất lượng được coach xác nhận.
 
 Toàn đã tiếp nhận góp ý ở commit 7498139 và bỏ thao tác xóa còn nghi cảm biến. Kiểm bản mới đạt **29/29 thao tác hợp lệ, 0 lỗi**; tác động dự kiến còn xóa 52 hộp và sửa class ở 6 frame, giữ nguyên ID tách. Bản kiểm hiện hành đã bàn giao để người dùng chuẩn bị nộp; chưa có điểm chất lượng nhãn của coach.
+
+Đã kiểm bản triage nhóm 959a436 đủ 40/40 ID duy nhất đúng thứ tự mẫu, mã hợp lệ và bằng chứng số 40/40. Bản nhóm giữ nguyên 8 ID/mã/evidence của Khoa và ghi chú LBL tạm; phân bố toàn mẫu là 17 MDL, 10 LBL, 8 SNS, 5 PRC. Các tỉ lệ chỉ mô tả mẫu ưu tiên lỗi v2, chưa phân rã suy giảm recall. Đã bàn giao thống kê cuối để Thắng cập nhật hồ sơ T6.
