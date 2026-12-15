@@ -51,11 +51,11 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
-| 09 | 04-id-P20227-39 | [chưa kiểm] | [chưa có] | [ ] |
-| 10 | 02-yaw-L1142-6 | [chưa kiểm] | [chưa có] | [ ] |
-| 11 | 03-id-L1334-48 | [chưa kiểm] | [chưa có] | [ ] |
-| 12 | 04-id-L1183-25 | [chưa kiểm] | [chưa có] | [ ] |
-| 13 | 01-cls-L1116-0 | [chưa kiểm] | [chưa có] | [ ] |
+| 09 | 04-id-P20227-39 | Nháp: đồng ý MDL | Đo độc lập: P20227 theo nhãn 1361 (class 2, 6,7×2,4 m, chạy khoảng 22 m/frame) ở f36–38 với IoU 0,89–0,92, rồi ở f39 nhảy khoảng 22 m sang nhãn 1358 (class 1, 4,1×2,1 m, đứng gần 37 m), IoU 0,87; class và kích thước dự đoán đổi theo. Hai nhãn giữ vị trí ổn định, v1 không có episode id ở frame này. | [ ] |
+| 10 | 02-yaw-L1142-6 | Nháp: đồng ý MDL | Đo độc lập ở f6: yaw nhãn 186°; v1 dự đoán −171° (lệch khoảng 3°), v2 dự đoán 9° (lệch khoảng 177°); IoU 0,80, 37 điểm, 30,9 m. Yaw nhãn f4–7 ổn định (nhảy tối đa 8,7°). Cùng kiểu với 05-yaw-L1184-6 (class 4, v2 lật hướng). | [ ] |
+| 11 | 03-id-L1334-48 | Nháp: đồng ý SNS | Bổ sung: L1334 ở góc khoảng −96°, nằm trong cung mất điểm của seq03 f43–50 (10–16/17–21 hộp nhãn mỗi frame có 0 điểm, góc từ −176° đến −66°); 0 điểm ở f45–50, hồi 25 điểm ở f51; v1 cũng đổi ID ở f48. Cùng cơ chế với 03-id-L1329-51. | [ ] |
+| 12 | 04-id-L1183-25 | Nháp: đồng ý SNS | Bổ sung: L1183 (xe chạy 9,97 m/s) ở góc khoảng 99°, nằm trong cung mất điểm của seq04 f10–24 (8–28 hộp nhãn mỗi frame có 0 điểm, góc khoảng 11°–113°); 0 điểm ở f22–24, hồi 153 điểm ở f25; v1 cũng đổi ID ở f21 và f25. | [ ] |
+| 13 | 01-cls-L1116-0 | Nháp: đồng ý LBL (mã tạm) | Bổ sung tính nhất quán nhãn, không dựa vào dự đoán: L1116 có kích thước trung vị 4,19×1,80×1,46 m; trong toàn bộ dữ liệu, 17/222 hộp class 2 có l ≤ 4,8 m và h ≤ 1,6 m (tính cả các frame của chính L1116), so với 3.342/4.597 hộp class 1. Chiều cao class 2 ở phân vị 10 là 1,83 m. Ứng viên set_class 2→1 cho Toàn, vẫn chờ nguồn class chính thức. | [ ] |
 
 ## 4. Bàn giao và hoàn tất
 
