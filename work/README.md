@@ -75,3 +75,7 @@ Chỉ tick khi đã kiểm chứng. Xem [báo cáo nhóm](../report/team/group_r
 Bản fixes hiện hành là **29 thao tác** (7498139), Khoa đã kiểm lại; các con số 30 ở bản nháp/lịch sử cần được Thắng cập nhật trước khi xuất hồ sơ cuối.
 
 T4 đã kiểm đủ 40/40 tại 959a436; Thắng dùng thống kê cuối 17/10/8/5 để cập nhật báo cáo, quyết định và PDF. Không tiếp tục dùng số 32/40 hoặc phần mẫu riêng làm phân bố nhóm.
+
+## Bàn giao kiểm hồ sơ của Khoa
+
+Đã kiểm T6 8ca0fce: triage 40/40, fixes 29/29, báo cáo A4 một trang, PDF 5 trang và đủ 5 file cá nhân. Xem [bàn giao cuối và phần người dùng/thành viên tự làm](2A202603168_final_handoff.md). Phần AI của Khoa 19/19 hoàn thành; 3 mục tự nộp giữ chưa tick. Không xác nhận mọi phần tự đánh giá/exit ticket của nhóm đã được điền hoặc gửi.

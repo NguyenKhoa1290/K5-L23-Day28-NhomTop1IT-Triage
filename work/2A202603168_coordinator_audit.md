@@ -12,7 +12,7 @@ Nguồn: main đã pull tới commit 043e211 và các kết quả kiểm độc 
 | Phần Khoa | 8/8 triage có evidence số; 5/5 phản biện Lượng thống nhất | Đã push 2019d42; Lượng xác nhận tiếp nhận/chốt phản biện ở 2554966. Khoa đã chấp nhận phản biện 09–13 của Hùng (b6d8644), giữ LBL tạm |
 | Tổng thể T4 | 959a436 có triage.json đúng mẫu/thứ tự, 40 ID duy nhất và evidence số 40/40; giữ nguyên 8/8 phần Khoa, có nhật ký phản biện | Kiểm đạt; MDL 17, LBL 10 (có 1 tạm), SNS 8, PRC 5. Chưa xác nhận gửi coach |
 | T5 | Toàn đã bỏ dòng xóa nghi SNS ở 7498139; Khoa kiểm lại 29/29 hợp lệ, 0 lỗi, ID tách giữ đúng; đọc lại căn cứ | [Kiểm fixes hiện hành](2A202603168_fixes_review.md): đạt bước chuẩn bị; chưa nộp/tag và chưa có điểm khôi phục từ coach |
-| T6 | decision.md và present.pdf chưa có; báo cáo nhóm còn mẫu | Chờ Thắng, chưa chốt hồ sơ cuối |
+| T6 | 8ca0fce đã cập nhật thống kê 40/40 và fixes 29; Khoa kiểm số liệu/decision, render báo cáo A4 1 trang và xem đủ 5 trang PDF | Đạt phần kiểm/chuẩn bị; [bàn giao cuối](2A202603168_final_handoff.md) liệt kê phần cá nhân/nộp người dùng tự làm |
 
 ## Tiếp tục khi có cập nhật
 

@@ -49,3 +49,5 @@ Khoa rà nội dung dưới đây và tự gửi theo kênh lớp; chưa ghi nh�
 Toàn đã tiếp nhận góp ý ở commit 7498139 và bỏ thao tác xóa còn nghi cảm biến. Kiểm bản mới đạt **29/29 thao tác hợp lệ, 0 lỗi**; tác động dự kiến còn xóa 52 hộp và sửa class ở 6 frame, giữ nguyên ID tách. Bản kiểm hiện hành đã bàn giao để người dùng chuẩn bị nộp; chưa có điểm chất lượng nhãn của coach.
 
 Đã kiểm bản triage nhóm 959a436 đủ 40/40 ID duy nhất đúng thứ tự mẫu, mã hợp lệ và bằng chứng số 40/40. Bản nhóm giữ nguyên 8 ID/mã/evidence của Khoa và ghi chú LBL tạm; phân bố toàn mẫu là 17 MDL, 10 LBL, 8 SNS, 5 PRC. Các tỉ lệ chỉ mô tả mẫu ưu tiên lỗi v2, chưa phân rã suy giảm recall. Đã bàn giao thống kê cuối để Thắng cập nhật hồ sơ T6.
+
+Đã nhận bản T6 8ca0fce và kiểm đủ 5 trang PDF, báo cáo nhóm dàn A4 một trang, số T4/T5/trọng số và phạm vi Hold/Rework thống nhất. Có đủ 5 báo cáo đúng tên/MSSV, các phần cá nhân còn trống được liệt kê trong [bàn giao cuối](../../work/2A202603168_final_handoff.md) để từng người tự hoàn thiện. Phần chuẩn bị/kiểm của Khoa hoàn thành; chưa xác nhận nộp/trình bày, quyền coach hoặc điểm khôi phục nhãn.
