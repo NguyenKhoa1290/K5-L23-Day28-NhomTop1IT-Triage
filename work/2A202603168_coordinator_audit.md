@@ -11,7 +11,7 @@ Nguồn: main đã pull tới commit 043e211 và các kết quả kiểm độc 
 | Mẫu T4 | 40 ID duy nhất, mã 168, v2, IoU 0.3; CLI và hàm lấy mẫu thật của web cùng thứ tự | Đạt; không lấy mẫu mới |
 | Phần Khoa | 8/8 triage có evidence số; 5/5 phản biện Lượng thống nhất | Đã push 2019d42; Lượng xác nhận tiếp nhận/chốt phản biện ở 2554966. Khoa đã chấp nhận phản biện 09–13 của Hùng (b6d8644), giữ LBL tạm |
 | Tổng thể T4 | Lượng báo nhận 24/40, còn chờ phần Hùng và Thắng; triage.json chưa có | Chưa đạt cổng 40/40; không đánh dấu đã hoàn tất T4 |
-| T5 | Đã nhận fixes.csv 30 dòng từ df1bbbc; checker giao diện 30/30 hợp lệ, 0 lỗi; đã rà căn cứ | [Góp ý fixes](2A202603168_fixes_review.md): dòng 20 còn cần loại trừ SNS; chưa xác nhận bản chốt/hiệu quả sửa |
+| T5 | Toàn đã bỏ dòng xóa nghi SNS ở 7498139; Khoa kiểm lại 29/29 hợp lệ, 0 lỗi, ID tách giữ đúng; đọc lại căn cứ | [Kiểm fixes hiện hành](2A202603168_fixes_review.md): đạt bước chuẩn bị; chưa nộp/tag và chưa có điểm khôi phục từ coach |
 | T6 | decision.md và present.pdf chưa có; báo cáo nhóm còn mẫu | Chờ Thắng, chưa chốt hồ sơ cuối |
 
 ## Tiếp tục khi có cập nhật

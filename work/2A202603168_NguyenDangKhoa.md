@@ -22,7 +22,7 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 - [x] T1: nhóm trưởng chốt Top1IT, mã 168, giữ phân công hiện tại và bắt đầu lúc 11:07:39 ngày 15/12/2026 (GMT+7); TEAM.md đã cập nhật, thiết lập đạt.
 - [ ] Cả buổi: theo dõi bàn giao của Hùng → Lượng → Toàn → Thắng; ghi vướng mắc và bảo đảm mỗi người dùng cùng bản mẫu 168.
 - [ ] T4 · trước phút 90: kiểm Lượng hợp nhất đúng 40 episode, đúng mẫu, bằng chứng có số 40/40; đủ nhật ký ít nhất 5 phản biện/người và các bất đồng đã được xử lý.
-- [x] T5: đã nhận fixes.csv từ Toàn (df1bbbc), kiểm 30/30 hợp lệ và đọc/đo lại căn cứ sửa; [bàn giao kết quả kiểm](2A202603168_fixes_review.md). **Dòng 20 còn cần loại trừ SNS trước khi chốt**, chưa xác nhận sẵn sàng nộp. Quyền coach/phần nộp do người dùng tự thực hiện.
+- [x] T5: đã kiểm bản 30 và nêu góp ý; Toàn xử lý ở 7498139, Khoa kiểm lại **29/29 hợp lệ, 0 lỗi**, đã bỏ xóa L1488 nghi SNS; [kết quả kiểm hiện hành](2A202603168_fixes_review.md). Bản 29 sẵn cho bước chuẩn bị nộp, chưa ghi đã nộp. Quyền coach/phần nộp do người dùng tự thực hiện.
 - [ ] T5 · phần người dùng tự nộp: kiểm/chốt commit fixes.csv và tag fixes-d28 theo SUBMISSION.md. AI chỉ chuẩn bị/kiểm hồ sơ và push commit tiến độ; không tự đánh dấu đã nộp.
 - [ ] T6: kiểm đủ T1–T6, 5 báo cáo cá nhân và PDF, push hồ sơ đã kiểm; tag nop-d28 và gửi bài do người dùng tự thực hiện.
 
@@ -76,7 +76,7 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 **Phân loại:** 8/8 có mã/bằng chứng số, đã tiếp nhận 5 phản biện của Hùng; 1 LBL giữ mã tạm · **Phản biện:** 5/5 đã chốt với Lượng (2554966) · **Bàn giao:** [triage và phản biện Khoa](2A202603168_triage.md).
 
-**Trạng thái hiện tại:** đã nhận/chấp nhận 5 phản biện của Hùng; chờ phần còn lại để Lượng hợp nhất đủ 40/40, Toàn xử lý góp ý dòng 20 của fixes và hồ sơ của Thắng. Đã kiểm độc lập metrics/slices hiện có: 10 dòng sequence, 40 ô recall theo lát và số có trọng số khớp; [bảng kiểm điều phối](2A202603168_coordinator_audit.md). Tiếp tục pull main để kiểm bàn giao mới.
+**Trạng thái hiện tại:** đã nhận/chấp nhận 5 phản biện của Hùng; chờ phần còn lại để Lượng hợp nhất đủ 40/40, bản fixes 29 đã xử lý góp ý và kiểm đạt; còn chờ hồ sơ cuối của Thắng. Đã kiểm độc lập metrics/slices hiện có: 10 dòng sequence, 40 ô recall theo lát và số có trọng số khớp; [bảng kiểm điều phối](2A202603168_coordinator_audit.md). Tiếp tục pull main để kiểm bàn giao mới.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
 
@@ -96,3 +96,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 - Nhận df1bbbc, kiểm fixes bằng nguyên hàm checker giao diện: 30/30 schema hợp lệ, 0 lỗi; báo một dòng xóa còn nghi mất điểm theo vùng. Đã đẩy phản biện cho Toàn/người dùng, không tự sửa file Toàn hoặc tạo tag nộp.
 
 - Đã bàn giao [đầu vào class/trọng số, phương án quyết định và điều kiện kiểm lại cho Thắng](2A202603168_decision_handoff.md). Giữ class tạm theo người dùng, đề nghị Rework v2 bằng số liệu đã đo; chưa tự nhận đồng thuận tập thể hoặc đã nộp.
+
+- Đồng bộ 7498139 và kiểm lại fixes 29/29 sau phản biện; không còn xóa L1488 và các ID split không đổi. Không tạo tag nộp thay người dùng.

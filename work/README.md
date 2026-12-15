@@ -46,7 +46,7 @@ Các việc đã kiểm ở trên là chuẩn bị chung có hỗ trợ AI, khô
 - [x] T2: đã có bản metrics của Hùng trên Git; Khoa kiểm độc lập 10 dòng sequence v1/v2, số gộp và tỉ lệ có tử số/mẫu số khớp (xem bảng kiểm điều phối).
 - [x] T3: đã có slices của Hùng, đủ 20 lát và phân tích thời gian/gap; Khoa kiểm độc lập 40 ô recall khớp (xem bảng kiểm điều phối).
 - [ ] Phút 90: Lượng bàn giao triage và mẫu 40; đủ 40/40, bằng chứng có số 40/40; mỗi người phản biện ít nhất 5 episode.
-- [ ] Phút 110: Toàn bàn giao fixes.csv hợp lệ, tối đa 30 thao tác; Khoa kiểm hồ sơ; người dùng tự thực hiện mốc nộp fixes-d28 theo SUBMISSION.md.
+- [x] Kiểm chuẩn bị T5: Toàn bàn giao và xử lý phản biện, Khoa kiểm fixes 29/29 hợp lệ, 0 lỗi; đã bỏ xóa vùng nghi SNS. **Tag/gửi fixes-d28 do người dùng tự thực hiện, chưa xác nhận đã nộp.**
 - [ ] Phút 135: Thắng bàn giao báo cáo nhóm, quyết định và PDF 5 slide; đủ 5 báo cáo cá nhân; Khoa kiểm hồ sơ; người dùng tự thực hiện mốc nộp nop-d28.
 - [ ] Phút 135–175: trình bày và chất vấn theo lịch lớp.
 - [ ] Phút 175–180: cả 5 người gửi exit ticket; mỗi người nộp URL repo lên LMS theo thông báo coach.
@@ -71,3 +71,5 @@ Chỉ tick khi đã kiểm chứng. Xem [báo cáo nhóm](../report/team/group_r
 ## Bàn giao của Khoa trên Git
 
 Đã hoàn thành [phân loại 09–16 và phản biện 17–21](2A202603168_triage.md), [báo cáo cá nhân](../report/team/2A202603168_NguyenDangKhoa.md) và [ghi chú nói/chất vấn](2A202603168_present_notes.md). Đã nhận/chấp nhận 5 phản biện của Hùng (b6d8644); chờ Lượng tích hợp triage nhóm (đã chốt phản biện của Khoa ở 2554966), Toàn bàn giao fixes và Thắng hoàn thiện hồ sơ. [Bảng kiểm điều phối](2A202603168_coordinator_audit.md). Phần nộp LMS/exit ticket/tag nộp do người dùng tự làm theo xác nhận mới.
+
+Bản fixes hiện hành là **29 thao tác** (7498139), Khoa đã kiểm lại; các con số 30 ở bản nháp/lịch sử cần được Thắng cập nhật trước khi xuất hồ sơ cuối.

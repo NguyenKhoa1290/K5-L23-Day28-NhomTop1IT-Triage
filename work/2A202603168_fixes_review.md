@@ -1,5 +1,15 @@
 # Kiểm độc lập fixes — Nguyễn Đăng Khoa, 2A202603168
 
+## Kết quả kiểm hiện hành — bản 29 thao tác
+
+Toàn đã xử lý góp ý trong commit **7498139**, loại dòng xóa sequence_05/L1488 do chưa loại trừ SNS. Khoa đã đọc lại CSV và chạy nguyên checker giao diện: **29/29 hợp lệ, 0 lỗi**, gồm **10 delete_label, 10 merge, 4 split, 5 set_class**. ID tách giữ 30004, 30005, 30008, 30009; không còn thao tác xóa L1488 và không sửa class của ca còn mã tạm.
+
+SHA-256 bản kiểm hiện tại: `08ed10660d92086fb607c405612290acede39df4520532fb655a8d2b52d3a95e`.
+
+Tác động dự kiến theo các dòng còn lại: xóa **52 hộp**, đổi class ở **6 frame**; đây không phải điểm khôi phục nhãn hay kết quả coach. Đã kiểm căn cứ theo số liệu và đọc giải trình; có thể dùng bản 29 này cho bước chuẩn bị nộp, người dùng tự chốt/tag/gửi. Nếu có sửa tiếp phải kiểm lại. Nhận xét chi tiết bản 30 trước đó được giữ dưới đây như lịch sử, không phải lỗi còn mở của bản 29.
+
+## Lịch sử kiểm bản 30 thao tác trước góp ý
+
 Bản nhận từ Toàn: commit df1bbbc, 30 thao tác. SHA-256 fixes.csv: `581664a6b8b760216683dcd61c88d970f34a57416eec9d5a839931be587a8b6f`. Đây là kiểm trước nộp; chưa tạo tag fixes-d28 và chưa xác nhận điểm chất lượng từ coach.
 
 ## Kiểm định dạng và trạng thái track
