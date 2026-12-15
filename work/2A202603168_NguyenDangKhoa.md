@@ -28,7 +28,7 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 
 ## 2. Phân loại 8 episode — phút 45–90
 
-- [ ] Nhận episode thứ tự **09–16** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
+- [x] Nhận episode thứ tự **09–16** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
 - [ ] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode.
 - [ ] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng.
 - [ ] Xuất phần triage, bàn giao cho Lượng trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
@@ -37,14 +37,14 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 | STT mẫu | ID episode thật | Đã xem | Có mã + bằng chứng số | Đã thống nhất sau phản biện | Tham chiếu triage / ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| 09 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 10 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 11 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 12 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 13 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 14 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 15 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 16 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
+| 09 | 04-id-P20227-39 | [ ] | [ ] | [ ] | [chưa có] |
+| 10 | 02-yaw-L1142-6 | [ ] | [ ] | [ ] | [chưa có] |
+| 11 | 03-id-L1334-48 | [ ] | [ ] | [ ] | [chưa có] |
+| 12 | 04-id-L1183-25 | [ ] | [ ] | [ ] | [chưa có] |
+| 13 | 01-cls-L1116-0 | [ ] | [ ] | [ ] | [chưa có] |
+| 14 | 01-id-L1324-38 | [ ] | [ ] | [ ] | [chưa có] |
+| 15 | 05-size-L1366-26 | [ ] | [ ] | [ ] | [chưa có] |
+| 16 | 04-id-L1183-21 | [ ] | [ ] | [ ] | [chưa có] |
 
 ## 3. Phản biện chéo tối thiểu 5 episode
 
@@ -53,11 +53,11 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
-| 17 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 18 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 19 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 20 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 21 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
+| 17 | 04-id-L1240-25 | [chưa kiểm] | [chưa có] | [ ] |
+| 18 | 02-id-L1319-46 | [chưa kiểm] | [chưa có] | [ ] |
+| 19 | 04-id-L1230-25 | [chưa kiểm] | [chưa có] | [ ] |
+| 20 | 01-size-L1182-8 | [chưa kiểm] | [chưa có] | [ ] |
+| 21 | 03-id-L1329-47 | [chưa kiểm] | [chưa có] | [ ] |
 
 ## 4. Bàn giao và hoàn tất
 
@@ -69,10 +69,15 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 3/19 mục = 15.8%. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 4/19 mục = 21.1%. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
 **Phân loại:** [n]/8 · **Phản biện:** [n]/5 · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
 
-**Vướng mắc hiện tại:** mẫu 40 chưa được chốt trong ket-qua/; Lượng cần tạo/đối chiếu trước khi điền ID thật. Ghi thêm vấn đề của phần việc mình tại đây: [điền].
+**Trạng thái hiện tại:** đã pull bản mẫu do Lượng tạo, kiểm CLI và chạy nguyên hàm lấy mẫu của error_triage.html trong Node; cùng 40 ID và thứ tự, không thay mẫu. Đã nhận 09–16 và điền ID phản biện 17–21. Chưa phân loại và chưa có kết luận của Lượng để đối chiếu phản biện.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
+
+## Nhật ký đồng bộ và bàn giao
+
+- Đã pull main và xác nhận mẫu 168 từ commit 32e495d: đủ 40 ID duy nhất, v2, IoU 0.3. Kiểm lại CLI xuất vào local/, không ghi đè mẫu nhóm; nguyên hàm sampleEps của giao diện trả cùng thứ tự.
+- Đã nhận đúng 09–16 và phản biện 17–21. Đây là nhận đầu việc, chưa xác nhận nguyên nhân hoặc đã đọc BEV.
