@@ -17,3 +17,7 @@
 ## Chuẩn bị xuất PDF (`ket-qua/present.pdf`)
 - Ngay khi nhận `ket-qua/triage.json` và `ket-qua/fixes.csv`, điền số vào [group_report.md](../report/team/group_report.md), [decision.md](../ket-qua/decision.md), dựng 5 slide và xuất `ket-qua/present.pdf`, sau đó kiểm tra trực quan từng trang trước phút 135.
 - Phân công trình bày 6′ và chất vấn 2′ (dự kiến): [chờ thống nhất với Khoa, Hùng, Lượng, Toàn trước phút 135].
+
+## Bản PDF nháp đã xuất
+
+Đã tạo [ket-qua/present.pdf](../ket-qua/present.pdf) gồm 5 trang từ [script xuất](export_present.py); render và kiểm trực quan cả 5 trang, không thấy tràn/chồng chữ hoặc lỗi font tiếng Việt. Đây là bản nháp có nhãn chờ T4 và nhóm chốt. Kịch bản 6 phút và chất vấn tại [ghi chú Thắng](2A202603150_present_notes.md). Chưa xác nhận đã nộp đúng mốc hoặc đã trình bày.

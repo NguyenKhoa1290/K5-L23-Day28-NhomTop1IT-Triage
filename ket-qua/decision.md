@@ -1,11 +1,16 @@
-# Quyết định — Nhóm Top1IT (mã 168)
+# Quyết định đề xuất — Top1IT · Mã 168
 
-> Bản khung chờ hoàn tất T4 hợp nhất (`ket-qua/triage.json` 40/40 từ Lượng) và kiểm độc lập T5 (`ket-qua/fixes.csv`) trước phút 135. Chưa chốt quyết định cuối.
+Người tổng hợp: Bùi Văn Thắng — 2A202603150. Ngày 15/12/2026 (GMT+7). **Bản đề xuất có căn cứ; chưa xác nhận đồng thuận nhóm hoặc đã nộp.**
 
-Release = đủ tốt để dùng tiếp; Hold = chưa đủ bằng chứng, nêu phép đo cần làm; Rework = lỗi đã xác nhận, nêu phần phải làm lại và ai làm.
-
-| Đối tượng (bản mô hình / sequence) | Quyết định | Lý do (kèm số liệu) | Điều kiện / việc cần làm |
+| Đối tượng | Đề xuất | Bằng chứng | Điều kiện / phép đo / đầu mối đề xuất |
 | --- | --- | --- | --- |
-| Mô hình v2 (detector + tracker) | [chờ chốt T4/T5] | T2/T3 đã đo: recall gộp giảm 83,4% → 79,8% (−3,6 điểm, −245 TP), tập trung mạnh ở class 5: 84,5% (441/522) → 44,3% (231/522) (−210/245 hộp, 156/210 có ≥ 30 điểm LiDAR); recall có trọng số giảm 83,5% → 78,1% (−5,4 điểm); IDSW tăng 49 → 94 (+45). Còn chờ phân bố `MDL` trên mẫu 40/40 (`ket-qua/triage.json`). | [chờ T4/T5 để chốt ngưỡng đạt lại class 5, IDSW, người phụ trách và phép đo xác nhận] |
-| Bộ nhãn (5 sequence) | [chờ chốt T4/T5] | Đã có bản [fixes.csv](fixes.csv) `30/30` thao tác (`11 delete_label`, `10 merge`, `4 split`, `5 set_class`) theo LiDAR và tự nhất quán nhãn ([căn cứ sửa](../work/2A202603121_fixes_rationale.md)); còn 3 trường hợp thiếu nhãn vật thể thật (`#26, #33, #34`) không có thao tác `add_label` và 1 ca class (`#13`) thiếu bảng class chính thức/ảnh. Chờ tỉ lệ `LBL` cuối trong `ket-qua/triage.json`, kiểm độc lập của Khoa và kết quả khôi phục nhãn từ coach (`[chưa có]`). | [chờ Khoa kiểm `fixes.csv` mốc `fixes-d28`, chốt tỉ lệ `LBL` 40/40 và đề xuất bổ sung nhãn còn thiếu] |
-| Quy trình đồng bộ & dữ liệu cảm biến (`sequence_03`, `sequence_04`) | [chờ chốt T4] | T3 ghi nhận 12 khoảng đứt `ego.T = null` và lát `< 8` điểm LiDAR có recall 8,2% → 8,0% (73/888 → 71/888). Chờ thống kê đủ `PRC` và `SNS` trên 40/40 episode trong `ket-qua/triage.json` để xác nhận phạm vi lệch khung và vùng mất điểm LiDAR. | [chờ T4 để chốt kiểm tra đồng bộ frame sau gap và kiểm định cảm biến LiDAR theo cung góc] |
+| Mô hình v2 | Hold | Recall 5683/6816 → 5438/6816, class 5 mất ròng 210 TP; IDSW 49 → 94. Chưa tách hoàn toàn ảnh hưởng nhãn/đồng bộ. | Hùng tái đo v1/v2 trên cùng tập đã xác minh; báo recall class 5, precision, IDSW/Frag. Ngưỡng tham chiếu đề xuất: class 5 không thấp hơn v1 441/522 và IDSW không vượt v1 49 khi đánh giá trên tập/giao thức ban đầu. Nếu đổi nhãn phải tính lại baseline v1 và ngưỡng tương ứng; nhóm xác nhận trước lần đo tiếp theo. |
+| Bộ nhãn | Rework | 30 thao tác trong fixes.csv; nhãn trùng, đứt/tráo ID và class lẻ có căn cứ tại bàn giao Toàn; 3 ca thiếu nhãn ngoài schema, 1 ca class chưa đủ chứng cứ. | Toàn và Khoa kiểm tuần tự 30 thao tác, Lượng chốt bất đồng; nhờ nguồn dữ liệu bổ sung nhãn thiếu theo công cụ được phép, không sửa theo dự đoán. Giữ kết quả coach là chưa có. Hoàn tất trước khi đóng gói hồ sơ cuối. |
+| Đồng bộ seq03 | Rework | f23–27 dự đoán khớp nhãn frame trước 30/30,20/20,16/16,10/10,6/6; cùng frame chỉ 1 hộp/frame. Hai episode PRC đã bàn giao. | Khoa phối hợp nguồn dữ liệu kiểm timestamp, export/index sau gap; sửa nguồn lệch thay vì dịch từng hộp để tăng điểm. Hùng đo lại giao thức cùng frame và kiểm v1/v2 trên cả 5 sequence trước khi cân nhắc Release. |
+| Cảm biến / vùng thiếu điểm | Hold | Lát <8 điểm chỉ đạt 73/888 và 71/888; episode SNS phần Thắng có 6/21/0 điểm, cả hai bản cùng bỏ sót. | Lượng/Toàn kiểm vùng che khuất, point cloud đầy đủ và độ liên tục; chưa quy 0 điểm thành nhãn sai hoặc xác nhận hỏng phần cứng. Hoàn tất phép đo phân biệt trước khi chốt nguyên nhân chưa chắc chắn. |
+
+## Điều kiện chốt hồ sơ
+
+Lượng bàn giao triage.json đúng mẫu 40/40, bằng chứng có số và các mã tạm được ghi rõ; Khoa xác nhận kiểm fixes; nhóm xác nhận lý do trọng số và tên class theo nguồn chính thức (hiện giữ mã số); Thắng cập nhật báo cáo/PDF theo kết quả rồi nhóm chốt quyết định. Không cần chờ coach trả điểm để tạo bản đề xuất, nhưng không tự điền điểm khôi phục.
+
+Nguồn: [metrics](metrics_repro.md), [slices](slices.md), [fixes](fixes.csv), [căn cứ sửa](../work/2A202603121_fixes_rationale.md), [kiểm episode của Thắng](../work/2A202603150_triage.md). Các đầu mối và ngưỡng trên là đề xuất bàn giao, chưa xác nhận họ đã thực hiện hoặc chấp nhận.

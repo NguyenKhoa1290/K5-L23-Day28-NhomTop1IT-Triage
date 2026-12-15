@@ -1,65 +1,45 @@
-# Báo cáo gửi đội mô hình — Nhóm Top1IT
+# Báo cáo gửi đội mô hình — Top1IT · Mã 168
 
-> Bản nháp đang tổng hợp phần T2/T3 và T5 (`ket-qua/fixes.csv`) đã kiểm chứng; còn chờ kết quả T4 hợp nhất (`ket-qua/triage.json` 40/40 từ Lượng) và xác nhận quyết định nhóm để chốt trước phút 135. Khi hoàn thiện, giữ trong một trang, chỉ ghi số tổng hợp; không dán ảnh, nhãn hoặc số liệu từng hộp VinFast. Phân công tại [TEAM.md](../../TEAM.md); theo dõi tiến độ tại [work/README.md](../../work/README.md).
+**Ngày:** 15/12/2026 (GMT+7). **Trạng thái:** bản dự thảo có số liệu kiểm chứng; chờ Lượng hợp nhất T4 và nhóm chốt quyết định. Phân công: [TEAM.md](../../TEAM.md); tiến độ: [work/](../../work/README.md).
 
-Mã nhóm: 168 · Ngày thực hiện: 15/12/2026 (GMT+7) · Repo / commit kiểm chứng: [chờ commit cuối nop-d28; T2/T3/T5 đối chiếu tới `df1bbbc`]
-
-| Họ và tên | MSSV | Vai trò / phần phụ trách |
+| Thành viên | MSSV | Phần phụ trách |
 | --- | --- | --- |
-| Phạm Văn Hùng | 2A202603161 | Đánh giá, cắt lát, recall có trọng số |
-| Nguyễn Đăng Khoa | 2A202603168 | Nhóm trưởng, điều phối, kiểm hồ sơ |
-| Lê Đức Lượng | 2A202603137 | Phân loại, hợp nhất 40 episode |
-| Trịnh Xuân Toàn | 2A202603121 | Sửa nhãn, kiểm bằng chứng |
-| Bùi Văn Thắng | 2A202603150 | Báo cáo, quyết định, trình bày |
+| Phạm Văn Hùng | 2A202603161 | Đánh giá, cắt lát, trọng số |
+| Nguyễn Đăng Khoa | 2A202603168 | Nhóm trưởng, điều phối |
+| Lê Đức Lượng | 2A202603137 | Phân loại, hợp nhất |
+| Trịnh Xuân Toàn | 2A202603121 | Sửa nhãn |
+| Bùi Văn Thắng | 2A202603150 | Báo cáo, quyết định, slide |
 
-## Kết luận ngắn (2 câu)
+## Kết luận (2 câu)
 
-[Câu 1: so sánh v1/v2 có số liệu đã đo.] [Câu 2: quyết định, lý do và điều kiện.]
+Recall v2 giảm 3,59 điểm phần trăm, trong đó class 5 mất ròng 210/245 TP; IDSW tăng 49 lên 94. Thắng đề xuất **Hold** để kiểm đồng bộ frame, xác minh nhãn và tái đánh giá trước khi nhóm chốt quyết định; chưa đủ chứng cứ quy toàn bộ mức giảm recall cho từng nguyên nhân.
 
-## Suy giảm recall và phân loại nguyên nhân
+## Chỉ số và phân loại nguyên nhân
 
-Giao thức thực tế: BEV IoU ≥ 0,3, khớp tham lam theo IoU giảm dần, không xét class (`class_agnostic = true`), gộp tử số và mẫu số cả 5 sequence rồi mới chia; IDSW mặc định (không bật `--consecutive-idsw`). Nguồn đã kiểm chứng bằng `python -m evalkit --metrics all [--v1]`: [metrics_repro.md](../../ket-qua/metrics_repro.md), [slices.md](../../ket-qua/slices.md).
+Giao thức: BEV IoU ≥ 0,3, khớp tham lam không xét class; cộng tử số/mẫu số 5 sequence, IDSW theo lần khớp gần nhất. Nguồn: [metrics](../../ket-qua/metrics_repro.md), [slices](../../ket-qua/slices.md); kiểm độc lập bằng evalkit.
 
-| Chỉ số | v1 đã đo | v2 đã đo | Chênh lệch v2 − v1 |
+| Chỉ số | v1 | v2 | v2 − v1 |
 | --- | --- | --- | --- |
-| Recall gộp | 5.683 / 6.816 = 83,4% | 5.438 / 6.816 = 79,8% | −3,6 điểm phần trăm (−245 TP) |
-| Precision gộp | 5.683 / 5.869 = 96,8% | 5.438 / 5.673 = 95,9% | −1,0 điểm phần trăm (làm tròn từ 96,83% → 95,86%) |
+| Recall | 5683/6816 = 83,38% | 5438/6816 = 79,78% | −3,59 điểm % |
+| Precision | 5683/5869 = 96,83% | 5438/5673 = 95,86% | −0,97 điểm % |
 | IDSW / Frag | 49 / 207 | 94 / 225 | +45 / +18 |
 
-| Nguyên nhân | Số episode mẫu v2 | Mẫu số đã phân loại | Tỉ lệ |
-| --- | --- | --- | --- |
-| MDL — Mô hình | [chưa có] | [chưa có] | [chờ T4: `ket-qua/triage.json`] |
-| LBL — Nhãn | [chưa có] | [chưa có] | [chờ T4: `ket-qua/triage.json`] |
-| SNS — Cảm biến | [chưa có] | [chưa có] | [chờ T4: `ket-qua/triage.json`] |
-| PRC — Quy trình | [chưa có] | [chưa có] | [chờ T4: `ket-qua/triage.json`] |
+**Mẫu 40 v2:** chưa có triage.json hợp nhất, nên chưa báo tỉ lệ MDL/LBL/SNS/PRC của cả nhóm. Riêng 8 episode Thắng đã bàn giao: MDL 3/8, LBL 2/8, SNS 1/8, PRC 2/8; SNS còn yếu tố chưa chắc chắn. Không ngoại suy tỉ lệ mẫu ưu tiên loại lỗi này thành phần giảm recall; cần đối chiếu cùng hộp/frame hai bản. [Nguồn bàn giao](../../work/2A202603150_triage.md).
 
-Đã phân loại [chờ hợp nhất 40/40 từ Lượng]; còn mã tạm/chưa chắc chắn [chưa có]. Lát làm thay đổi kết luận ([slices.md](../../ket-qua/slices.md)): **class 5** giảm mạnh nhất từ 84,5% (441/522) xuống 44,3% (231/522), mất 210/245 hộp mà v1 khớp còn v2 bỏ sót (0 hộp ngược lại), xuất hiện ở cả 5 sequence và tập trung ở 10–50 m (156/210 hộp có ≥ 30 điểm LiDAR); khi bỏ class 5, recall chỉ đổi từ 83,3% (5.242/6.294) xuống 82,7% (5.207/6.294). Lát `< 8` điểm LiDAR thấp ở cả hai bản: 8,2% (73/888) → 8,0% (71/888). Lát gần khoảng đứt (±2 frame) giảm tương đương phần còn lại (88,5% → 84,8% so với 82,2% → 78,6%); tác động cụ thể sau khoảng đứt và vùng mất điểm LiDAR đang kiểm ở T4. Tỉ lệ nguyên nhân trong mẫu v2 không trực tiếp là phần giảm recall v1 → v2 vì mẫu ưu tiên loại lỗi và chỉ lấy trên v2; phần quy chênh lệch chỉ kết luận sau khi đối chiếu cùng hộp/frame v1–v2 và hoàn tất T4 (hiện chưa đủ chứng cứ để quy toàn bộ phần chênh lệch).
+## Ba phát hiện và khuyến nghị
 
-## Căn cứ sửa nhãn
+| Nguyên nhân / bằng chứng | Khuyến nghị | Ưu tiên / đầu mối đề xuất |
+| --- | --- | --- |
+| MDL: class 5 recall 441/522 → 231/522; 156/210 hộp mất có ≥30 điểm, toàn bộ 210 ở 10–50m | Rà bỏ sót v2 và kiểm lại trên tập nhãn/đồng bộ đã xác minh | P0 · Hùng đo, đội mô hình sửa |
+| PRC: seq03 f23–27 khớp nhãn frame trước 30/30, 20/20, 16/16, 10/10, 6/6 dự đoán; cùng frame chỉ 1 hộp/frame | Kiểm timestamp, thứ tự xuất nhãn, sửa căn nguyên rồi đo lại cả v1/v2 | P0 · Khoa phối hợp nguồn dữ liệu |
+| LBL/SNS: 30 thao tác sửa nhãn đã lập; lát <8 điểm recall 73/888 → 71/888 | Rà nhãn độc lập, tách vùng thiếu điểm khỏi lỗi mô hình; không xóa nhãn chỉ vì ít điểm | P1 · Toàn, Lượng |
 
-Đã thực hiện **30/30** thao tác trong [fixes.csv](../../ket-qua/fixes.csv) (`11 delete_label`, `10 merge`, `4 split`, `5 set_class`; phân bố: `seq01: 12`, `seq05: 11`, `seq04: 4`, `seq02: 2`, `seq03: 1`; chi tiết tại [2A202603121_fixes_rationale.md](../../work/2A202603121_fixes_rationale.md)). Nhóm thao tác theo LiDAR và tính tự nhất quán nhãn (không sửa để khớp dự đoán): dòng 1–3 gộp track đứt liền kề không chồng frame (`merge`) và xóa 2 đoạn nhãn trùng khít BEV IoU `0,908–0,960`; dòng 4–11 xử lý 2 cặp tráo ID nhãn bằng `split` + `merge` (giảm sai số quỹ đạo sau bù ego từ `3,61–4,11 m` xuống `0,24–0,26 m` và loại nhảy ngang làn `~4 m`); dòng 12–20 xóa `9` track rỗng điểm (`0` điểm LiDAR suốt `5–8` frame liên tiếp ở `12,1–32,5 m`, ngoài vùng mất cung góc); dòng 21–25 gộp `5` cặp track đứt 1 frame (sai số bù ego `0,08–0,69 m`); dòng 26–30 chuẩn hóa `5` track nhảy class ở 1–2 frame lẻ theo class đa số và kích thước chính track đó. Kiểm tra tuần tự theo `checkFixRows` (ID sau `split`: `30004/30005/30008/30009`): **30/30 dòng hợp lệ, 0 lỗi** (chờ Khoa kiểm độc lập trước tag `fixes-d28`). Giữ ngoài `fixes.csv`: `1` ca lệch class chưa đủ ảnh/class map chính thức (`#13`) và `3` ca thiếu nhãn vật thể thật (`#26, #33, #34` do schema không có `add_label`). Chất lượng nhãn khôi phục theo coach: **[chưa có]**.
+## Sửa nhãn và recall có trọng số
 
-## Phát hiện và khuyến nghị
+[fixes.csv](../../ket-qua/fixes.csv): 30 thao tác (11 delete_label, 10 merge, 4 split, 5 set_class). Theo [bàn giao Toàn](../../work/2A202603121_fixes_rationale.md): dòng 1–3 xử lý track đứt/nhãn trùng IoU 0,908–0,960; dòng 4–11 sửa hai cặp tráo ID; dòng 12–30 xử lý nhãn rỗng, đứt track và class lẻ. Toàn báo 30/30 hợp lệ; chờ Khoa kiểm độc lập, coach chưa chấm chất lượng khôi phục. Ba ca thiếu nhãn không sửa được bằng schema hiện tại; một ca class giữ ngoài vì thiếu chứng cứ.
 
-| # | Nguyên nhân gốc | Bằng chứng bằng số / nguồn | Khuyến nghị | Ưu tiên / người phụ trách |
-| --- | --- | --- | --- | --- |
-| 1 | [chờ T4/T5] | [chờ `ket-qua/triage.json` và đối chiếu `slices.md`] | [điền] | [điền] |
-| 2 | [chờ T4/T5] | [chờ `ket-qua/triage.json` và `ket-qua/fixes.csv`] | [điền] | [điền] |
-| 3 | [chờ T4/T5] | [chờ `ket-qua/triage.json`] | [điền] | [điền] |
+Trọng số đề xuất theo Hùng: class 1–3 = 1, class 4–5 = 2; ưu tiên nhóm tham gia giao thông dễ bị tổn thương, chưa hiệu chỉnh theo rủi ro thực nghiệm. Dùng cùng trọng số dương hai bản: v1 **7231/8658 = 83,52%**, v2 **6762/8658 = 78,10%** (giảm **5,42** điểm, so recall thường giảm 3,59); IDSW báo riêng. Tên class 4/5 chỉ là quy ước tạm và đang có nghi vấn đảo tên theo kích thước; giữ mã số, chờ nguồn chính thức và xác nhận lý do trọng số.
 
-## Recall có trọng số theo class
+## Quyết định đề xuất và điều kiện
 
-Ánh xạ tên class đang dùng là **quy ước tạm do nhóm trưởng chấp nhận**, chưa xác nhận từ gói: 1 Car, 2 Truck, 3 Bus, 4 Pedestrian, 5 Cyclist. Giữ mã class khi trình bày; xem [tham chiếu](../../docs/class_reference.md). Lưu ý kiểm tra hình học từ [slices.md](../../ket-qua/slices.md): kích thước trung vị toàn bộ 5 sequence của class 4 là 2,3×0,8×1,4 m (`n = 1.320`, giống xe hai bánh) và class 5 là 0,8×0,8×1,7 m (`n = 522`, giống người đi bộ), ngược thứ tự tên tạm — nhóm trưởng cần xác nhận lại tên hiển thị; số liệu và bộ trọng số không đổi vì cả hai đều thuộc nhóm dễ bị tổn thương.
-
-Trọng số dương từng class: **class 4 và class 5 = 2**, **class 1–3 = 1** (cùng bộ trọng số và cách khớp cho v1/v2; lý do đề xuất: ưu tiên gấp đôi người đi bộ và người đi xe hai bánh là nhóm dễ bị tổn thương, mức 2:1 chưa hiệu chỉnh theo dữ liệu tai nạn — chờ nhóm chốt trước phút 135). Công thức: tổng trọng số hộp nhãn đã khớp / tổng trọng số mọi hộp nhãn (`6.816 + 1.320 + 522 = 8.658`).
-
-| Bản | Tử số có trọng số | Mẫu số có trọng số | Recall có trọng số |
-| --- | --- | --- | --- |
-| v1 | 7.231 | 8.658 | 83,5% |
-| v2 | 6.762 | 8.658 | 78,1% |
-
-So với recall thường (83,4% → 79,8%, giảm 3,6 điểm), recall có trọng số giảm **5,4 điểm phần trăm** (83,5% → 78,1%) vì 210/245 hộp mất nằm ở class 5 (trọng số 2). IDSW được báo riêng ở bảng chỉ số trên (49 → 94, +45).
-
-## Quyết định và điều kiện
-
-**[Chưa chốt — chờ đủ bằng chứng T4 (`ket-qua/triage.json` 40/40) và kiểm độc lập T5 (`ket-qua/fixes.csv`) để thống nhất Release / Hold / Rework]** — Lý do: [chờ tổng hợp số liệu T4 40/40]. Điều kiện / phép đo tiếp theo / người phụ trách / hạn: [điền]. Chi tiết dự kiến: [decision.md](../../ket-qua/decision.md); dàn ý slide: [present_plan_168.md](../../work/present_plan_168.md); slide nộp dự kiến: `ket-qua/present.pdf`.
+**Hold (đề xuất của Thắng, chưa là đồng thuận nhóm):** Lượng hợp nhất 40/40 và chốt bất đồng; Khoa kiểm T5; xác minh class và đồng bộ; Hùng đo lại, báo riêng class 5/IDSW và sai số sau sửa. Điều kiện chi tiết tại [decision.md](../../ket-qua/decision.md); PDF 5 trang [present.pdf](../../ket-qua/present.pdf) là bản nháp đến khi đủ các đầu vào trên. Không xác nhận đã nộp/tag hoặc trình bày.

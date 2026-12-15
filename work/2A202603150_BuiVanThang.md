@@ -20,10 +20,13 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 - [x] Đọc nguồn yêu cầu và xác nhận phần việc tại TEAM.md; dùng student_pack/ và mã nhóm 168. (Đã sửa lồng thư mục `student_pack/` và kiểm `python check_setup.py` trả `Sẵn sàng.`).
 - [ ] Trước T6: chuẩn bị bố cục báo cáo một trang và 5 slide; nhận metrics/slices từ Hùng, thống kê nguyên nhân từ Lượng, căn cứ sửa từ Toàn; dùng student_pack_review.md làm minh chứng kiểm ban đầu, không gán thành tích cho người chưa làm.
 - [ ] T6 · phút 110–135: hoàn thiện report/team/group_report.md, đủ tên/MSSV, 2 câu kết luận, recall/precision/IDSW/Frag, phân bố nguyên nhân, căn cứ sửa và 3 phát hiện kèm số, khuyến nghị, ưu tiên.
-- [ ] T6: đưa recall có trọng số và lý do chọn trọng số từ Hùng vào báo cáo; so với recall thường, báo IDSW riêng. Nêu giới hạn mẫu v2, không quy trực tiếp tỉ lệ nguyên nhân thành phần giảm recall.
+- [x] T6: đưa recall có trọng số và lý do chọn trọng số từ Hùng vào báo cáo; so với recall thường, báo IDSW riêng. Nêu giới hạn mẫu v2, không quy trực tiếp tỉ lệ nguyên nhân thành phần giảm recall.
 - [ ] T6 · trước phút 135: hoàn thiện ket-qua/decision.md từ mẫu; thống nhất Release/Hold/Rework với bằng chứng, điều kiện, người phụ trách và phép đo tiếp theo.
 - [ ] T6 · phút 135: xuất ket-qua/present.pdf gồm 5 slide, mở kiểm PDF và thống nhất số liệu với hồ sơ; bàn giao báo cáo, quyết định và PDF cho Khoa.
 - [ ] Phút 135–175: phân phần nói/hỗ trợ; tổ chức trình bày 6 phút và chất vấn 2 phút theo lịch lớp, dùng số đã kiểm chứng.
+
+- [x] Xuất PDF nháp 5 trang tại ket-qua/present.pdf; render và kiểm trực quan cả 5 trang, chưa thay trạng thái bản cuối.
+- [x] Viết 3 phát hiện có số, khuyến nghị và bảng quyết định đề xuất; giữ rõ phần chờ triage 40/40/đồng thuận nhóm.
 
 ## 2. Phân loại 8 episode — phút 45–90
 
@@ -61,17 +64,17 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 ## 4. Bàn giao và hoàn tất
 
 - [ ] Kiểm sản phẩm phụ trách đúng đường dẫn, có nguồn số liệu và ghi phần còn thiếu; bàn giao cho người nhận.
-- [ ] Điền file báo cáo cá nhân trước phút 135; phân biệt việc tự làm và việc hỗ trợ.
-- [ ] Chuẩn bị phần trình bày / câu trả lời chất vấn có căn cứ theo phân công nhóm.
+- [x] Điền file báo cáo cá nhân theo kết quả đã kiểm chứng; phân biệt việc tự làm và việc hỗ trợ. Không xác nhận đã nộp đúng hạn trong buổi lab.
+- [x] Chuẩn bị phần trình bày / câu trả lời chất vấn có căn cứ; [ghi chú và phân thời gian đề xuất](2A202603150_present_notes.md). Chờ nhóm xác nhận người nói.
 - [ ] Phút 175–180: tự trả lời và gửi 3 câu exit ticket theo kênh coach thông báo.
 - [ ] Nộp URL repo lên LMS bằng tài khoản cá nhân theo hạn coach xác nhận.
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 4/18 mục = 22.2%. Đã xử lý thư mục `student_pack/` và xác nhận `python check_setup.py` trả `Sẵn sàng.`, đối chiếu `ket-qua/sample40.json` (mã `168`, `v2`, `IoU 0.3`, 40 ID duy nhất), hoàn thành phân loại nháp 8/8 episode `33–40` (`local/thang_triage_33_40.json` và bàn giao JSON tại [2A202603150_triage.md](2A202603150_triage.md): `2 LBL`, `3 MDL`, `2 PRC`, `1 SNS`), kiểm độc lập 5/5 phản biện `01–05` (đồng ý `5/5` mã nháp của Hùng kèm số đo bổ sung), tự kiểm chứng lại T2/T3/T5 (`metrics_repro.md`, `slices.md`, `fixes.csv` 30/30 thao tác) và chuẩn bị sẵn khung T6 ([group_report.md](../report/team/group_report.md), [decision.md](../ket-qua/decision.md), [present_plan_168.md](present_plan_168.md)). Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 9/20 mục = 45.0%. Đã dựng PDF nháp và kiểm trực quan 5/5 trang; đã bổ sung trọng số, 3 phát hiện, quyết định đề xuất và ghi chú nói. Các mục chốt T4/đồng thuận nhóm/nộp bài vẫn chưa tick.
 
 **Phân loại:** 8/8 (đã bàn giao JSON tại [2A202603150_triage.md](2A202603150_triage.md), trùng `5/5` đề xuất của Toàn cho `33–37`, chờ Toàn/Lượng xác nhận chốt) · **Phản biện:** 5/5 (đã kiểm độc lập `01–05`, đồng ý `5/5` mã nháp Hùng, chờ Hùng/Lượng chốt) · **Bàn giao gần nhất:** Lượng & Toàn / [2A202603150_triage.md](2A202603150_triage.md) (`33–40` + phản biện `01–05`); nhóm / bản khung T6 ([group_report.md](../report/team/group_report.md), [decision.md](../ket-qua/decision.md), [present_plan_168.md](present_plan_168.md)) / 15/12/2026 (GMT+7).
 
-**Vướng mắc hiện tại:** đang chờ dữ liệu đầu vào cuối từ nhóm để chốt T6: (1) Hùng đẩy file bàn giao triage `01–08` và chốt phản biện `01–05`; (2) Lượng hợp nhất đủ `ket-qua/triage.json` 40/40 và gửi thống kê nguyên nhân (hạn phút 90); (3) Toàn xác nhận chốt phản biện `33–37` và Khoa kiểm độc lập `ket-qua/fixes.csv` (mốc `fixes-d28`, phút 110); (4) Nhóm trưởng và cả nhóm xác nhận tên hiển thị class 4/5 (theo lưu ý kích thước ở `slices.md`), lý do trọng số `2:1` và quyết định Release/Hold/Rework để hoàn thiện `group_report.md`, `decision.md` và xuất `ket-qua/present.pdf` (hạn phút 135). Ghi thêm vấn đề của phần việc mình tại đây: [chưa có thêm].
+**Vướng mắc hiện tại:** đang chờ dữ liệu đầu vào cuối từ nhóm để chốt T6: (1) Hùng đẩy file bàn giao triage `01–08` và chốt phản biện `01–05`; (2) Lượng hợp nhất đủ `ket-qua/triage.json` 40/40 và gửi thống kê nguyên nhân (hạn phút 90); (3) Toàn xác nhận chốt phản biện `33–37` và Khoa kiểm độc lập `ket-qua/fixes.csv` (mốc `fixes-d28`, phút 110); (4) Nhóm trưởng và cả nhóm xác nhận tên hiển thị class 4/5 (theo lưu ý kích thước ở `slices.md`), lý do trọng số `2:1` và quyết định Release/Hold/Rework để hoàn thiện `group_report.md`, `decision.md` và cập nhật bản cuối `ket-qua/present.pdf` (đã có PDF nháp 5 trang; chưa xác nhận nộp đúng hạn). Ghi thêm vấn đề của phần việc mình tại đây: [chưa có thêm].
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
