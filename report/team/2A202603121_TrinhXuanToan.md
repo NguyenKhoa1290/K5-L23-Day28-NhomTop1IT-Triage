@@ -4,7 +4,7 @@
 - **Mã sinh viên:** 2A202603121
 - **Vai trò:** Trưởng sửa nhãn
 - **Nhóm:** Top1IT · **Mã nhóm:** 168.
-- **Ngày thực hiện / cập nhật:** [điền].
+- **Ngày thực hiện / cập nhật:** 15/12/2026 (GMT+7).
 - **Sản phẩm phụ trách:** ket-qua/fixes.csv; căn cứ sửa nhãn.
 - [Phân công chung](../../TEAM.md) · [File công việc và tiến độ](../../work/2A202603121_TrinhXuanToan.md) · [Báo cáo nhóm](group_report.md).
 
@@ -16,22 +16,24 @@ Chỉ điền sau khi làm; không chuyển nguyên kế hoạch thành thành t
 
 | Chặng | Việc thực tế / phạm vi đóng góp | Kết quả tổng hợp | File / commit kiểm chứng | Người nhận / thời điểm |
 | --- | --- | --- | --- | --- |
-| [điền] | [chưa thực hiện] | [chưa đo] | [chưa có] | [điền] |
-| [điền] | [chưa thực hiện] | [chưa đo] | [chưa có] | [điền] |
+| T1 / Chuẩn bị | Kiểm thiết lập `student_pack/` bằng `check_setup.py` theo mã nhóm `168` | `Sẵn sàng.` (exit code 0) | `check_setup.py`, `work/2A202603121_TrinhXuanToan.md` | Nhóm trưởng / 15/12/2026 |
+| T4 | Phân loại 8 episode (vị trí 25–32 trong mẫu 40 mã `168`) | 8/8 episode có mã và số đo (`3 PRC`, `1 LBL`, `4 MDL`) | `local/toan_triage_25_32.json` | Chờ gửi Lượng trước phút 90 |
+| T4 (phản biện) | Kiểm độc lập 5 episode (vị trí 33–37 của Bùi Văn Thắng) | 5/5 episode có đối chiếu số (`1 LBL`, `3 MDL`, `1 LBL/PRC`) | `work/2A202603121_TrinhXuanToan.md` | Chờ trao đổi Thắng, Lượng trước phút 90 |
+| T5 (chuẩn bị) | Rà trước ứng viên `LBL` trong mẫu 40, kiểm chồng lấn frame cho `merge` | 1 ứng viên `merge` không chồng lấn (`L1225`/`L1233`); [chưa chốt `fixes.csv`] | `local/toan_lbl_candidates.md`, `local/toan_fixes_draft.csv` | Chờ `LBL` từ Lượng; bàn giao Khoa trước phút 110 |
 
-**Vướng mắc / hỗ trợ cần thiết:** [vấn đề, người phối hợp, hạn xử lý].
+**Vướng mắc / hỗ trợ cần thiết:** Chờ Lượng chốt `ket-qua/sample40.json` và chuyển danh sách ứng viên `LBL` để kiểm BEV và xuất `ket-qua/fixes.csv` (hạn phút 110).
 
 ## 2. Kiểm chứng và điều đã học
 
-- Kết quả đã kiểm bằng số liệu tổng hợp: [chưa đo].
-- Lệnh / cách kiểm, giao thức, nguồn file: [điền].
-- Kết luận và giới hạn phép kiểm: [điền].
-- Điều bản thân đã học: [tự điền sau khi làm].
+- Kết quả đã kiểm bằng số liệu tổng hợp: `check_setup.py` đạt `Sẵn sàng.`; 8/8 episode (25–32) và 5/5 episode phản biện (33–37) đã có số đo đối chiếu `v1`/`v2`; kết quả `fixes.csv` và mức khôi phục nhãn: [chưa chốt / chưa có].
+- Lệnh / cách kiểm, giao thức, nguồn file: `python check_setup.py`; `evalkit` giao thức mặc định (`BEV IoU >= 0,3`, khớp tham lam, không xét class); `student_pack/`.
+- Kết luận và giới hạn phép kiểm: Đã kiểm số đo từ `support.csv` và đối chiếu `v1`/`v2`; chưa kiểm trực quan BEV trên `error_triage.html` và chưa có kết quả chấm `fixes.csv` từ coach.
+- Điều bản thân đã học: Cần kiểm tra chồng lấn frame trước khi đề xuất `merge` track nhãn (4/5 cặp `id` phía `P` bị loại do 2 track nhãn tồn tại đồng thời trên cùng frame).
 
 ## 3. Exit ticket cá nhân
 
 Theo [mẫu của đề](../../templates/exit_ticket.md); mỗi người tự trả lời và gửi theo quy định lớp.
 
-1. Phép đo nào phân biệt lỗi nhãn với lỗi mô hình khi đều xuất hiện miss, và vì sao? [điền]
-2. Vì sao dùng episode thay cho frame lỗi? Nêu ví dụ thực tế của nhóm khi hai cách đếm cho kết luận khác. [điền]
-3. Kết luận nào còn chưa chắc chắn, và phép đo nào giúp kiểm chứng? [điền]
+1. Phép đo nào phân biệt lỗi nhãn với lỗi mô hình khi đều xuất hiện miss, và vì sao? Kiểm tra số điểm LiDAR trong hộp (`n_points`), khoảng cách tới xe thu, độ ổn định kích thước/hướng nhãn qua các frame liên tiếp và đối chiếu xem bản `v1` có khớp tại cùng frame không; vì nếu vật gần, đủ điểm, nhãn ổn định và `v1` bắt được mà `v2` bỏ sót (như `02-miss-L1189-9` có `28–111` điểm, `v1` khớp `5/5` frame) thì là lỗi mô hình (`MDL`), còn nếu nhãn rỗng điểm hoặc nhảy kích thước/hướng bất thường thì là lỗi nhãn (`LBL`).
+2. Vì sao dùng episode thay cho frame lỗi? Nêu ví dụ thực tế của nhóm khi hai cách đếm cho kết luận khác. Vì một lỗi kéo dài nhiều frame trên cùng vật thể bản chất chỉ là một sự cố; đếm theo frame làm phồng nặng các track dài hoặc cụm lỗi quanh khoảng đứt. Ví dụ: `02-miss-L1189-9` là `5` frame `miss` nhưng chỉ là `1` episode, hay tại `f=22–24` của `sequence_03` có tới `67/52/34` episode/frame dồn quanh ego gap `f=21` nên nếu đếm theo frame sẽ đánh giá sai tỉ trọng lỗi thực tế của mô hình.
+3. Kết luận nào còn chưa chắc chắn, và phép đo nào giúp kiểm chứng? Trường hợp `04-fp-P20155-21` (vị trí 33) đang phân vân giữa thiếu nhãn (`LBL`) và lỗi quy trình cục bộ (`PRC`) vì có `78–207` điểm LiDAR (`f=21–23`) và `v1` khớp `1.00`, nhưng mật độ lỗi toàn scene tại `f=21–24` vọt lên `co_eps=77` dù không có ego gap; cần kiểm bản đồ nhiệt toàn bộ `sequence_04` quanh `f=21–24` để tách lỗi nhãn cục bộ khỏi lỗi đồng bộ dữ liệu.
