@@ -14,10 +14,12 @@
 | Chuẩn bị đầu vào | Kiểm VF và chuẩn bị task CVAT trước khi có student_pack; sau khi nhận gói đủ đầu vào, dừng quy trình gán VF của Day28 | Task VF không có annotation được đánh dấu không dùng, không xóa dữ liệu; [lịch sử task](../../work/cvat_task_168.md) |
 | Chuẩn bị T4 | Pull mẫu do Lượng tạo, kiểm lại CLI và nguyên hàm lấy mẫu của giao diện | Đủ 40 ID duy nhất, cùng thứ tự với sample40.json; v2, IoU 0.3; [mẫu nhóm](../../ket-qua/sample40.json) |
 | T4 — phân loại | Kiểm 8 episode được giao bằng nhãn, đối sánh v1/v2, support, ego và BEV định lượng | 8/8 mã/bằng chứng số: 3 MDL, 2 LBL, 3 SNS, 0 PRC; trong đó 1 LBL liên quan class là mã tạm. Đã push phần bàn giao, chờ phản biện của Hùng |
-| T4 — phản biện | Đo độc lập 5 episode của Lượng rồi đối chiếu bản đã push | Đồng ý 5/5 mã: 2 MDL, 3 SNS; có bổ sung số đo BEV và giới hạn bản lấy mẫu. Chờ Lượng ghi nhận vào bản hợp nhất |
+| T4 — phản biện | Đo độc lập 5 episode của Lượng rồi đối chiếu bản đã push | Đồng ý 5/5 mã: 2 MDL, 3 SNS; có bổ sung số đo BEV và giới hạn bản lấy mẫu. Lượng đã chốt trong commit 2554966; chờ bản hợp nhất đủ 40/40 |
 | Điều phối | Phát hiện sai thứ tự 5 ID trong bảng phản biện của Hùng; sửa theo mẫu gốc và giữ nguyên tiến độ của Hùng | Năm vị trí được khôi phục đúng mẫu; không đánh dấu thay việc chưa làm. Cập nhật checklist và push commit tiến độ lên main |
 
 Phần nộp LMS, gửi exit ticket và tag nộp do nhóm trưởng tự thực hiện theo xác nhận trong phiên làm việc. Commit tiến độ không được coi là đã nộp bài. Bản 40/40, fixes và hồ sơ cuối vẫn cần các thành viên bàn giao để kiểm.
+
+Đã kiểm độc lập bản metrics/slices trên Git: đủ 10 dòng sequence v1/v2 và 40 ô recall của 20 lát; số có trọng số 7.231/8.658 và 6.762/8.658 khớp. Xem [kiểm hồ sơ điều phối](../../work/2A202603168_coordinator_audit.md).
 
 ## 2. Kết quả kiểm chứng và giới hạn
 

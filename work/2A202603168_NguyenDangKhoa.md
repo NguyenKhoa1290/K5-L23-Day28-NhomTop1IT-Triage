@@ -51,15 +51,15 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 - [x] Kiểm độc lập episode thứ tự **17–21** do **Lê Đức Lượng** phụ trách; đối chiếu bằng chứng, mã nguyên nhân và giả thuyết khác.
 - [x] Ghi phản biện 5/5 episode 17–21, đối chiếu kết luận Lượng ở commit 5bc6ebe: đồng ý 5/5 mã; đã bàn giao căn cứ qua [hồ sơ phản biện](2A202603168_triage.md).
-- [ ] Xác nhận Lượng đã nhận phản biện và giữ các kết luận/evidence thống nhất trong bản nhóm.
+- [x] Lượng đã xác nhận nhận phần 09–16 và chốt phản biện 17–21 trong commit 2554966; đang giữ evidence để hợp nhất 40/40. Bản triage nhóm cuối vẫn chờ và được kiểm riêng ở T4.
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
-| 17 | `04-id-L1240-25` | Đồng ý SNS | Đã đo độc lập, đối chiếu 5bc6ebe; [căn cứ](2A202603168_triage.md) | [ ] |
-| 18 | `02-id-L1319-46` | Đồng ý MDL | Đã đo độc lập, đối chiếu 5bc6ebe; [căn cứ](2A202603168_triage.md) | [ ] |
-| 19 | `04-id-L1230-25` | Đồng ý SNS | Đã đo độc lập, đối chiếu 5bc6ebe; [căn cứ](2A202603168_triage.md) | [ ] |
-| 20 | `01-size-L1182-8` | Đồng ý MDL | Đã đo độc lập, đối chiếu 5bc6ebe; [căn cứ](2A202603168_triage.md) | [ ] |
-| 21 | `03-id-L1329-47` | Đồng ý SNS | Đã đo độc lập, đối chiếu 5bc6ebe; [căn cứ](2A202603168_triage.md) | [ ] |
+| 17 | `04-id-L1240-25` | Đồng ý SNS | Đã đo độc lập, đối chiếu 5bc6ebe; [căn cứ](2A202603168_triage.md) | [x] |
+| 18 | `02-id-L1319-46` | Đồng ý MDL | Đã đo độc lập, đối chiếu 5bc6ebe; [căn cứ](2A202603168_triage.md) | [x] |
+| 19 | `04-id-L1230-25` | Đồng ý SNS | Đã đo độc lập, đối chiếu 5bc6ebe; [căn cứ](2A202603168_triage.md) | [x] |
+| 20 | `01-size-L1182-8` | Đồng ý MDL | Đã đo độc lập, đối chiếu 5bc6ebe; [căn cứ](2A202603168_triage.md) | [x] |
+| 21 | `03-id-L1329-47` | Đồng ý SNS | Đã đo độc lập, đối chiếu 5bc6ebe; [căn cứ](2A202603168_triage.md) | [x] |
 
 ## 4. Bàn giao và hoàn tất
 
@@ -71,11 +71,11 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 12/21 mục = 57.1%. Các mục người dùng tự nộp được giữ nguyên chưa tick, không thuộc hành động AI tự thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 13/21 mục = 61.9%. Các mục người dùng tự nộp được giữ nguyên chưa tick, không thuộc hành động AI tự thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
-**Phân loại:** 8/8 có mã và bằng chứng số, chờ Hùng phản biện · **Phản biện:** 5/5 đã đối chiếu với Lượng, chờ tích hợp bản nhóm · **Bàn giao:** [triage và phản biện Khoa](2A202603168_triage.md).
+**Phân loại:** 8/8 có mã và bằng chứng số, chờ Hùng phản biện · **Phản biện:** 5/5 đã chốt với Lượng (2554966) · **Bàn giao:** [triage và phản biện Khoa](2A202603168_triage.md).
 
-**Trạng thái hiện tại:** chờ Hùng phản biện 09–13 và Lượng tích hợp 09–16/nhận phản biện 17–21. Tiếp tục pull main để kiểm bàn giao mới.
+**Trạng thái hiện tại:** chờ Hùng phản biện 09–13, phần còn lại để Lượng hợp nhất đủ 40/40, fixes của Toàn và hồ sơ của Thắng. Đã kiểm độc lập metrics/slices hiện có: 10 dòng sequence, 40 ô recall theo lát và số có trọng số khớp; [bảng kiểm điều phối](2A202603168_coordinator_audit.md). Tiếp tục pull main để kiểm bàn giao mới.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
 
@@ -87,3 +87,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 - Hoàn thành phân tích 8 episode và phản biện độc lập 5 episode bằng nhãn, v1/v2, support, ego và BEV tính toán; không xác nhận quan sát camera. Phần nộp LMS/exit ticket/tag nộp do người dùng tự làm theo yêu cầu mới.
 
 - Đã chuẩn bị báo cáo cá nhân, ghi chú nói/chất vấn và dự thảo exit ticket; phát hiện/sửa 5 ID phản biện bị lệch trong file Hùng, không đánh dấu thay việc Hùng chưa làm. Người dùng đã nhận phần tự nộp.
+
+- Pull tới 043e211, xác nhận Lượng chốt phản biện 17–21 (2554966). Kiểm độc lập số liệu T2/T3 và trọng số đạt; các tệp triage/fixes/decision/PDF cuối chưa có tại lần kiểm này.
