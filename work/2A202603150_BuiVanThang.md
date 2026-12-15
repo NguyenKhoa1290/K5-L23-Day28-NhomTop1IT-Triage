@@ -32,8 +32,8 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 
 - [x] Nhận episode thứ tự **33–40** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
 - [x] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode (có hỗ trợ AI chạy script `evalkit`/BEV, lưu nháp tại `local/thang_triage_33_40.json`; nên rà thêm trên `error_triage.html` trước khi hợp nhất).
-- [ ] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng.
-- [ ] Xuất phần triage, bàn giao cho Lượng trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
+- [x] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng.
+- [x] Xuất và bàn giao 8 episode cho Lượng; Toàn đã chốt 33–37 tại 3c32024, Lượng tiếp nhận 33–40 và giữ SNS #40 tại 7a6436d. Không xác nhận thời điểm bàn giao đạt hạn phút 90.
 
 Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo episode lưu trong hồ sơ triage được phép; file báo cáo cá nhân chỉ dùng số tổng hợp.
 
@@ -71,10 +71,12 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 9/20 mục = 45.0%. Đã dựng PDF nháp và kiểm trực quan 5/5 trang; đã bổ sung trọng số, 3 phát hiện, quyết định đề xuất và ghi chú nói. Các mục chốt T4/đồng thuận nhóm/nộp bài vẫn chưa tick.
+**Tiến độ checklist:** 11/20 mục = 55.0%. Có PDF nháp, trọng số, 3 phát hiện và quyết định theo bàn giao Khoa; phần 33–40 đã được tiếp nhận. Các mục chốt T4 cả nhóm/nộp bài vẫn chưa tick.
 
 **Phân loại:** 8/8 (đã bàn giao JSON tại [2A202603150_triage.md](2A202603150_triage.md), trùng `5/5` đề xuất của Toàn cho `33–37`, chờ Toàn/Lượng xác nhận chốt) · **Phản biện:** 5/5 (đã kiểm độc lập `01–05`, đồng ý `5/5` mã nháp Hùng, chờ Hùng/Lượng chốt) · **Bàn giao gần nhất:** Lượng & Toàn / [2A202603150_triage.md](2A202603150_triage.md) (`33–40` + phản biện `01–05`); nhóm / bản khung T6 ([group_report.md](../report/team/group_report.md), [decision.md](../ket-qua/decision.md), [present_plan_168.md](present_plan_168.md)) / 15/12/2026 (GMT+7).
 
-**Vướng mắc hiện tại:** đang chờ dữ liệu đầu vào cuối từ nhóm để chốt T6: (1) Hùng đẩy file bàn giao triage `01–08` và chốt phản biện `01–05`; (2) Lượng hợp nhất đủ `ket-qua/triage.json` 40/40 và gửi thống kê nguyên nhân (hạn phút 90); (3) Toàn xác nhận chốt phản biện `33–37` và Khoa kiểm độc lập `ket-qua/fixes.csv` (mốc `fixes-d28`, phút 110); (4) Nhóm trưởng và cả nhóm xác nhận tên hiển thị class 4/5 (theo lưu ý kích thước ở `slices.md`), lý do trọng số `2:1` và quyết định Release/Hold/Rework để hoàn thiện `group_report.md`, `decision.md` và cập nhật bản cuối `ket-qua/present.pdf` (đã có PDF nháp 5 trang; chưa xác nhận nộp đúng hạn). Ghi thêm vấn đề của phần việc mình tại đây: [chưa có thêm].
+**Cập nhật tiếp nhận:** Toàn đã chốt 33–37 (3c32024); Lượng tiếp nhận đủ 33–40 và xác nhận #40 SNS, giữ ghi chú f23 có 21 điểm (7a6436d). Khoa bàn giao phương án Rework mô hình/nhãn/đồng bộ, Hold nguyên nhân vật lý cảm biến và trọng số 4–5=2, 1–3=1 (6245656).
+
+**Vướng mắc hiện tại:** Lượng chờ Hùng 01–08 để hợp nhất đủ 40/40; Hùng/Lượng chưa chốt đủ phản biện của Thắng. Toàn đổi fixes còn 29 thao tác (bỏ xóa vùng nghi SNS), Khoa cần kiểm lại bản mới. T6 có PDF nháp, dùng quyết định và trọng số theo bàn giao Khoa, còn chờ thống kê T4 cuối để xuất bản chốt. Chưa có bằng chứng trình bày/gửi exit ticket/LMS.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.

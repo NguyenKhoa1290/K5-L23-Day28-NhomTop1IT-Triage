@@ -9,12 +9,12 @@ Bản chuẩn bị có hỗ trợ AI, chưa xác nhận đã tập nói, đượ
 | 1 | 0:00–1:00 | Khoa | Câu hỏi độc lập, dữ liệu, giao thức, giới hạn lấy mẫu. |
 | 2 | 1:00–2:00 | Hùng | Recall giảm 3,59 điểm, precision giảm 0,97 điểm; IDSW tăng 45, Frag tăng 18. |
 | 3 | 2:00–3:15 | Hùng / Thắng | Class 5 mất 210/245 TP; trọng số 1–3=1, 4–5=2 làm mức giảm thành 5,42 điểm. Nêu lý do còn chờ nhóm xác nhận. |
-| 4 | 3:15–4:45 | Lượng / Toàn | Chỉ báo phần triage đã có; 30 thao tác sửa, căn cứ và giới hạn schema. Không đọc số cả nhóm khi chưa có bản hợp nhất. |
-| 5 | 4:45–6:00 | Thắng | Đề xuất Hold, căn cứ PRC theo đối chiếu lệch frame; điều kiện đo lại, ai tiếp nhận và điểm còn chờ. |
+| 4 | 3:15–4:45 | Lượng / Toàn | Chỉ báo phần triage đã có; 29 thao tác sửa, căn cứ và giới hạn schema. Không đọc số cả nhóm khi chưa có bản hợp nhất. |
+| 5 | 4:45–6:00 | Thắng | Đề xuất Rework, căn cứ PRC theo đối chiếu lệch frame; điều kiện đo lại, ai tiếp nhận và điểm còn chờ. |
 
 ## Chất vấn 2 phút: căn cứ cần nắm
 
-- Vì sao chưa Release? Recall/IDSW xấu đi và có lệch frame; chưa đủ căn cứ tách lỗi trước khi triển khai. Đây là đề xuất, không giả định nhóm đã đồng ý.
+- Vì sao đề xuất Rework? Recall/IDSW xấu đi và có lệch frame; chưa đủ căn cứ tách lỗi trước khi triển khai. Đây là đề xuất, không giả định nhóm đã đồng ý.
 - Vì sao không quy 3/8 MDL thành 37,5% phần giảm recall? Mẫu chỉ là phần v2, ưu tiên loại episode, đơn vị episode khác hộp/frame và có cơ chế chồng lấn.
 - Tại sao PRC dù có gap? Không dựa gap đơn thuần: khớp nhãn frame trước ở f23–27 tăng lên 30/30 đến 6/6 dự đoán, cùng frame chỉ 1 hộp/frame. Cần kiểm timestamp để tìm nguồn lệch.
 - Vì sao 0 điểm không luôn là LBL? Có thể mất điểm theo vùng hoặc che khuất; phải kiểm lịch sử, vùng xung quanh và cả v1/v2 trước khi sửa.
