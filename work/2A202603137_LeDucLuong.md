@@ -68,17 +68,17 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 8/18 mục = 44.4%. Đã kiểm `python check_setup.py` (`Sẵn sàng.`), tạo và đối chiếu khớp 40/40 `ket-qua/sample40.json` với `error_triage.html` mã `168`, hoàn thành và thống nhất phản biện `17–21` với Khoa (`5/5` đồng ý tại `2019d42`), hoàn thành và chốt phản biện `25–29` với Toàn (`5/5` đồng ý tại `c3187a5`), và đã tiếp nhận + kiểm rà `24/40` episode (Khoa `09–16`, Lượng `17–24`, Toàn `25–32`). Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 8/18 mục = 44.4%. Đã kiểm `python check_setup.py` (`Sẵn sàng.`), tạo và đối chiếu khớp 40/40 `ket-qua/sample40.json` với `error_triage.html` mã `168`, hoàn thành và chốt phản biện `17–21` với Khoa (`5/5` đồng ý tại `2019d42`), hoàn thành và chốt phản biện `25–29` với Toàn (`5/5` đồng ý tại `c3187a5`), và đã tiếp nhận + kiểm rà **`32/40` mảng JSON đầy đủ** (Khoa `09–16`, Lượng `17–24`, Toàn `25–32`, Thắng `33–40`); xác nhận đồng ý `#40 (04-miss-L1302-22)` là `SNS` (giữ ghi chú phụ `f=23` có `21` điểm của Thắng). Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
-**Phân loại:** 8/8 (đã thống nhất `17–21` với Khoa; lưu `local/luong_triage_17_24.json`: `2 MDL, 3 LBL, 3 SNS, 0 PRC`) · **Phản biện:** 5/5 (đã chốt `25–29` với Toàn) · **Hợp nhất nhóm hiện tại:** `24/40` (`09–16` Khoa, `17–24` Lượng, `25–32` Toàn; chờ Hùng `01–08` + phản biện `09–13` và Thắng `33–40` + phản biện `01–05`).
+**Phân loại:** 8/8 (đã thống nhất `17–21` với Khoa; lưu `local/luong_triage_17_24.json`: `2 MDL, 3 LBL, 3 SNS, 0 PRC`) · **Phản biện:** 5/5 (đã chốt `25–29` với Toàn) · **Hợp nhất nhóm hiện tại:** `32/40` JSON đã có (`09–16` Khoa, `17–24` Lượng, `25–32` Toàn, `33–40` Thắng → tạm cộng `12 MDL, 8 LBL [1 tạm], 7 SNS, 5 PRC`); **chỉ còn chờ mảng JSON `01–08` của Hùng** (Thắng đã phản biện độc lập đồng ý `5/5` mã nháp `01–05` tại `work/2A202603150_triage.md`).
 
-**Ứng viên `LBL` tạm tổng hợp từ 24/40 đã nhận (chuyển sớm cho Toàn rà, chưa chốt danh sách cuối):**
-- `#14 (01-id-L1324-38)` & `#22 (01-id-L1329-38)`: cặp tráo ID nhãn `L1324↔L1329` tại `f=38` (cả Khoa và Lượng đã kiểm chéo cùng số đo bước nhảy `7.57 m`).
-- `#23 (05-id-L1427-33)`: tráo ID nhãn `L1427↔L1423` tại `f=33` (nhảy ngang làn `4.09 m` / `+3.80 m`).
-- `#24 (01-cls-L1434-58)`: nhãn trùng lặp `L1434` (`cls=1`) chồng khít lên `L1404` (`cls=2`) tại `f=56–59`, BEV IoU `0.908–0.935` (ứng viên `delete_label`).
-- `#13 (01-cls-L1116-0)` *(mã tạm LBL từ Khoa)*: giữ nguyên chưa sửa `set_class 2→1` khi chưa có bảng class chính thức/camera.
-- `#26 (01-fp-P20206-33)` *(từ Toàn)*: thiếu nhãn 6 frame `f=33–38` — không có thao tác tạo hộp trong `fixes.csv`, chuyển thành khuyến nghị báo cáo.
+**Ứng viên `LBL` tổng hợp từ 32/40 đã nhận (Toàn đã tiếp nhận trong `work/2A202603121_triage.md` và `ket-qua/fixes.csv`):**
+- `#14 (01-id-L1324-38)` & `#22 (01-id-L1329-38)`: cặp tráo ID nhãn `L1324↔L1329` tại `f=38` (đã đưa vào `fixes.csv` dòng 4–7).
+- `#23 (05-id-L1427-33)`: tráo ID nhãn `L1427↔L1423` tại `f=33` (đã đưa vào `fixes.csv` dòng 8–11).
+- `#24 (01-cls-L1434-58)`: nhãn trùng lặp `L1434` (`cls=1`) đè lên `L1404` (`cls=2`) tại `f=56–59`, BEV IoU `0.908–0.935` (đã đưa vào `fixes.csv` dòng 3).
+- `#13 (01-cls-L1116-0)` *(mã tạm LBL từ Khoa, Hùng đồng ý `65ec711`)*: giữ ngoài `fixes.csv` khi chưa có bảng class chính thức/camera.
+- `#26 (01-fp-P20206-33)` *(Toàn)*, `#33 (04-fp-P20155-21)` & `#34 (05-fp-P20034-7)` *(Thắng, Toàn đồng ý `3c32024`)*: 3 ca thiếu nhãn vật thể thật — không có thao tác `add_label` trong `fixes.csv`, chuyển thành khuyến nghị trong báo cáo nhóm.
 
-**Vướng mắc hiện tại:** chờ Hùng đẩy phân loại `01–08` & phản biện `09–13` của Khoa, và Thắng đẩy phân loại `33–40` & phản biện `01–05` của Hùng để hợp nhất đủ `40/40` vào `ket-qua/triage.json`, bàn giao danh sách `LBL` đầy đủ cho Toàn và bảng thống kê nguyên nhân cho Thắng trước phút 90.
+**Vướng mắc hiện tại:** chỉ còn chờ Phạm Văn Hùng đẩy mảng JSON chính thức `01–08` (từ `local/triage_2A202603161_PhamVanHung_01-08.json`) để Lượng hợp nhất đủ `40/40` vào `ket-qua/triage.json`, kiểm `40/40` duy nhất và có số, rồi bàn giao bảng thống kê cuối cho Thắng (`group_report.md`, `present.pdf`) và danh sách `LBL` cuối cho Toàn/Khoa.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
