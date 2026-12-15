@@ -51,11 +51,11 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
-| 09 | 02-yaw-L1142-6 | [chưa kiểm] | [chưa có] | [ ] |
-| 10 | 03-id-L1334-48 | [chưa kiểm] | [chưa có] | [ ] |
-| 11 | 04-id-L1183-25 | [chưa kiểm] | [chưa có] | [ ] |
-| 12 | 01-cls-L1116-0 | [chưa kiểm] | [chưa có] | [ ] |
-| 13 | 01-id-L1324-38 | [chưa kiểm] | [chưa có] | [ ] |
+| 09 | 04-id-P20227-39 | [chưa kiểm] | [chưa có] | [ ] |
+| 10 | 02-yaw-L1142-6 | [chưa kiểm] | [chưa có] | [ ] |
+| 11 | 03-id-L1334-48 | [chưa kiểm] | [chưa có] | [ ] |
+| 12 | 04-id-L1183-25 | [chưa kiểm] | [chưa có] | [ ] |
+| 13 | 01-cls-L1116-0 | [chưa kiểm] | [chưa có] | [ ] |
 
 ## 4. Bàn giao và hoàn tất
 
