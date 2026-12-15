@@ -67,7 +67,7 @@ Recall = TP / số hộp nhãn. Precision = TP / số hộp dự đoán. Cùng m
 | sequence_04 | 1.422 | 1.099 | 1.071 | 75,3% (1.071/1.422) | 97,5% (1.071/1.099) | 20 | 54 |
 | sequence_05 | 1.498 | 1.286 | 1.261 | 84,2% (1.261/1.498) | 98,1% (1.261/1.286) | 16 | 43 |
 
-Số theo sequence của cả hai bản cũng khớp `per_sequence` trong `model_report.json`. Recall v2 thấp hơn v1 ở cả 5 sequence; sequence_03 thấp nhất ở cả hai bản (75,2% → 71,4%) và có precision thấp nhất (86,4% → 85,1%).
+Số theo sequence của cả hai bản cũng khớp `per_sequence` trong `model_report.json`. Lưu ý làm tròn: thẻ 1 của error_triage.html hiển thị sequence_05 v1 là 85,9% / 98,9%, vì làm tròn lại số công bố 0,8585 / 0,9885; tính từ số đếm thì 1.286/1.498 = 85,85% → 85,8% và 1.286/1.301 = 98,85% → 98,8%. Số đếm TP/GT/Pred giống nhau, chênh lệch chỉ do làm tròn hai lần. Recall v2 thấp hơn v1 ở cả 5 sequence; sequence_03 thấp nhất ở cả hai bản (75,2% → 71,4%) và có precision thấp nhất (86,4% → 85,1%).
 
 ## Giao thức đã kiểm
 
