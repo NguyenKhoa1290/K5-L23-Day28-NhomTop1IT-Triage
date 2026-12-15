@@ -22,27 +22,27 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 - [x] T2 · trước phút 30: hoàn thiện ket-qua/metrics_repro.md từ templates/metrics_repro.md; đủ v1/v2, 5 sequence và gộp, tỉ lệ có tử số/mẫu số, số đếm IDSW/Frag và đối chiếu công bố. Bàn giao cho Khoa và Thắng.
 - [x] T3 · trước phút 45: hoàn thiện ket-qua/slices.md từ mẫu; ít nhất 4 lát, cùng điều kiện lọc nhãn v1/v2; mỗi recall có a/b; ghi ít mẫu khi mẫu số dưới 30.
 - [x] T3 · trước phút 45: phân tích vị trí đầu/giữa/cuối sequence và khoảng đứt; chỉ ra lát làm thay đổi kết luận và lát thấp ở cả hai bản. Chuyển phát hiện cho Lượng và Thắng.
-- [ ] T6 · trước phút 135: tính recall có trọng số class dương; dùng cùng trọng số cho v1/v2, ghi lý do và tử số/mẫu số; bàn giao bảng so với recall thường cho Thắng, báo IDSW riêng.
+- [x] T6 · trước phút 135: tính recall có trọng số class dương; dùng cùng trọng số cho v1/v2, ghi lý do và tử số/mẫu số; bàn giao bảng so với recall thường cho Thắng, báo IDSW riêng.
 
 ## 2. Phân loại 8 episode — phút 45–90
 
-- [ ] Nhận episode thứ tự **01–08** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
-- [ ] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode.
-- [ ] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng.
-- [ ] Xuất phần triage, bàn giao cho Lượng trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
+- [x] Nhận episode thứ tự **01–08** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
+- [x] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode.
+- [x] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng.
+- [x] Xuất phần triage, bàn giao cho Lượng trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
 
 Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo episode lưu trong hồ sơ triage được phép; file báo cáo cá nhân chỉ dùng số tổng hợp.
 
 | STT mẫu | ID episode thật | Đã xem | Có mã + bằng chứng số | Đã thống nhất sau phản biện | Tham chiếu triage / ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| 01 | 03-id-L1329-51 | [ ] | [ ] | [ ] | nháp SNS trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
-| 02 | 04-id-P20164-23 | [ ] | [ ] | [ ] | nháp MDL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
-| 03 | 01-id-P20116-20 | [ ] | [ ] | [ ] | nháp LBL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
-| 04 | 01-id-P20271-54 | [ ] | [ ] | [ ] | nháp LBL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
-| 05 | 05-yaw-L1184-6 | [ ] | [ ] | [ ] | nháp MDL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
-| 06 | 02-id-L1221-24 | [ ] | [ ] | [ ] | nháp MDL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
-| 07 | 03-id-P20066-18 | [ ] | [ ] | [ ] | nháp MDL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
-| 08 | 03-id-L1140-15 | [ ] | [ ] | [ ] | nháp MDL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
+| 01 | 03-id-L1329-51 | [x] | [x] | [x] Thắng đồng ý (ec8b58c) | SNS; xuất từ error_triage.html, gửi Lượng 15/12/2026; sửa evidence f38–50 theo góp ý Thắng |
+| 02 | 04-id-P20164-23 | [x] | [x] | [x] Thắng đồng ý (ec8b58c) | MDL; xuất từ error_triage.html, gửi Lượng 15/12/2026 |
+| 03 | 01-id-P20116-20 | [x] | [x] | [x] Thắng đồng ý (ec8b58c) | LBL; xuất từ error_triage.html, gửi Lượng 15/12/2026 |
+| 04 | 01-id-P20271-54 | [x] | [x] | [x] Thắng đồng ý (ec8b58c) | LBL; xuất từ error_triage.html, gửi Lượng 15/12/2026 |
+| 05 | 05-yaw-L1184-6 | [x] | [x] | [x] Thắng đồng ý (ec8b58c) | MDL; xuất từ error_triage.html, gửi Lượng 15/12/2026 |
+| 06 | 02-id-L1221-24 | [x] | [x] | không thuộc phần phản biện bắt buộc | MDL; xuất từ error_triage.html, gửi Lượng 15/12/2026 |
+| 07 | 03-id-P20066-18 | [x] | [x] | không thuộc phần phản biện bắt buộc | MDL; xuất từ error_triage.html, gửi Lượng 15/12/2026 |
+| 08 | 03-id-L1140-15 | [x] | [x] | không thuộc phần phản biện bắt buộc | MDL; xuất từ error_triage.html, gửi Lượng 15/12/2026 |
 
 ## 3. Phản biện chéo tối thiểu 5 episode
 
@@ -67,9 +67,9 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 6/17 mục = 35,3%. metrics_repro.md và slices.md đã push (c10c437, fd090a8, cffed71) và được Khoa kiểm độc lập đạt (work/2A202603168_coordinator_audit.md); phản biện 09–13 được Khoa chấp nhận (65ec711). Recall có trọng số đã được Khoa tính lại khớp, nhưng lý do chọn trọng số chưa chốt nên chưa tick. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 11/17 mục = 64,7%. T2/T3 đã push và được Khoa kiểm đạt; phân loại 8/8 đã gửi Lượng (Thắng đồng ý 5/5 mã ở 01–05); phản biện 09–13 được Khoa chấp nhận (65ec711). Recall có trọng số: Khoa chốt lý do (work/2A202603168_decision_handoff.md), Thắng đưa vào báo cáo nhóm. Đã đo lệch frame theo decision.md: chỉ sequence_03 f23–30, như nhau ở v1/v2. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
-**Phân loại:** 8/8 bản nháp, chờ xuất từ error_triage.html gửi Lượng · **Phản biện:** 5/5 đã chốt · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
+**Phân loại:** 8/8 đã gửi Lượng (2 LBL, 5 MDL, 1 SNS) · **Phản biện:** 5/5 đã chốt · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
 
 **Vướng mắc hiện tại:** mẫu 40 chưa được chốt trong ket-qua/; Lượng cần tạo/đối chiếu trước khi điền ID thật. Ghi thêm vấn đề của phần việc mình tại đây: [điền].
 

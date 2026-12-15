@@ -67,6 +67,15 @@ Các ô in đậm có recall dưới 75% ở cả hai bản: sequence_03 giữa 
 
 Lát gần khoảng đứt (±2 frame) có recall cao hơn phần còn lại ở cả hai bản và giảm tương đương (−3,7 so với −3,6 điểm). Với định nghĩa này, khoảng đứt không giải thích phần giảm recall từ v1 sang v2. Chưa kiểm riêng hai khoảng đứt dài khoảng 13,5 s (sequence_03 frame 5, sequence_05 frame 20) và tác động lên IDSW/Frag ở hai bên khoảng đứt; việc này cần làm khi phân loại episode.
 
+## Kiểm lệch frame giữa nhãn và dự đoán (đo lại cùng frame, theo decision.md)
+
+Phép đo: với mỗi frame f, khớp dự đoán của frame f lần lượt với nhãn của frame f−1, f và f+1 (cùng `match_boxes`, BEV IoU ≥ 0,3); đánh dấu frame khi số cặp khớp với nhãn frame lân cận nhiều hơn với nhãn cùng frame. Chạy cho cả 5 sequence, cả v1 và v2.
+
+- **Chỉ sequence_03, frame 23–30 (8 frame)** bị lệch, và lệch đúng +1 frame: dự đoán ở frame f khớp nhãn frame f−1. Ví dụ f23: v1 31 cặp với nhãn f22 so với 1 cặp cùng frame (v2: 30 so với 1); f30: 6 so với 1. sequence_01, 02, 04, 05: 0 frame lệch ở cả hai bản.
+- Khoảng lệch bắt đầu 2 frame sau khoảng đứt f21 (2.000 ms) của sequence_03.
+- Trong f23–30 có 83 hộp nhãn; khớp cùng frame chỉ 7/83 ở **cả v1 và v2**. Nếu ghép dự đoán frame f với nhãn frame f−1 thì khớp 99/107 (v1) và 98/107 (v2) hộp nhãn của f22–29. 57/83 hộp nhãn f23–30 có 0 điểm LiDAR, phù hợp với nhãn đặt sai thời điểm.
+- Hệ quả: khoảng lệch làm khoảng 76 hộp nhãn bị tính là miss ở **cả hai bản như nhau**, nên kéo recall tuyệt đối của sequence_03 xuống nhưng không đóng góp vào phần giảm v1 → v2 (cùng 7/83 TP ở hai bản). Không tự dịch nhãn để tính lại recall chính thức; cần đầu mối dữ liệu kiểm timestamp/ghép khung sau gap rồi chạy lại cả v1/v2.
+
 ## Lát nào suy giảm nhiều nhất từ v1 sang v2?
 
 **Class 5**: 84,5% (441/522) → 44,3% (231/522), mất 210 hộp. Đây là 210/245 hộp v1 khớp mà v2 không khớp, và mức giảm xuất hiện ở cả 5 sequence. Khi bỏ class 5, recall chỉ đổi từ 83,3% (5.242/6.294) xuống 82,7% (5.207/6.294). Lát này làm thay đổi kết luận: phần giảm recall gộp (83,4% → 79,8%) tập trung ở một class chứ không giảm đều. Theo quy ước tạm, class 5 là Cyclist. Model report ghi "v2 ổn định hơn ở xe lớn"; với cùng quy ước, class 2 (tạm: Truck) giữ 202/222 và class 3 (tạm: Bus) giữ 125/155 ở cả hai bản, tức không đổi chứ không tốt hơn, trong khi class 5 giảm mạnh. Nhận định này phụ thuộc ánh xạ tạm.
