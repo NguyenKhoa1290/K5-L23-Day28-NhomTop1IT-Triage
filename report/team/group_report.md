@@ -1,6 +1,6 @@
 # Báo cáo gửi đội mô hình — Top1IT · Mã 168
 
-**Ngày:** 15/12/2026 (GMT+7). **Hồ sơ T6:** đã kiểm triage 40/40; chờ nhóm rà và nộp, chưa xác nhận đồng thuận tập thể. [Phân công](../../TEAM.md) · [Tiến độ](../../work/README.md).
+**Ngày:** 15/12/2026 (GMT+7). **Hồ sơ T6:** đã kiểm triage 40/40; **Hold đã được Thắng xác nhận**; chờ rà/nộp bài. [Phân công](../../TEAM.md) · [Tiến độ](../../work/README.md).
 
 | Thành viên | MSSV | Phụ trách |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 
 ## Kết luận (2 câu)
 
-Recall v2 giảm 3,59 điểm phần trăm, class 5 mất ròng 210/245 TP; IDSW tăng 49 lên 94. Theo [bàn giao Khoa](../../work/2A202603168_pdf_review.md), đề xuất **Hold phát hành**, **Rework mô hình/nhãn/đồng bộ**, rồi đo lại trước khi xét Release; chưa quy toàn bộ giảm recall cho từng nguyên nhân.
+Recall v2 giảm 3,59 điểm phần trăm, class 5 mất ròng 210/245 TP; IDSW tăng 49 lên 94. Thắng xác nhận **Hold phát hành**, giữ **Rework mô hình/nhãn/đồng bộ** là công việc khắc phục, rồi đo lại trước khi xét Release; chưa quy toàn bộ giảm recall cho từng nguyên nhân.
 
 ## Chỉ số và nguyên nhân
 
@@ -40,6 +40,6 @@ Giao thức: BEV IoU ≥0,3, khớp tham lam không xét class; cộng tử số
 
 Trọng số theo [Hùng/Khoa](../../work/2A202603168_decision_handoff.md): class 1–3=1, 4–5=2, ưu tiên nhóm dễ bị tổn thương theo ánh xạ tạm; chưa hiệu chỉnh theo rủi ro thực nghiệm. Cùng bộ trọng số dương: **v1 7231/8658=83,52%; v2 6762/8658=78,10%**, giảm **5,42 điểm** (recall thường giảm 3,59); IDSW báo riêng. Giữ mã class vì tên 4/5 còn nghi đảo, không đổi số liệu theo suy đoán tên.
 
-## Quyết định có điều kiện
+## Quyết định: Hold
 
-**Hold phát hành; Rework mô hình/nhãn/đồng bộ.** Lượng đã hợp nhất 40/40; đội mô hình/đầu mối dữ liệu sửa; Hùng đo lại trên cùng phiên bản GT và giao thức, v2 không thấp hơn v1 về recall tổng/class 5, không cao hơn về IDSW. Baseline phải tính lại nếu GT đổi; đây là điều kiện đề xuất, chưa là ngưỡng coach. Chi tiết [decision.md](../../ket-qua/decision.md); [PDF 5 trang](../../ket-qua/present.pdf) đã cập nhật T4, chờ nhóm rà/nộp.
+**Hold phát hành**, Thắng xác nhận ngày 15/12/2026; Rework mô hình/nhãn/đồng bộ là việc cần làm. Lượng đã hợp nhất 40/40; đội mô hình/đầu mối dữ liệu sửa; Hùng đo lại trên cùng phiên bản GT và giao thức, v2 không thấp hơn v1 về recall tổng/class 5, không cao hơn về IDSW. Baseline phải tính lại nếu GT đổi; đây là điều kiện đề xuất, chưa là ngưỡng coach. Chi tiết [decision.md](../../ket-qua/decision.md); [PDF 5 trang](../../ket-qua/present.pdf) đã cập nhật T4, chờ nhóm rà/nộp.

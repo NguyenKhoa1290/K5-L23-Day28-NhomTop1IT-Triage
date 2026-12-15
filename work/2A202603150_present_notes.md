@@ -33,3 +33,7 @@ Chờ Lượng hợp nhất triage.json, Hùng/Toàn xác nhận phản biện v
 ## Bổ sung từ Hùng de9c600
 
 Trong seq03 f23–30, cùng frame v1/v2 đều 7/83 TP; Thắng đã kiểm độc lập bằng load_seq/match_all. Không nói lỗi lệch frame này giải thích phần suy giảm recall v2: nó làm thấp recall tuyệt đối của cả hai bản, còn chênh TP ở đoạn kiểm là 0. Kiểm dịch frame là chẩn đoán, không thay chỉ số chính thức.
+
+## Quyết định đã xác nhận
+
+Thắng chốt Hold ngày 15/12/2026. Khi trình bày kết luận, nói “Quyết định là Hold phát hành v2; cần khắc phục mô hình, nhãn và đồng bộ, rồi đánh giá lại theo điều kiện đã nêu”. Không còn gọi Hold là phương án chờ chốt; chưa xác nhận đã trình bày/nộp.

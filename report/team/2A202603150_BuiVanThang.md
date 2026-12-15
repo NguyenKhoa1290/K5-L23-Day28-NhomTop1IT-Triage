@@ -57,3 +57,7 @@ Tiếp nhận phép kiểm Hùng de9c600 và kiểm độc lập seq03 f23–30:
 ## Kết quả bàn giao T6 sau hợp nhất T4
 
 Đã nhận 959a436, kiểm triage.json đủ 40 ID duy nhất, đúng mẫu 168, evidence có số 40/40: MDL 17/40, LBL 10/40, SNS 8/40, PRC 5/40. Năm mã phản biện 01–05 được giữ trong bản hợp nhất. Đã cập nhật bảng nguyên nhân báo cáo nhóm, quyết định và PDF 5 trang, kiểm lại dàn A4 một trang và bố cục PDF trước khi bàn giao qua Git cho Khoa. Giữ mã tạm, giới hạn lấy mẫu và trạng thái chưa xác nhận đồng thuận/trình bày/nộp. Các mô tả thiếu T4 ở phần lịch sử đã được thay thế bởi kết quả này.
+
+## Xác nhận quyết định cuối
+
+Ngày 15/12/2026, Thắng xác nhận trực tiếp trong hội thoại: **“Quyết định là Hold”**. Đã cập nhật decision.md, báo cáo nhóm và PDF theo Hold phát hành v2; Rework mô hình/nhãn/đồng bộ là công việc khắc phục trước lần xét tiếp theo. Chưa xác nhận đã trình bày, gửi exit ticket hoặc nộp LMS.

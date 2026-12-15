@@ -21,7 +21,7 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 - [x] Trước T6: chuẩn bị bố cục báo cáo một trang và 5 slide; nhận metrics/slices từ Hùng, thống kê nguyên nhân từ Lượng, căn cứ sửa từ Toàn; dùng student_pack_review.md làm minh chứng kiểm ban đầu, không gán thành tích cho người chưa làm.
 - [x] T6 · phút 110–135: hoàn thiện report/team/group_report.md, đủ tên/MSSV, 2 câu kết luận, recall/precision/IDSW/Frag, phân bố nguyên nhân, căn cứ sửa và 3 phát hiện kèm số, khuyến nghị, ưu tiên.
 - [x] T6: đưa recall có trọng số và lý do chọn trọng số từ Hùng vào báo cáo; so với recall thường, báo IDSW riêng. Nêu giới hạn mẫu v2, không quy trực tiếp tỉ lệ nguyên nhân thành phần giảm recall.
-- [ ] T6 · trước phút 135: hoàn thiện ket-qua/decision.md từ mẫu; thống nhất Release/Hold/Rework với bằng chứng, điều kiện, người phụ trách và phép đo tiếp theo.
+- [x] Hoàn thiện ket-qua/decision.md: Thắng xác nhận quyết định **Hold** trực tiếp trong hội thoại ngày 15/12/2026; có bằng chứng, điều kiện, đầu mối và phép đo tiếp theo. Không xác nhận mốc giờ nộp trong lab.
 - [x] T6 · phút 135: xuất ket-qua/present.pdf gồm 5 slide, mở kiểm PDF và thống nhất số liệu với hồ sơ; bàn giao báo cáo, quyết định và PDF cho Khoa.
 - [ ] Phút 135–175: phân phần nói/hỗ trợ; tổ chức trình bày 6 phút và chất vấn 2 phút theo lịch lớp, dùng số đã kiểm chứng.
 
@@ -73,13 +73,13 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 17/21 mục = 81.0%. Đã kiểm triage 40/40, cập nhật báo cáo/PDF 5 trang và bàn giao qua Git. Chưa xác nhận đồng thuận tập thể, trình bày hoặc nộp LMS/exit ticket.
+**Tiến độ checklist:** 18/21 mục = 85.7%. T4 đủ 40/40, hồ sơ T6 đã cập nhật và quyết định Hold được Thắng xác nhận. Còn trình bày, gửi exit ticket và nộp LMS chưa có xác nhận.
 
 **Phân loại:** 8/8 (đã bàn giao JSON tại [2A202603150_triage.md](2A202603150_triage.md), trùng `5/5` đề xuất của Toàn cho `33–37`, Toàn chốt 33–37, Lượng tiếp nhận 33–40 tại 7a6436d) · **Phản biện:** 5/5 (đã kiểm độc lập `01–05`, đồng ý `5/5` mã nháp Hùng, chờ Hùng/Lượng chốt) · **Bàn giao gần nhất:** Lượng & Toàn / [2A202603150_triage.md](2A202603150_triage.md) (`33–40` + phản biện `01–05`); nhóm / bản khung T6 ([group_report.md](../report/team/group_report.md), [decision.md](../ket-qua/decision.md), [present_plan_168.md](present_plan_168.md)) / 15/12/2026 (GMT+7).
 
 **Cập nhật tiếp nhận:** Toàn đã chốt 33–37 (3c32024); Lượng tiếp nhận đủ 33–40 và xác nhận #40 SNS, giữ ghi chú f23 có 21 điểm (7a6436d). Khoa bàn giao phương án Hold phát hành kèm Rework mô hình/nhãn/đồng bộ, Hold nguyên nhân vật lý cảm biến và trọng số 4–5=2, 1–3=1 (6245656).
 
-**Vướng mắc hiện tại:** Khoa đã bổ sung JSON hỗ trợ 01–08 tại c4ab8fa; Thắng đã đối chiếu 5/5 mã khớp phản biện. Chờ Lượng rà/hợp nhất triage.json 40/40 và xác nhận chốt. Toàn đổi fixes còn 29 thao tác (bỏ xóa vùng nghi SNS), Khoa đã kiểm lại bản 29/29 hợp lệ, 0 lỗi (cde4e40). T6 có PDF nháp, dùng quyết định và trọng số theo bàn giao Khoa, còn chờ thống kê T4 cuối để xuất bản chốt. Chưa có bằng chứng trình bày/gửi exit ticket/LMS.
+**Vướng mắc hiện tại:** không còn thiếu đầu vào T4 hoặc quyết định. Còn chờ xác nhận đã trình bày, gửi exit ticket và nộp LMS; giữ ba mục này chưa tick.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
 
@@ -90,3 +90,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 **Chốt đầu vào T4 (959a436):** kiểm đúng 40 ID duy nhất theo sample, evidence có số 40/40; MDL 17/40, LBL 10/40, SNS 8/40, PRC 5/40. Đối chiếu 5 mã 01–05 của Thắng được giữ trong bản Lượng hợp nhất; chốt kiểm phản biện theo hồ sơ Git. Bàn giao báo cáo nhóm, decision và PDF cập nhật cho Khoa qua Git, không xác nhận mốc giờ nộp. Các ghi chú thiếu T4 phía trên là lịch sử đã được thay thế.
 
 **Chuẩn bị exit ticket:** đã điền 3 câu trả lời kỹ thuật có căn cứ trong báo cáo cá nhân từ kết quả kiểm episode; có ghi AI hỗ trợ và yêu cầu Thắng tự rà. Mục gửi exit ticket vẫn chưa tick vì không có xác nhận gửi; checklist giữ 17/21.
+
+**Chốt quyết định:** Thắng xác nhận “Quyết định là Hold” trong hội thoại ngày 15/12/2026. Đã cập nhật đồng bộ decision.md, báo cáo nhóm và PDF; Rework là việc khắc phục, không phải quyết định phát hành thay thế. Các ghi chú chờ quyết định ở trên là lịch sử trước xác nhận này.
