@@ -36,9 +36,9 @@ Kế hoạch hiện hành dùng **student_pack/**, **error_triage.html** và **e
 
 - [x] student_pack đã qua python check_setup.py, kết quả Sẵn sàng.
 - [x] Tái lập v1/v2 khớp công bố; ghi bằng chứng tại student_pack_review.md.
-- [ ] Lượng chốt sample40.json và bàn giao ID; hiện ket-qua/ chưa có bản mẫu.
+- [x] Lượng đã đẩy sample40.json mã 168 (32e495d); Khoa đã kiểm CLI và nguyên hàm giao diện, khớp 40/40 ID/thứ tự, nhận đúng phần được giao.
 
-Hai việc đã kiểm ở trên là chuẩn bị chung có hỗ trợ AI, không đánh dấu thay phần chuyên môn của từng thành viên. Chỉ tick khi đã kiểm sản phẩm.
+Các việc đã kiểm ở trên là chuẩn bị chung có hỗ trợ AI, không đánh dấu thay phần chuyên môn của từng thành viên. Chỉ tick khi đã kiểm sản phẩm.
 
 ## Mốc bàn giao
 
@@ -46,8 +46,8 @@ Hai việc đã kiểm ở trên là chuẩn bị chung có hỗ trợ AI, khôn
 - [ ] Phút 30: Hùng bàn giao tái lập v1/v2 gộp và theo sequence, tỉ lệ có tử số/mẫu số.
 - [ ] Phút 45: Hùng bàn giao ít nhất 4 lát và phân tích thời gian/khoảng đứt.
 - [ ] Phút 90: Lượng bàn giao triage và mẫu 40; đủ 40/40, bằng chứng có số 40/40; mỗi người phản biện ít nhất 5 episode.
-- [ ] Phút 110: Toàn bàn giao fixes.csv hợp lệ, tối đa 30 thao tác; Khoa thực hiện mốc fixes-d28 theo SUBMISSION.md.
-- [ ] Phút 135: Thắng bàn giao báo cáo nhóm, quyết định và PDF 5 slide; đủ 5 báo cáo cá nhân; Khoa thực hiện mốc nop-d28.
+- [ ] Phút 110: Toàn bàn giao fixes.csv hợp lệ, tối đa 30 thao tác; Khoa kiểm hồ sơ; người dùng tự thực hiện mốc nộp fixes-d28 theo SUBMISSION.md.
+- [ ] Phút 135: Thắng bàn giao báo cáo nhóm, quyết định và PDF 5 slide; đủ 5 báo cáo cá nhân; Khoa kiểm hồ sơ; người dùng tự thực hiện mốc nộp nop-d28.
 - [ ] Phút 135–175: trình bày và chất vấn theo lịch lớp.
 - [ ] Phút 175–180: cả 5 người gửi exit ticket; mỗi người nộp URL repo lên LMS theo thông báo coach.
 
@@ -67,3 +67,7 @@ Chỉ tick khi đã kiểm chứng. Xem [báo cáo nhóm](../report/team/group_r
 | 135 | 13:22:39 | T6 — báo cáo, decision.md, present.pdf, tag nop-d28 |
 | 175 | 14:02:39 | Kết thúc trình bày/chất vấn, bắt đầu exit ticket |
 | 180 | 14:07:39 | Kết thúc lab, gửi exit ticket |
+
+## Bàn giao của Khoa trên Git
+
+Đã hoàn thành [phân loại 09–16 và phản biện 17–21](2A202603168_triage.md), [báo cáo cá nhân](../report/team/2A202603168_NguyenDangKhoa.md) và [ghi chú nói/chất vấn](2A202603168_present_notes.md). Chờ Hùng phản biện 09–13, Lượng tích hợp triage nhóm, Toàn bàn giao fixes và Thắng hoàn thiện hồ sơ. Phần nộp LMS/exit ticket/tag nộp do người dùng tự làm theo xác nhận mới.

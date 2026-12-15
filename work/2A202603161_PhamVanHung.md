@@ -74,3 +74,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 **Vướng mắc hiện tại:** mẫu 40 chưa được chốt trong ket-qua/; Lượng cần tạo/đối chiếu trước khi điền ID thật. Ghi thêm vấn đề của phần việc mình tại đây: [điền].
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
+
+**Kiểm điều phối của Khoa:** đã sửa ánh xạ ID của các dòng phản biện 09–13 theo đúng sample40.json (bản trước lệch 1 vị trí). Chỉ sửa ID, giữ nguyên trạng thái chưa kiểm và các nội dung của Hùng. Dùng mẫu gốc làm chuẩn khi phản biện.

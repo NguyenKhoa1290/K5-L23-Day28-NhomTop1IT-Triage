@@ -63,15 +63,15 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 4. Bàn giao và hoàn tất
 
-- [ ] Kiểm sản phẩm phụ trách đúng đường dẫn, có nguồn số liệu và ghi phần còn thiếu; bàn giao cho người nhận.
-- [ ] Điền file báo cáo cá nhân trước phút 135; phân biệt việc tự làm và việc hỗ trợ.
-- [ ] Chuẩn bị phần trình bày / câu trả lời chất vấn có căn cứ theo phân công nhóm.
+- [x] Kiểm phần triage/phản biện và báo cáo cá nhân đúng đường dẫn, có nguồn và giới hạn; bàn giao qua Git. Các mục kiểm toàn bộ hồ sơ nhóm vẫn theo checklist T4–T6 riêng.
+- [x] Hoàn thiện báo cáo cá nhân bằng kết quả thực tế, ghi rõ hỗ trợ AI, phần đã bàn giao và phần chưa chốt; không ghi đã nộp hoặc trải nghiệm cá nhân chưa được xác nhận.
+- [x] Chuẩn bị [phần mở đầu và câu trả lời chất vấn](2A202603168_present_notes.md); chưa xác nhận đã tập nói/trình bày. Dự thảo exit ticket có căn cứ ở báo cáo để Khoa rà và tự gửi.
 - [ ] Phần người dùng tự thực hiện: rà câu trả lời exit ticket và gửi theo kênh coach; AI chỉ hỗ trợ chuẩn bị bản nháp có căn cứ.
 - [ ] Phần người dùng tự thực hiện: nộp URL repo lên LMS bằng tài khoản cá nhân theo hạn coach xác nhận.
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 9/21 mục = 42.9%. Các mục người dùng tự nộp được giữ nguyên chưa tick, không thuộc hành động AI tự thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 12/21 mục = 57.1%. Các mục người dùng tự nộp được giữ nguyên chưa tick, không thuộc hành động AI tự thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
 **Phân loại:** 8/8 có mã và bằng chứng số, chờ Hùng phản biện · **Phản biện:** 5/5 đã đối chiếu với Lượng, chờ tích hợp bản nhóm · **Bàn giao:** [triage và phản biện Khoa](2A202603168_triage.md).
 
@@ -85,3 +85,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 - Đã nhận đúng 09–16 và phản biện 17–21. Đây là nhận đầu việc, chưa xác nhận nguyên nhân hoặc đã đọc BEV.
 
 - Hoàn thành phân tích 8 episode và phản biện độc lập 5 episode bằng nhãn, v1/v2, support, ego và BEV tính toán; không xác nhận quan sát camera. Phần nộp LMS/exit ticket/tag nộp do người dùng tự làm theo yêu cầu mới.
+
+- Đã chuẩn bị báo cáo cá nhân, ghi chú nói/chất vấn và dự thảo exit ticket; phát hiện/sửa 5 ID phản biện bị lệch trong file Hùng, không đánh dấu thay việc Hùng chưa làm. Người dùng đã nhận phần tự nộp.

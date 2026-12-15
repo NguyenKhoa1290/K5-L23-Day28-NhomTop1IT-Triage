@@ -1,43 +1,41 @@
 # Báo cáo cá nhân — Nguyễn Đăng Khoa
 
-- **Họ và tên:** Nguyễn Đăng Khoa
-- **Mã sinh viên:** 2A202603168
-- **Vai trò:** Nhóm trưởng — Điều phối
-- **Nhóm:** Top1IT · **Mã nhóm:** 168.
-- **Ngày thực hiện / cập nhật:** 15/12/2026 (GMT+7).
-- **Sản phẩm phụ trách:** TEAM.md; kiểm hồ sơ và mốc nộp/tag.
-- [Phân công chung](../../TEAM.md) · [File công việc và tiến độ](../../work/2A202603168_NguyenDangKhoa.md) · [Báo cáo nhóm](group_report.md).
-
-Mẫu ghi nhận kết quả thực tế, sử dụng số liệu tổng hợp và dẫn nguồn kiểm chứng. Theo dõi công việc và đánh dấu tiến độ trong file riêng tại `work/`.
+- **Họ và tên:** Nguyễn Đăng Khoa · **MSSV:** 2A202603168.
+- **Vai trò:** Nhóm trưởng — Điều phối · **Nhóm:** Top1IT · **Mã nhóm:** 168.
+- **Ngày thực hiện:** 15/12/2026 (GMT+7); nhóm bắt đầu 11:07:39 theo xác nhận của nhóm trưởng.
+- **Cách thực hiện:** có hỗ trợ AI chạy kiểm dữ liệu, soạn hồ sơ và đồng bộ Git; chưa tuyên bố quan sát camera hay đã gửi bài.
+- [Checklist công việc](../../work/2A202603168_NguyenDangKhoa.md) · [Phần bàn giao triage/phản biện](../../work/2A202603168_triage.md) · [Báo cáo nhóm](group_report.md).
 
 ## 1. Công việc thực tế đã thực hiện
 
-Chỉ điền sau khi làm; không chuyển nguyên kế hoạch thành thành tích. Có thể thêm dòng.
+| Chặng | Phần đóng góp | Kết quả tổng hợp và nguồn kiểm chứng |
+| --- | --- | --- |
+| T1 | Chốt tên Top1IT, mã 168, thành viên/MSSV, phân công và giờ bắt đầu; kiểm đầu vào | Thiết lập student_pack đạt; [TEAM.md](../../TEAM.md), [kiểm gói](../../work/student_pack_review.md) |
+| Chuẩn bị đầu vào | Kiểm VF và chuẩn bị task CVAT trước khi có student_pack; sau khi nhận gói đủ đầu vào, dừng quy trình gán VF của Day28 | Task VF không có annotation được đánh dấu không dùng, không xóa dữ liệu; [lịch sử task](../../work/cvat_task_168.md) |
+| Chuẩn bị T4 | Pull mẫu do Lượng tạo, kiểm lại CLI và nguyên hàm lấy mẫu của giao diện | Đủ 40 ID duy nhất, cùng thứ tự với sample40.json; v2, IoU 0.3; [mẫu nhóm](../../ket-qua/sample40.json) |
+| T4 — phân loại | Kiểm 8 episode được giao bằng nhãn, đối sánh v1/v2, support, ego và BEV định lượng | 8/8 mã/bằng chứng số: 3 MDL, 2 LBL, 3 SNS, 0 PRC; trong đó 1 LBL liên quan class là mã tạm. Đã push phần bàn giao, chờ phản biện của Hùng |
+| T4 — phản biện | Đo độc lập 5 episode của Lượng rồi đối chiếu bản đã push | Đồng ý 5/5 mã: 2 MDL, 3 SNS; có bổ sung số đo BEV và giới hạn bản lấy mẫu. Chờ Lượng ghi nhận vào bản hợp nhất |
+| Điều phối | Phát hiện sai thứ tự 5 ID trong bảng phản biện của Hùng; sửa theo mẫu gốc và giữ nguyên tiến độ của Hùng | Năm vị trí được khôi phục đúng mẫu; không đánh dấu thay việc chưa làm. Cập nhật checklist và push commit tiến độ lên main |
 
-| Chặng | Việc thực tế / phạm vi đóng góp | Kết quả tổng hợp | File / commit kiểm chứng | Người nhận / thời điểm |
-| --- | --- | --- | --- | --- |
-| Chuẩn bị T1 | Xác nhận mã nhóm 168; với hỗ trợ AI, kiểm môi trường và tình trạng hồ sơ | Python 3.11.9, NumPy 2.4.6; CLI chạy được; thiếu student_pack nên thiết lập chưa đạt | [Nhật ký kiểm tra](../../work/168_setup_status.md), TEAM.md | Ghi nhận nội bộ ngày 15/12/2026; chưa bàn giao bên ngoài |
-| Chuẩn bị dữ liệu | Với hỗ trợ AI, kiểm kê cấu trúc Data-VF và đối chiếu đầu vào công cụ | 5 sequence, 300 tệp LiDAR, 2100 tệp ảnh; chưa tính chỉ số mô hình | [Kiểm kê VF](../../work/vf_inventory.md) | Ghi nhận nội bộ ngày 15/12/2026 |
+Phần nộp LMS, gửi exit ticket và tag nộp do nhóm trưởng tự thực hiện theo xác nhận trong phiên làm việc. Commit tiến độ không được coi là đã nộp bài. Bản 40/40, fixes và hồ sơ cuối vẫn cần các thành viên bàn giao để kiểm.
 
-**Cập nhật đầu vào:** student_pack đã kiểm hợp lệ; bỏ bước tự gán VF khỏi Day28. Chưa lấy mẫu và phân loại episode. Xem [kết quả kiểm tra](../../work/student_pack_review.md).
+## 2. Kết quả kiểm chứng và giới hạn
 
-Đã chuẩn bị task CVAT local số **68** với hỗ trợ AI: **300 frame 3D, 5 job không overlap và 2.100 ảnh camera**. Đã kiểm thứ tự frame và metadata; chưa tạo cuboid. Xem [bàn giao task](../../work/cvat_task_168.md).
+- Kiểm chuẩn bị: recall tái lập 83,4% → 79,8%, IDSW 49 → 94 và Frag 207 → 225, khớp công bố. Hùng phụ trách bản metrics/slices chính thức; không ghi lại đây là đóng góp riêng của Khoa cho toàn bộ T2/T3.
+- Phương pháp: dùng evalkit.load_seq, match_all và build_episodes; đối chiếu support/ego; giải mã BEV theo scale của gói, đếm điểm trong hộp/cung góc và kiểm tính liên tục sau bù chuyển động xe. Chi tiết theo episode nằm trong work/, các payload đo chỉ lưu local/.
+- BEV có 3.000 điểm lấy mẫu mỗi frame; không dùng số đếm BEV thay số support LiDAR gốc. Chưa quan sát camera để khẳng định ý nghĩa class hoặc quyết định sửa class.
+- Cùng là ID switch có thể là lỗi mô hình, mất điểm theo vùng, hoặc tráo ID nhãn. So v1/v2 và tính liên tục nhãn là bằng chứng cần thiết để phân biệt.
+- Tỉ lệ 3/8, 2/8, 3/8 chỉ mô tả phần mẫu Khoa nhận, không quy trực tiếp thành phần suy giảm recall toàn bộ dữ liệu.
+- Ánh xạ tên class là quy ước tạm đã được nhóm trưởng cho phép; mã số nguồn được giữ nguyên. Nhận xét này là kết quả phân tích có hỗ trợ AI; phần tự đánh giá trải nghiệm học tập do Khoa rà lại khi dùng báo cáo.
 
-## 2. Kiểm chứng và điều đã học
+## 3. Nội dung hỗ trợ trình bày và chất vấn
 
-- Kết quả kiểm mới nhất: thiết lập đạt; recall tái lập 83,4% → 79,8%, IDSW 49 → 94, Frag 207 → 225; khớp số công bố.
-- Lệnh / cách kiểm: `python --version`, `python -m evalkit --help`, `python check_setup.py`; nguồn yêu cầu: README.md, check_setup.py, evalkit/core.py.
-- Kết luận và giới hạn: đủ đầu vào cho đánh giá Day28; chưa phân loại nguyên nhân hay quy phần giảm recall. Chưa xác minh quyền đọc repo của coach.
-- Điều bản thân đã học: [tự điền sau khi làm].
+Đã chuẩn bị [ghi chú trình bày của Khoa](../../work/2A202603168_present_notes.md), tập trung vào nguồn dữ liệu, giao thức, lý do không gán nguyên nhân theo tên lỗi và cách xử lý trường hợp chưa chắc chắn. Chưa xác nhận đã trình bày hoặc hoàn thành chất vấn.
 
-## 3. Exit ticket cá nhân
+## 4. Dự thảo exit ticket có hỗ trợ AI
 
-Theo [mẫu của đề](../../templates/exit_ticket.md); mỗi người tự trả lời và gửi theo quy định lớp.
+Khoa rà nội dung dưới đây và tự gửi theo kênh lớp; chưa ghi nhận đã gửi.
 
-1. Phép đo nào phân biệt lỗi nhãn với lỗi mô hình khi đều xuất hiện miss, và vì sao? [điền]
-2. Vì sao dùng episode thay cho frame lỗi? Nêu ví dụ thực tế của nhóm khi hai cách đếm cho kết luận khác. [điền]
-3. Kết luận nào còn chưa chắc chắn, và phép đo nào giúp kiểm chứng? [điền]
-
-Cập nhật ngày 15/12/2026: với hỗ trợ AI, đã kiểm student_pack, tái lập số liệu và đổi tên task VF 68 thành không dùng cho Day28 sau khi kiểm task chưa có annotation; giữ dữ liệu và task dự phòng.
-
-T1 đã hoàn thành: nhóm trưởng chốt tên Top1IT, mã 168, giữ phân công hiện tại và yêu cầu bắt đầu ngay lúc 11:07:39 ngày 15/12/2026 (GMT+7). Đã cập nhật TEAM.md và lịch bàn giao trong work/README.md; kiểm thiết lập trước đó đạt.
+1. **Phép đo phân biệt nhãn với mô hình khi cùng xuất hiện miss:** kiểm độ khớp của hộp với điểm LiDAR/camera, tính liên tục tâm/kích thước/ID của nhãn qua frame sau bù ego và so v1/v2 trên cùng frame/giao thức. Hộp đúng, đủ điểm nhưng chỉ v2 miss là dấu hiệu nghiêng MDL; nhãn nhảy hình học/ID trong khi dự đoán bám liên tục là dấu hiệu nghiêng LBL. Số điểm bằng 0 chưa đủ kết luận nhãn ma vì còn khả năng SNS; phải kiểm vùng lân cận và đồng bộ frame trước khi đề xuất xóa nhãn.
+2. **Vì sao dùng episode:** lỗi kéo dài không nên được đếm như nhiều nguyên nhân độc lập. Trong 8 episode đã kiểm của Khoa có 18 lượt frame lỗi: MDL 3 episode/5 lượt frame, LBL 2 episode/10 lượt frame, SNS 3 episode/3 lượt frame. Đếm episode cho MDL và SNS ngang nhau (3/8), còn đếm lượt frame làm LBL chiếm 10/18. Chênh lệch chủ yếu do một lỗi class kéo dài 9 frame; hai phép đếm trả lời hai câu hỏi khác nhau, không được đổi qua lại để suy tỉ lệ nguyên nhân toàn dữ liệu.
+3. **Kết luận còn chưa chắc chắn:** có 1 episode được gán LBL tạm vì nhãn class khác cả v1/v2 trên 9 frame khớp. Hai bản mô hình cùng khác nhãn chưa chứng minh nhãn sai; cần bảng class chính thức và đối chiếu camera/đặc trưng vật thể. Nếu dữ liệu xác nhận nhãn đúng thì sửa kết luận sang lỗi chung mô hình; chưa đưa thao tác set_class vào bản sửa chỉ để khớp dự đoán.
