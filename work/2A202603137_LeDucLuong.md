@@ -29,34 +29,34 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 
 - [x] Nhận episode thứ tự **17–24** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
 - [x] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode. *(Lưu tạm tại `local/luong_triage_17_24.json`: `2 MDL`, `3 LBL`, `3 SNS`, `0 PRC`.)*
-- [ ] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; ghi rõ giả thuyết và trao đổi với người phản biện hoặc Khoa.
+- [x] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; ghi rõ giả thuyết và trao đổi với người phản biện hoặc Khoa. *(Cả 8/8 episode `17–24` đều đủ chứng cứ định lượng, không có mã tạm; Khoa đã kiểm độc lập và đồng ý `5/5` cho `17–21` tại `work/2A202603168_triage.md`.)*
 - [ ] Xuất phần triage, đưa vào bản hợp nhất nhóm trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
 
 Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo episode lưu trong hồ sơ triage được phép; file báo cáo cá nhân chỉ dùng số tổng hợp.
 
 | STT mẫu | ID episode thật | Đã xem | Có mã + bằng chứng số | Đã thống nhất sau phản biện | Tham chiếu triage / ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| 17 | `04-id-L1240-25` | [x] | [x] | [ ] | SNS — cung góc LiDAR +30°..+90° mất điểm hoàn toàn (0 điểm) f=19–24 (20–28 nhãn/frame về 0 điểm); L1240 tụt 1761→0 điểm f=21–24 (4.8–39.9m), hồi 44 điểm f=25; cả v1/v2 đổi ID y hệt (`local/luong_triage_17_24.json`) |
-| 18 | `02-id-L1319-46` | [x] | [x] | [ ] | MDL — class 5 (tạm: Cyclist), không gần gap, có 28–196 điểm f=41–45 (9.7–32.6m); v1 bám liên tục 1 ID P1=20211 (6/7 frame, IoU 0.43–0.84), v2 miss 5 frame f=41–45 nên đổi ID ở f=46 (`local/luong_triage_17_24.json`) |
-| 19 | `04-id-L1230-25` | [x] | [x] | [ ] | SNS — cùng cung góc mất điểm +30°..+90° của seq_04 f=21–24; L1230 tụt 1082→0 điểm f=21–24 (6.9–39.5m), hồi 45 điểm f=25; nhãn ổn định (size_jump=0.60), cả v1/v2 đổi ID y hệt (`local/luong_triage_17_24.json`) |
-| 20 | `01-size-L1182-8` | [x] | [x] | [ ] | MDL — class 3 (tạm: Bus), 18 frame f=8–26, pts_med=615 (tới 12692 điểm); LiDAR BEV dài 11.40–12.73m khớp nhãn (12.26m) & v1 (11.45–13.07m, IoU 0.80–0.95); v2 co ngắn còn 7.52m (`local/luong_triage_17_24.json`) |
-| 21 | `03-id-L1329-47` | [x] | [x] | [ ] | SNS — cung góc LiDAR -180°..-60° mất điểm hoàn toàn (0–1 điểm/frame) suốt 13 frame f=38–50 (4–16 nhãn/frame về 0 điểm); L1329 về 0 điểm f=38–50 rồi hồi 78 điểm f=51 (22.2m); v1/v2 đổi ID y hệt (`local/luong_triage_17_24.json`) |
-| 22 | `01-id-L1329-38` | [x] | [x] | [ ] | LBL — tráo track ID nhãn L1329↔L1324 tại f=38 (50 điểm, 29.4m): L1324 nhảy 7.57m sau bù ego (gấp đôi bước 3.5–3.9m) & đổi chiều dài 1.35→2.30m; cả v1/v2 bám mượt không tráo. Ứng viên LBL cho Toàn (`local/luong_triage_17_24.json`) |
+| 17 | `04-id-L1240-25` | [x] | [x] | [x] | SNS (thống nhất với Khoa, `2019d42`) — cung góc LiDAR +30°..+90° mất điểm hoàn toàn (0 điểm) f=19–24 (20–28 nhãn/frame về 0 điểm); L1240 tụt 1761→0 điểm f=21–24 (4.8–39.9m), hồi 44 điểm f=25; cả v1/v2 đổi ID y hệt (`local/luong_triage_17_24.json`) |
+| 18 | `02-id-L1319-46` | [x] | [x] | [x] | MDL (thống nhất với Khoa, `2019d42`) — class 5 (tạm: Cyclist), không gần gap, có 28–196 điểm f=41–45 (9.7–32.6m); v1 bám liên tục 1 ID P1=20211 (6/7 frame, IoU 0.43–0.84), v2 miss 5 frame f=41–45 nên đổi ID ở f=46 (`local/luong_triage_17_24.json`) |
+| 19 | `04-id-L1230-25` | [x] | [x] | [x] | SNS (thống nhất với Khoa, `2019d42`) — cùng cung góc mất điểm +30°..+90° của seq_04 f=21–24; L1230 tụt 1082→0 điểm f=21–24 (6.9–39.5m), hồi 45 điểm f=25; nhãn ổn định (size_jump=0.60), cả v1/v2 đổi ID y hệt (`local/luong_triage_17_24.json`) |
+| 20 | `01-size-L1182-8` | [x] | [x] | [x] | MDL (thống nhất với Khoa, `2019d42`) — class 3 (tạm: Bus), 18 frame f=8–26, pts_med=615 (tới 12692 điểm); LiDAR BEV dài 11.40–12.73m khớp nhãn (12.26m) & v1 (11.45–13.07m, IoU 0.80–0.95); v2 co ngắn còn 7.52m (`local/luong_triage_17_24.json`) |
+| 21 | `03-id-L1329-47` | [x] | [x] | [x] | SNS (thống nhất với Khoa, `2019d42`) — cung góc LiDAR -180°..-60° mất điểm hoàn toàn (0–1 điểm/frame) suốt 13 frame f=38–50 (4–16 nhãn/frame về 0 điểm); L1329 về 0 điểm f=38–50 rồi hồi 78 điểm f=51 (22.2m); v1/v2 đổi ID y hệt (`local/luong_triage_17_24.json`) |
+| 22 | `01-id-L1329-38` | [x] | [x] | [ ] | LBL (khớp đối ứng `#14: 01-id-L1324-38` của Khoa) — tráo track ID nhãn L1329↔L1324 tại f=38 (50 điểm, 29.4m): L1324 nhảy 7.57m sau bù ego (gấp đôi bước 3.5–3.9m) & đổi chiều dài 1.35→2.30m; cả v1/v2 bám mượt không tráo. Ứng viên LBL cho Toàn (`local/luong_triage_17_24.json`) |
 | 23 | `05-id-L1427-33` | [x] | [x] | [ ] | LBL — tráo track ID nhãn L1427↔L1423 tại f=33 (13 điểm, 52.8m, không gần gap): L1427 nhảy ngang làn 4.09m (-4.37→-8.46m), L1423 nhảy ngược +3.80m; cả v1/v2 giữ đúng làn. Ứng viên LBL cho Toàn (`local/luong_triage_17_24.json`) |
 | 24 | `01-cls-L1434-58` | [x] | [x] | [ ] | LBL — nhãn trùng lặp chồng khít: L1434 (cls=1) nhảy 4.3m ở f=56–59 đè lên L1404 (cls=2, 152–161 điểm f=50–59), cách tâm 0.06–0.10m, BEV IoU=0.908–0.935; cả v1/v2 (cls=2) khớp nhầm sang L1434. Ứng viên LBL (`delete_label` f=56–59) cho Toàn (`local/luong_triage_17_24.json`) |
 
 ## 3. Phản biện chéo tối thiểu 5 episode
 
 - [x] Kiểm độc lập episode thứ tự **25–29** do **Trịnh Xuân Toàn** phụ trách; đối chiếu bằng chứng, mã nguyên nhân và giả thuyết khác. *(Đã kiểm độc lập trên `student_pack` bằng `evalkit` và đối chiếu bản nháp của Toàn trong `work/2A202603121_TrinhXuanToan.md`.)*
-- [ ] Ghi đồng ý / cần sửa / chưa đủ chứng cứ; trao đổi và chốt xử lý cùng chủ sở hữu và Lượng trước phút 90.
+- [x] Ghi đồng ý / cần sửa / chưa đủ chứng cứ; trao đổi và chốt xử lý cùng chủ sở hữu và Lượng trước phút 90. *(Toàn đã tiếp nhận, bổ sung đủ số IoU lệch `df=±1` + thống kê 6 frame và chốt `5/5` ở commit `c3187a5`.)*
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
-| 25 | `03-miss-L1250-21` | Đồng ý PRC (bổ sung bằng chứng lệch +1 frame) | Kiểm chéo xác nhận f=22–24 (3/4 frame) có `L1250[f]` khớp `P2=20173[f+1]` và `P1=20174[f+1]` với IoU `0.716 / 0.787 / 0.430` (toàn seq_03 f=22–30 lệch +1 frame sau ego gap f=21, khớp 83–100% ở `df=+1` vs 1–2 hộp ở `df=0`). Góp ý Toàn bổ sung số IoU lệch +1 frame và ghi chú riêng f=21 (class 5, 92 điểm, v1 khớp IoU 0.803, v2 miss) có yếu tố chồng lấn MDL. | [ ] |
-| 26 | `01-fp-P20206-33` | Đồng ý LBL (bổ sung thống kê 6 frame) | Kiểm chéo xác nhận 6/6 frame v1 IoU=1.00, pts_med=60 (min=8 ở f=33, max=1946 ở f=35), phủ LiDAR BEV rõ hình khối xe (`5.30–5.50 m × 1.69–2.18 m` ở f=34–36), score TB 0.831 nhưng thiếu nhãn hoàn toàn. Góp ý ghi rõ trung vị 60 / min 8 cho đủ 6 frame và đưa vào khuyến nghị báo cáo (do `fixes.csv` không có thao tác thêm hộp mới). | [ ] |
-| 27 | `03-miss-L1266-22` | Đồng ý PRC (bổ sung bằng chứng lệch +1 frame) | Kiểm chéo xác nhận f=21 khớp `P2=20125`/`P1=20128` IoU=0.783, còn 4/4 frame f=22–25 `L1266[f]` khớp `P2=20125[f+1]` và `P1=20128[f+1]` với IoU `0.846 / 0.935 / 0.906 / 0.801` (so với 0.136 và 0.00 tại `df=0`). Đề xuất Toàn thêm số IoU `df=+1` vào `evidence` để chứng minh trực tiếp lệch khung sau ego gap f=21. | [ ] |
-| 28 | `03-fp-P20124-22` | Đồng ý PRC (bổ sung bằng chứng lệch -1 frame) | Kiểm chéo xác nhận f=21 khớp `L1267[21]` IoU=0.838 (515 điểm); f=22–25 có 7–792 điểm (pts_med=110.5, v1 IoU=1.00) và `P20124[23..25]` khớp `L1267[22..24]` với IoU `0.862 / 0.844 / 0.550` (lệch 1 frame sau gap f=21). Góp ý chỉnh khoảng điểm đủ 4 frame là `7–792` (f=25 có 7 điểm) và thêm IoU `df=-1`. | [ ] |
-| 29 | `02-miss-L1189-9` | Đồng ý MDL | Kiểm chéo khớp hoàn toàn: class 5 (tạm: Cyclist), không gần gap (gaps f=28, 49, 52), 28–111 điểm (pts_med=57, d=16.8–34.9 m), v1 khớp 5/5 frame IoU `0.40–0.86` và f=14 cả hai bản cùng khớp IoU 0.68, riêng v2 miss 5/5 frame f=9–13. | [ ] |
+| 25 | `03-miss-L1250-21` | Đồng ý PRC (đã chốt `c3187a5`) | Kiểm chéo xác nhận f=22–24 (3/4 frame) có `L1250[f]` khớp `P2=20173[f+1]` và `P1=20174[f+1]` với IoU `0.716 / 0.787 / 0.430` (toàn seq_03 f=22–30 lệch +1 frame sau ego gap f=21, khớp 83–100% ở `df=+1` vs 1–2 hộp ở `df=0`). Toàn đã bổ sung số IoU `df=+1` và ghi chú yếu tố chồng lấn MDL ở f=21 (92 điểm, v1 IoU 0.803). | [x] |
+| 26 | `01-fp-P20206-33` | Đồng ý LBL (đã chốt `c3187a5`) | Kiểm chéo xác nhận 6/6 frame v1 IoU=1.00, pts_med=60 (min=8 ở f=33, max=1946 ở f=35), phủ LiDAR BEV rõ hình khối xe (`5.30–5.50 m × 1.69–2.18 m` ở f=34–36), score TB 0.831 nhưng thiếu nhãn hoàn toàn. Toàn đã bổ sung đủ thống kê 6 frame và ghi đưa vào khuyến nghị báo cáo. | [x] |
+| 27 | `03-miss-L1266-22` | Đồng ý PRC (đã chốt `c3187a5`) | Kiểm chéo xác nhận f=21 khớp `P2=20125`/`P1=20128` IoU=0.783, còn 4/4 frame f=22–25 `L1266[f]` khớp `P2=20125[f+1]` và `P1=20128[f+1]` với IoU `0.846 / 0.935 / 0.906 / 0.801` (so với 0.136 và 0.00 tại `df=0`). Toàn đã cập nhật đủ số IoU `df=+1`. | [x] |
+| 28 | `03-fp-P20124-22` | Đồng ý PRC (đã chốt `c3187a5`) | Kiểm chéo xác nhận f=21 khớp `L1267[21]` IoU=0.838 (515 điểm); f=22–25 có 7–792 điểm (pts_med=110.5, v1 IoU=1.00) và `P20124[23..25]` khớp `L1267[22..24]` với IoU `0.862 / 0.844 / 0.550` (lệch 1 frame sau gap f=21). Toàn đã cập nhật khoảng điểm `7–792` và IoU `df=-1`. | [x] |
+| 29 | `02-miss-L1189-9` | Đồng ý MDL (đã chốt `c3187a5`) | Kiểm chéo khớp hoàn toàn: class 5 (tạm: Cyclist), không gần gap (gaps f=28, 49, 52), 28–111 điểm (pts_med=57, d=16.8–34.9 m), v1 khớp 5/5 frame IoU `0.40–0.86` và f=14 cả hai bản cùng khớp IoU 0.68, riêng v2 miss 5/5 frame f=9–13. | [x] |
 
 ## 4. Bàn giao và hoàn tất
 
@@ -68,10 +68,17 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 6/18 mục = 33.3%. Đã kiểm `python check_setup.py` (`Sẵn sàng.`), tạo và đối chiếu khớp 40/40 `ket-qua/sample40.json` với `error_triage.html` mã `168`, hoàn thành phân loại nháp 8/8 episode `17–24` (`local/luong_triage_17_24.json`: `2 MDL`, `3 LBL`, `3 SNS`, `0 PRC`) và kiểm độc lập 5/5 episode phản biện `25–29` của Trịnh Xuân Toàn. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 8/18 mục = 44.4%. Đã kiểm `python check_setup.py` (`Sẵn sàng.`), tạo và đối chiếu khớp 40/40 `ket-qua/sample40.json` với `error_triage.html` mã `168`, hoàn thành và thống nhất phản biện `17–21` với Khoa (`5/5` đồng ý tại `2019d42`), hoàn thành và chốt phản biện `25–29` với Toàn (`5/5` đồng ý tại `c3187a5`), và đã tiếp nhận + kiểm rà `24/40` episode (Khoa `09–16`, Lượng `17–24`, Toàn `25–32`). Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
-**Phân loại:** 8/8 (nháp `local/luong_triage_17_24.json`, chờ Khoa phản biện `17–21`) · **Phản biện:** 5/5 (đã kiểm độc lập `25–29` của Toàn, chờ Toàn chốt) · **Bàn giao gần nhất:** cả nhóm / `ket-qua/sample40.json` (commit `32e495d`) + 3 ứng viên `LBL` (`01-id-L1329-38`, `05-id-L1427-33`, `01-cls-L1434-58`) cho Toàn / 15/12/2026 (GMT+7).
+**Phân loại:** 8/8 (đã thống nhất `17–21` với Khoa; lưu `local/luong_triage_17_24.json`: `2 MDL, 3 LBL, 3 SNS, 0 PRC`) · **Phản biện:** 5/5 (đã chốt `25–29` với Toàn) · **Hợp nhất nhóm hiện tại:** `24/40` (`09–16` Khoa, `17–24` Lượng, `25–32` Toàn; chờ Hùng `01–08` + phản biện `09–13` và Thắng `33–40` + phản biện `01–05`).
 
-**Vướng mắc hiện tại:** chờ 4 thành viên đẩy phần phân loại (Hùng `01–08`, Khoa `09–16`, Toàn `25–32`, Thắng `33–40`) và Khoa phản biện chéo `17–21` để chốt bất đồng, hợp nhất đủ 40/40 vào `ket-qua/triage.json` trước phút 90. *(Lưu ý hỗ trợ Toàn kiểm `33: 04-fp-P20155-21`: `sequence_04` f=19–24 có mất điểm cung góc LiDAR +30°..+90° chứ không có lệch khung `df=±1`.)*
+**Ứng viên `LBL` tạm tổng hợp từ 24/40 đã nhận (chuyển sớm cho Toàn rà, chưa chốt danh sách cuối):**
+- `#14 (01-id-L1324-38)` & `#22 (01-id-L1329-38)`: cặp tráo ID nhãn `L1324↔L1329` tại `f=38` (cả Khoa và Lượng đã kiểm chéo cùng số đo bước nhảy `7.57 m`).
+- `#23 (05-id-L1427-33)`: tráo ID nhãn `L1427↔L1423` tại `f=33` (nhảy ngang làn `4.09 m` / `+3.80 m`).
+- `#24 (01-cls-L1434-58)`: nhãn trùng lặp `L1434` (`cls=1`) chồng khít lên `L1404` (`cls=2`) tại `f=56–59`, BEV IoU `0.908–0.935` (ứng viên `delete_label`).
+- `#13 (01-cls-L1116-0)` *(mã tạm LBL từ Khoa)*: giữ nguyên chưa sửa `set_class 2→1` khi chưa có bảng class chính thức/camera.
+- `#26 (01-fp-P20206-33)` *(từ Toàn)*: thiếu nhãn 6 frame `f=33–38` — không có thao tác tạo hộp trong `fixes.csv`, chuyển thành khuyến nghị báo cáo.
+
+**Vướng mắc hiện tại:** chờ Hùng đẩy phân loại `01–08` & phản biện `09–13` của Khoa, và Thắng đẩy phân loại `33–40` & phản biện `01–05` của Hùng để hợp nhất đủ `40/40` vào `ket-qua/triage.json`, bàn giao danh sách `LBL` đầy đủ cho Toàn và bảng thống kê nguyên nhân cho Thắng trước phút 90.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
