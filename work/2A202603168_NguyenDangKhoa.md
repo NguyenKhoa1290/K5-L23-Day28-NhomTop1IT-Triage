@@ -102,3 +102,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 - Đã kiểm đủ 5 trang PDF nháp 69c9bf0, bố cục/tiếng Việt đạt; [góp ý PDF](2A202603168_pdf_review.md) yêu cầu cập nhật 30→29 thao tác và trạng thái dữ liệu trước khi chốt. Chưa tick cổng T6 cuối vì triage nhóm còn thiếu.
 
 - Kiểm de9c600: Hùng đã ghi gửi 8/8 nhưng chưa có JSON di động trên Git; Khoa chuẩn hóa [bản hỗ trợ 01–08](2A202603168_support_01_08.md) từ mã Hùng/phản biện Thắng và đo độc lập bổ sung để Lượng tiếp nhận, không giả bản xuất trình duyệt Hùng.
+
+- Đã kiểm lại PDF 5 trang sau 03c4908: xử lý đầy đủ góp ý 29 thao tác, phạm vi Hold/Rework và giới hạn PRC; bố cục đạt. Chưa tick hồ sơ cuối vì thiếu triage.json 40/40.
