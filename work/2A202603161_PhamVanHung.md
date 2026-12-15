@@ -18,7 +18,7 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 ## 1. Checklist theo vai trò
 
 - [ ] Đọc nguồn yêu cầu và xác nhận phần việc tại TEAM.md; dùng student_pack/ và mã nhóm 168.
-- [ ] T2 · trước phút 30: kiểm lại số đã tái lập trong student_pack_review.md, chạy hai lệnh metrics khi cần xác minh; ghi nguyên lệnh, IoU, cách khớp, cách gộp và cách đếm IDSW.
+- [x] T2 · trước phút 30: kiểm lại số đã tái lập trong student_pack_review.md, chạy hai lệnh metrics khi cần xác minh; ghi nguyên lệnh, IoU, cách khớp, cách gộp và cách đếm IDSW.
 - [ ] T2 · trước phút 30: hoàn thiện ket-qua/metrics_repro.md từ templates/metrics_repro.md; đủ v1/v2, 5 sequence và gộp, tỉ lệ có tử số/mẫu số, số đếm IDSW/Frag và đối chiếu công bố. Bàn giao cho Khoa và Thắng.
 - [ ] T3 · trước phút 45: hoàn thiện ket-qua/slices.md từ mẫu; ít nhất 4 lát, cùng điều kiện lọc nhãn v1/v2; mỗi recall có a/b; ghi ít mẫu khi mẫu số dưới 30.
 - [ ] T3 · trước phút 45: phân tích vị trí đầu/giữa/cuối sequence và khoảng đứt; chỉ ra lát làm thay đổi kết luận và lát thấp ở cả hai bản. Chuyển phát hiện cho Lượng và Thắng.
@@ -67,7 +67,7 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 0/17 mục = 0.0%. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 1/17 mục = 5,9%. Đã có bản nháp ket-qua/metrics_repro.md và ket-qua/slices.md (15/12/2026), chưa bàn giao cho Khoa/Thắng/Lượng. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
 **Phân loại:** [n]/8 · **Phản biện:** [n]/5 · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
 
