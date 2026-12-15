@@ -25,3 +25,7 @@ Phân bố MDL/LBL/SNS/PRC trên mẫu 40 chỉ điền từ triage.json cuối,
 ## Phân phần nói dự kiến để Thắng sắp xếp
 
 Khoa mở đầu phương pháp và giới hạn khoảng 45–60 giây; Hùng trình bày số liệu/cắt lát; Lượng trình bày nguyên nhân; Toàn trình bày căn cứ sửa; Thắng kết luận và điều kiện. Tổng giữ 6 phút theo dàn ý. Đây là kế hoạch, chưa xác nhận đã tập/trình bày; ghi chú của Khoa tại work/2A202603168_present_notes.md.
+
+## Làm rõ phạm vi với bản đề xuất của Thắng
+
+Bản Thắng dùng Hold cho phát hành hiện thời. Có thể giữ **Hold phát hành v2**, đồng thời yêu cầu **Rework các phần có lỗi mô hình/nhãn/đồng bộ** theo bảng trên và đo lại với điều kiện đã nêu. Đây là cách thống nhất phạm vi, không phải kết luận đã phát hành hoặc xác nhận đồng thuận tập thể. Báo cáo và slide phải dùng cùng cách diễn đạt sau khi đủ đầu vào.

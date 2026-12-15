@@ -98,3 +98,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 - Đã bàn giao [đầu vào class/trọng số, phương án quyết định và điều kiện kiểm lại cho Thắng](2A202603168_decision_handoff.md). Giữ class tạm theo người dùng, đề nghị Rework v2 bằng số liệu đã đo; chưa tự nhận đồng thuận tập thể hoặc đã nộp.
 
 - Đồng bộ 7498139 và kiểm lại fixes 29/29 sau phản biện; không còn xóa L1488 và các ID split không đổi. Không tạo tag nộp thay người dùng.
+
+- Đã kiểm đủ 5 trang PDF nháp 69c9bf0, bố cục/tiếng Việt đạt; [góp ý PDF](2A202603168_pdf_review.md) yêu cầu cập nhật 30→29 thao tác và trạng thái dữ liệu trước khi chốt. Chưa tick cổng T6 cuối vì triage nhóm còn thiếu.
