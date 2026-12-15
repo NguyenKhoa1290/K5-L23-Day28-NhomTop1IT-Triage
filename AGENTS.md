@@ -29,7 +29,7 @@
 
 - Dùng student_pack/ cho Day28; đã qua check_setup.py và tái lập khớp số công bố. Xem work/student_pack_review.md.
 - Không giao thêm việc gán nhãn VF/task CVAT 68 cho bài này. Các kế hoạch VF trước đó chỉ là lịch sử; không tự xóa dữ liệu hoặc task cũ.
-- Dùng mã nhóm 168; bảng tên class Ngày 24 vẫn chưa có, không tự đặt ý nghĩa cho class số.
+- Dùng mã nhóm 168. Nhóm trưởng đã cho phép ánh xạ tạm: 1 Car, 2 Truck, 3 Bus, 4 Pedestrian, 5 Cyclist; xem docs/class_reference.md. Luôn phân biệt quy ước này với class map chính thức chưa có. Giữ mã số nguồn; sửa set_class vẫn phải có bằng chứng. Khi có nguồn chính thức, đối chiếu các kết quả phụ thuộc ánh xạ.
 
 ## Chuyên môn và dữ liệu
 

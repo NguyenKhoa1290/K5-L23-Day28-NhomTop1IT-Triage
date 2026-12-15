@@ -7,6 +7,8 @@
 - Nguồn dữ liệu Day28 hiện tại: **student_pack/**, đã kiểm thiết lập và tái lập số liệu. Xem [kết luận kiểm tra](work/student_pack_review.md).
 - Trạng thái: **T1 hoàn thành** — đủ thành viên/MSSV, phân công, mã nhóm và kiểm thiết lập đạt. Giữ nguyên phân công hiện tại theo nhóm trưởng; dùng student_pack.
 
+- Quy ước class tạm theo nhóm trưởng: **1 Car, 2 Truck, 3 Bus, 4 Pedestrian, 5 Cyclist**. [Nguồn, giới hạn và cách sửa](docs/class_reference.md).
+
 ## Phân công
 
 | Họ và tên | MSSV | Vai trò | Sản phẩm phụ trách | Công việc / Báo cáo |

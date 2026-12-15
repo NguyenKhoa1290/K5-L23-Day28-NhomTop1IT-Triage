@@ -49,6 +49,8 @@ Giao thức thực tế: IoU [điền], cách khớp [điền], xét class [đi�
 
 ## Recall có trọng số theo class
 
+Ánh xạ tên class đang dùng là **quy ước tạm do nhóm trưởng chấp nhận**, chưa xác nhận từ gói: 1 Car, 2 Truck, 3 Bus, 4 Pedestrian, 5 Cyclist. Giữ mã class khi trình bày; xem [tham chiếu](../../docs/class_reference.md).
+
 Trọng số dương từng class và lý do: [điền]; dùng cùng bộ trọng số cho hai bản. Công thức: tổng trọng số hộp nhãn đã khớp / tổng trọng số mọi hộp nhãn.
 
 | Bản | Tử số có trọng số | Mẫu số có trọng số | Recall có trọng số |
