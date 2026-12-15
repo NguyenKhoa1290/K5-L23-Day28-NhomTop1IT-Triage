@@ -1,20 +1,39 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: **Top1IT** (tạm theo tên thư mục; nhóm kiểm tra lại).
+- Mã nhóm cho evalkit và giao diện: **[CHƯA ĐIỀN — nhóm xác nhận trước khi lấy mẫu]**.
+- Nhóm trưởng: **Nguyễn Đăng Khoa — 2A202603168**.
+- Ngày / giờ bắt đầu: [điền]. Mốc phút tính từ lúc bắt đầu lab.
+- Trạng thái: kế hoạch đề xuất, chưa xác nhận công việc đã hoàn thành.
 
-| Họ và tên | MSSV | Vai trò | Phần việc |
+## Phân công
+
+| Họ và tên | MSSV | Vai trò | Sản phẩm phụ trách | Công việc / Báo cáo |
+| --- | --- | --- | --- | --- |
+| Phạm Văn Hùng | 2A202603161 | Trưởng đánh giá | ket-qua/metrics_repro.md; ket-qua/slices.md; recall có trọng số | [Công việc](work/2A202603161_PhamVanHung.md) · [Báo cáo](report/team/2A202603161_PhamVanHung.md) |
+| Nguyễn Đăng Khoa | 2A202603168 | Nhóm trưởng — Điều phối | TEAM.md; kiểm hồ sơ và mốc nộp/tag | [Công việc](work/2A202603168_NguyenDangKhoa.md) · [Báo cáo](report/team/2A202603168_NguyenDangKhoa.md) |
+| Lê Đức Lượng | 2A202603137 | Trưởng phân loại | ket-qua/triage.json; ket-qua/sample40.json | [Công việc](work/2A202603137_LeDucLuong.md) · [Báo cáo](report/team/2A202603137_LeDucLuong.md) |
+| Trịnh Xuân Toàn | 2A202603121 | Trưởng sửa nhãn | ket-qua/fixes.csv; căn cứ sửa nhãn | [Công việc](work/2A202603121_TrinhXuanToan.md) · [Báo cáo](report/team/2A202603121_TrinhXuanToan.md) |
+| Bùi Văn Thắng | 2A202603150 | Trưởng báo cáo | report/team/group_report.md; ket-qua/decision.md; ket-qua/present.pdf | [Công việc](work/2A202603150_BuiVanThang.md) · [Báo cáo](report/team/2A202603150_BuiVanThang.md) |
+
+Nếu đổi vai trò, cập nhật bảng, file công việc và báo cáo cá nhân cùng lúc. Mỗi người vẫn thực hiện phân loại, phản biện, báo cáo và exit ticket của mình.
+
+## Chia 40 episode và phản biện chéo
+
+Lượng tạo một sample40.json cố định theo mã nhóm đã thống nhất. Số thứ tự dưới đây là vị trí **1–40 trong cùng bản mẫu đã xuất**, không phải ID episode. Ghi ID thật vào bảng cá nhân sau khi xuất mẫu. Không sắp xếp lại hay lấy mẫu riêng cho từng người.
+
+| Thành viên | 8 episode phụ trách | 5 episode phải phản biện | Chủ sở hữu phần phản biện |
 | --- | --- | --- | --- |
-| | | | |
+| Phạm Văn Hùng | 01–08 | 09–13 | Nguyễn Đăng Khoa |
+| Nguyễn Đăng Khoa | 09–16 | 17–21 | Lê Đức Lượng |
+| Lê Đức Lượng | 17–24 | 25–29 | Trịnh Xuân Toàn |
+| Trịnh Xuân Toàn | 25–32 | 33–37 | Bùi Văn Thắng |
+| Bùi Văn Thắng | 33–40 | 01–05 | Phạm Văn Hùng |
 
-| Mã | Vai trò | Dẫn chặng | Việc chính |
-| --- | --- | --- | --- |
-| P1 | Trưởng đánh giá | T2–T3 (10–45′) | Chạy `evalkit`, giữ `metrics_repro.md` và `slices.md`; mọi số đều có tử số và mẫu số |
-| P2 | Trưởng phân loại | T4 (45–90′) | Giữ `triage.json`; mỗi nguyên nhân gốc có bằng chứng bằng số |
-| P3 | Trưởng sửa nhãn | T5 (90–110′) | Giữ `fixes.csv`; mỗi thao tác sửa có bằng chứng LiDAR ghi kèm |
-| P4 | Trưởng báo cáo | T6 (110–135′) | Giữ `report/team/group_report.md`, `decision.md`, `present.pdf` |
-| P5 | Điều phối | cả buổi | Giữ giờ, kiểm mốc nộp và tag, giữ quy tắc bảo mật dữ liệu |
+Mỗi episode cần MDL/LBL/SNS/PRC và bằng chứng có số. Chưa đủ chứng cứ thì ghi mã tạm, giả thuyết còn lại và phép đo phân biệt. Người phản biện, chủ sở hữu và Lượng thống nhất bất đồng trước khi hợp nhất.
 
-Trưởng đánh giá dẫn cả T2 và T3. Nhóm 5 người có Điều phối riêng. Nhóm 4 người giao Trưởng sửa nhãn kiêm Điều phối. Ở T4, chia 40 episode cho cả nhóm và phản biện chéo ít nhất 5 episode của người khác mỗi người.
+## Theo dõi tiến độ
 
-Điền tệp này trước phút 10. Dùng mã nhóm 2–24 ký tự gồm chữ in hoa không dấu, số, dấu - hoặc _. Giữ nguyên mã đến lúc nộp. Từng thành viên ghi phần đóng góp và điều đã học vào [mẫu báo cáo cá nhân](templates/individual_report.md).
+Checklist mốc bàn giao và liên kết công việc của 5 thành viên nằm tại [work/README.md](work/README.md). Báo cáo trong `report/team/` chỉ ghi nội dung và kết quả, không có ô tick.
+
+Nguồn yêu cầu: [SUBMISSION.md](SUBMISSION.md), [CHECKPOINTS.md](CHECKPOINTS.md), [RUBRIC.md](RUBRIC.md).
