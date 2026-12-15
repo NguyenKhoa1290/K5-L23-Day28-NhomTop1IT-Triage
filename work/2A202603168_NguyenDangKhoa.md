@@ -100,3 +100,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 - Đồng bộ 7498139 và kiểm lại fixes 29/29 sau phản biện; không còn xóa L1488 và các ID split không đổi. Không tạo tag nộp thay người dùng.
 
 - Đã kiểm đủ 5 trang PDF nháp 69c9bf0, bố cục/tiếng Việt đạt; [góp ý PDF](2A202603168_pdf_review.md) yêu cầu cập nhật 30→29 thao tác và trạng thái dữ liệu trước khi chốt. Chưa tick cổng T6 cuối vì triage nhóm còn thiếu.
+
+- Kiểm de9c600: Hùng đã ghi gửi 8/8 nhưng chưa có JSON di động trên Git; Khoa chuẩn hóa [bản hỗ trợ 01–08](2A202603168_support_01_08.md) từ mã Hùng/phản biện Thắng và đo độc lập bổ sung để Lượng tiếp nhận, không giả bản xuất trình duyệt Hùng.
