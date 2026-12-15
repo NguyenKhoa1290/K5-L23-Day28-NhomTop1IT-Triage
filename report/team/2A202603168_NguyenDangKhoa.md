@@ -43,3 +43,5 @@ Khoa rà nội dung dưới đây và tự gửi theo kênh lớp; chưa ghi nh�
 3. **Kết luận còn chưa chắc chắn:** có 1 episode được gán LBL tạm vì nhãn class khác cả v1/v2 trên 9 frame khớp. Hai bản mô hình cùng khác nhãn chưa chứng minh nhãn sai; cần bảng class chính thức và đối chiếu camera/đặc trưng vật thể. Nếu dữ liệu xác nhận nhãn đúng thì sửa kết luận sang lỗi chung mô hình; chưa đưa thao tác set_class vào bản sửa chỉ để khớp dự đoán.
 
 Đã tiếp nhận phản biện 5/5 của Hùng: đồng ý các mã với điều kiện giữ một trường hợp LBL tạm và chưa sửa class chỉ dựa vào đồng thuận mô hình. Xác nhận bản hợp nhất nhóm và hồ sơ cuối sẽ cập nhật khi có sản phẩm bàn giao.
+
+Đã kiểm bản fixes 30 thao tác của Toàn: checker giao diện báo 30/30 hợp lệ, 0 lỗi; tác động dự kiến xóa 60 hộp và sửa class ở 6 frame. Phát hiện một thao tác xóa 8 hộp còn có dấu hiệu mất điểm theo vùng, đã [bàn giao góp ý kiểm sửa nhãn](../../work/2A202603168_fixes_review.md); chưa coi bản này là đã chốt hoặc có cải thiện chất lượng được coach xác nhận.
