@@ -28,21 +28,21 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 
 - [x] Nhận episode thứ tự **25–32** từ cùng bản `ket-qua/sample40.json` đã chốt theo mã 168 (đã đối chiếu khớp 100% với bản Lượng vừa đẩy trên `main`).
 - [x] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode (lưu tạm tại `local/toan_triage_25_32.json`).
-- [ ] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng.
-- [ ] Xuất phần triage, bàn giao cho Lượng trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
+- [x] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng (đã ghi chú yếu tố chồng lấn MDL tại f=21 của `#25` và yếu tố thưa điểm tại f=6 của `#30`).
+- [x] Xuất phần triage, bàn giao cho Lượng trước phút 90; nhận phản biện và xác nhận phần đã thống nhất (đã nhận phản biện chéo `25–29` từ Lượng ở commit `5bc6ebe`, đồng ý 5/5 mã và đã bổ sung đủ số IoU lệch `df=±1` cùng thống kê 6 frame vào bảng và `local/toan_triage_25_32.json`).
 
 Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo episode lưu trong hồ sơ triage được phép; file báo cáo cá nhân chỉ dùng số tổng hợp.
 
 | STT mẫu | ID episode thật | Đã xem | Có mã + bằng chứng số | Đã thống nhất sau phản biện | Tham chiếu triage / ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| 25 | 03-miss-L1250-21 | [x] | [x] | [ ] | PRC — ego gap f=21 (`co_eps=91`), f=21 còn 92 điểm v1 IoU=0.80, f=22–24 về 0 điểm (`local/toan_triage_25_32.json`) |
-| 26 | 01-fp-P20206-33 | [x] | [x] | [ ] | LBL — 6 frame có 100–1946 điểm (f=34–36, 15–30m), score 0.635–0.990, v1 IoU=1.00, thiếu nhãn (`local/toan_triage_25_32.json`) |
-| 27 | 03-miss-L1266-22 | [x] | [x] | [ ] | PRC — ngay sau ego gap f=21 (`co_eps=93`), f=21 IoU=0.78, f=22 tụt 0.14 (93 điểm), f=23–25 về 0 điểm (`local/toan_triage_25_32.json`) |
-| 28 | 03-fp-P20124-22 | [x] | [x] | [ ] | PRC — ngay sau ego gap f=21 (`co_eps=93`), f=21 khớp 0.84, f=22–25 mất khớp dù 57–792 điểm và v1 IoU=1.00 (`local/toan_triage_25_32.json`) |
-| 29 | 02-miss-L1189-9 | [x] | [x] | [ ] | MDL — không gần gap, 28–111 điểm (16.8–34.9m), v1 khớp 5/5 frame (IoU 0.40–0.86), v2 miss (`local/toan_triage_25_32.json`) |
-| 30 | 05-miss-L1179-6 | [x] | [x] | [ ] | MDL — bật/tắt trên track, f=11–12 có 39–50 điểm (26.7–29.9m), v1 khớp IoU 0.67–0.88, v2 miss (`local/toan_triage_25_32.json`) |
-| 31 | 04-miss-L1133-1 | [x] | [x] | [ ] | MDL — trước gap f=4 (`co_eps=13`), 55–121 điểm (14.7–26.0m), v1 khớp 3/3 frame IoU 0.74–0.89, v2 miss (`local/toan_triage_25_32.json`) |
-| 32 | 01-fp-P20339-52 | [x] | [x] | [ ] | MDL — đứng yên tại (18.06, -9.99), 0 điểm LiDAR cả 4 frame (20.64m), score 0.339–0.500, v1 không dự đoán (`local/toan_triage_25_32.json`) |
+| 25 | 03-miss-L1250-21 | [x] | [x] | [x] | PRC (thống nhất với Lượng) — ego gap f=21 (`co_eps=91`), f=22–24 `L1250[f]` khớp `P2=20173[f+1]`/`P1=20174[f+1]` IoU `0.716/0.787/0.430` (lệch +1 frame); ghi chú f=21 (92 điểm, v1 IoU=0.803, v2 miss) có yếu tố chồng lấn MDL (`local/toan_triage_25_32.json`) |
+| 26 | 01-fp-P20206-33 | [x] | [x] | [x] | LBL (thống nhất với Lượng) — 6/6 frame f=33–38 ổn định (`score TB 0.831`, `pts_med=60`, `min=8`, `max=1946`), v1 IoU=1.00, thiếu nhãn; đưa vào khuyến nghị báo cáo do `fixes.csv` không có thao tác thêm hộp (`local/toan_triage_25_32.json`) |
+| 27 | 03-miss-L1266-22 | [x] | [x] | [x] | PRC (thống nhất với Lượng) — ngay sau ego gap f=21 (`co_eps=93`), f=21 IoU=0.783; 4/4 frame f=22–25 `L1266[f]` khớp `P2=20125[f+1]`/`P1=20128[f+1]` IoU `0.846/0.935/0.906/0.801` (vs `0.136/0.00` ở `df=0`) (`local/toan_triage_25_32.json`) |
+| 28 | 03-fp-P20124-22 | [x] | [x] | [x] | PRC (thống nhất với Lượng) — ngay sau ego gap f=21 (`co_eps=93`), f=21 khớp `L1267[21]` IoU=0.838; f=22–25 có `7–792` điểm (`pts_med=110.5`, v1 IoU=1.00) và `P20124[23..25]` khớp `L1267[22..24]` IoU `0.862/0.844/0.550` (`df=-1`) (`local/toan_triage_25_32.json`) |
+| 29 | 02-miss-L1189-9 | [x] | [x] | [x] | MDL (thống nhất với Lượng) — class 5 (tạm: Cyclist), không gần gap, `28–111` điểm (`pts_med=57`, `16.8–34.9 m`), v1 khớp 5/5 frame IoU `0.40–0.86`, v2 miss (`local/toan_triage_25_32.json`) |
+| 30 | 05-miss-L1179-6 | [x] | [x] | [ ] | MDL — bật/tắt trên track (class 5), f=11–12 có `39–50` điểm (`26.7–29.9 m`), v1 khớp IoU `0.67–0.88`, v2 miss; ghi chú f=6 (`60.2 m`, 7 điểm) có yếu tố thưa điểm (`local/toan_triage_25_32.json`) |
+| 31 | 04-miss-L1133-1 | [x] | [x] | [ ] | MDL — trước gap f=4 (`co_eps=13`), `55–121` điểm (`14.7–26.0 m`), v1 khớp 3/3 frame IoU `0.74–0.89`, v2 miss (`local/toan_triage_25_32.json`) |
+| 32 | 01-fp-P20339-52 | [x] | [x] | [ ] | MDL — đứng yên tại `(18.06, -9.99)`, `0` điểm LiDAR cả 4 frame (`20.64 m`), `score 0.339–0.500`, v1 không dự đoán (`local/toan_triage_25_32.json`) |
 
 ## 3. Phản biện chéo tối thiểu 5 episode
 
@@ -51,7 +51,7 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
-| 33 | 04-fp-P20155-21 | Đề xuất LBL hoặc PRC (chờ đối chiếu Thắng) | f=21–23 có 78–207 điểm (23.0–28.7m), score 0.91–0.99, v1 IoU=1.00, f=26 khớp nhãn 0.72; nhưng co_eps=77 (đỉnh lỗi f=21–24 của seq_04, không có ego gap). Cần kiểm heatmap f=21–24. | [ ] |
+| 33 | 04-fp-P20155-21 | Đề xuất LBL (đã loại trừ PRC lệch khung) | f=21–23 có `78–207` điểm (`23.0–28.7 m`), score `0.91–0.99`, v1 IoU=1.00, f=26 khớp nhãn `0.72`; theo kiểm tra của Lượng, `sequence_04` f=19–24 là mất điểm cung góc LiDAR `+30°..+90°` chứ không lệch khung `df=±1` nên P20155 (vẫn có điểm) là thiếu nhãn f=21–25 (`LBL`). Chờ Thắng đối chiếu chốt. | [ ] |
 | 34 | 05-fp-P20034-7 | Đề xuất LBL | f=3–6 và f=12–19 khớp nhãn IoU 0.76–0.94; riêng đoạn giữa f=7,8,9,11 mất nhãn dù cách 4.85–10.25m, có 1.643–5.043 điểm LiDAR, score 0.916–0.929 và v1 IoU=1.00. | [ ] |
 | 35 | 01-miss-L1239-24 | Đề xuất MDL | f=21–23 và 27–28 khớp; riêng f=24–26 cách 7.64–24.00m có 40–603 điểm LiDAR, v1 khớp 3/3 frame IoU 0.79–0.89 nhưng v2 bỏ sót (0.00). | [ ] |
 | 36 | 03-fp-P20268-56 | Đề xuất MDL | Đứng yên tại (13.89, -15.57) ở 20.87m với 0–1 điểm LiDAR, score 0.368–0.518, v1 không dự đoán (bestV1_IoU=0.00). | [ ] |
@@ -67,10 +67,10 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 4/17 mục = 23.5%. Đã giải nén `student_pack.zip` kiểm `Sẵn sàng.`, đối chiếu khớp `ket-qua/sample40.json` (mã `168`), hoàn thành phân loại 8/8 episode (lưu tạm ở `local/toan_triage_25_32.json`) và kiểm độc lập 5/5 episode phản biện chéo bằng `evalkit`.
+**Tiến độ checklist:** 6/17 mục = 35.3%. Đã giải nén `student_pack.zip` kiểm `Sẵn sàng.`, đối chiếu khớp `ket-qua/sample40.json` (mã `168`), hoàn thành và thống nhất phản biện chéo `25–29` với Lượng (`5/5` đồng ý, đã bổ sung số IoU `df=±1`), hoàn thiện bản `25–32` tại `local/toan_triage_25_32.json`, kiểm độc lập 5/5 episode phản biện `33–37` và tiếp nhận 3 ứng viên `LBL` đầu tiên từ Lượng (`#22`, `#23`, `#24`).
 
-**Phân loại:** 8/8 (bản nháp tại `local/toan_triage_25_32.json`) · **Phản biện:** 5/5 (đã kiểm số liệu, chờ trao đổi Thắng & Lượng) · **Bàn giao gần nhất:** [chưa bàn giao].
+**Phân loại:** 8/8 (đã thống nhất `25–29` với Lượng, sẵn sàng hợp nhất) · **Phản biện:** 5/5 (chờ Thắng đẩy `33–37` để chốt) · **Bàn giao gần nhất:** Lượng / phần triage `25–32` trong `work/2A202603121_TrinhXuanToan.md` / 15/12/2026 (GMT+7).
 
-**Vướng mắc hiện tại:** Lượng đã chốt `ket-qua/sample40.json`, nhưng chưa có `ket-qua/triage.json` và danh sách ứng viên `LBL` để chốt `ket-qua/fixes.csv` (T5). Ghi thêm vấn đề của phần việc mình tại đây: [chưa có].
+**Vướng mắc hiện tại:** đã nhận 3 ứng viên `LBL` từ Lượng (`01-id-L1329-38`, `05-id-L1427-33`, `01-cls-L1434-58`); chờ Thắng đẩy phần `33–37` để chốt phản biện và chờ đủ danh sách `LBL` sau khi Lượng hợp nhất `ket-qua/triage.json` để xuất `ket-qua/fixes.csv` (T5, hạn phút 110).
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
