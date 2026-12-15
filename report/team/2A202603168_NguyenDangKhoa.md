@@ -3,8 +3,8 @@
 - **Họ và tên:** Nguyễn Đăng Khoa
 - **Mã sinh viên:** 2A202603168
 - **Vai trò:** Nhóm trưởng — Điều phối
-- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** [chờ xác nhận].
-- **Ngày thực hiện / cập nhật:** [điền].
+- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** 168.
+- **Ngày thực hiện / cập nhật:** 15/12/2026 (GMT+7).
 - **Sản phẩm phụ trách:** TEAM.md; kiểm hồ sơ và mốc nộp/tag.
 - [Phân công chung](../../TEAM.md) · [File công việc và tiến độ](../../work/2A202603168_NguyenDangKhoa.md) · [Báo cáo nhóm](group_report.md).
 
@@ -16,16 +16,16 @@ Chỉ điền sau khi làm; không chuyển nguyên kế hoạch thành thành t
 
 | Chặng | Việc thực tế / phạm vi đóng góp | Kết quả tổng hợp | File / commit kiểm chứng | Người nhận / thời điểm |
 | --- | --- | --- | --- | --- |
-| [điền] | [chưa thực hiện] | [chưa đo] | [chưa có] | [điền] |
-| [điền] | [chưa thực hiện] | [chưa đo] | [chưa có] | [điền] |
+| Chuẩn bị T1 | Xác nhận mã nhóm 168; với hỗ trợ AI, kiểm môi trường và tình trạng hồ sơ | Python 3.11.9, NumPy 2.4.6; CLI chạy được; thiếu student_pack nên thiết lập chưa đạt | [Nhật ký kiểm tra](../../work/168_setup_status.md), TEAM.md | Ghi nhận nội bộ ngày 15/12/2026; chưa bàn giao bên ngoài |
+| Chuẩn bị dữ liệu | Với hỗ trợ AI, kiểm kê cấu trúc Data-VF và đối chiếu đầu vào công cụ | 5 sequence, 300 tệp LiDAR, 2100 tệp ảnh; chưa tính chỉ số mô hình | [Kiểm kê VF](../../work/vf_inventory.md) | Ghi nhận nội bộ ngày 15/12/2026 |
 
-**Vướng mắc / hỗ trợ cần thiết:** [vấn đề, người phối hợp, hạn xử lý].
+**Vướng mắc / hỗ trợ cần thiết:** dùng Data-VF theo chỉ dẫn thầy được nhóm trưởng truyền đạt; cần xác định nguồn nhãn/dự đoán và quy trình chuẩn bị đầu vào đánh giá; chưa lấy mẫu, chưa phân loại và chưa có số liệu đánh giá.
 
 ## 2. Kiểm chứng và điều đã học
 
-- Kết quả đã kiểm bằng số liệu tổng hợp: [chưa đo].
-- Lệnh / cách kiểm, giao thức, nguồn file: [điền].
-- Kết luận và giới hạn phép kiểm: [điền].
+- Kết quả đã kiểm: Python và NumPy nhập được, CLI evalkit hoạt động; kiểm dữ liệu chưa đạt. Chưa có kết quả recall/IDSW.
+- Lệnh / cách kiểm: `python --version`, `python -m evalkit --help`, `python check_setup.py`; nguồn yêu cầu: README.md, check_setup.py, evalkit/core.py.
+- Kết luận và giới hạn: môi trường có thể gọi công cụ nhưng chưa đủ đầu vào để đánh giá; kiểm local không xác minh được quyền đọc repo của coach.
 - Điều bản thân đã học: [tự điền sau khi làm].
 
 ## 3. Exit ticket cá nhân

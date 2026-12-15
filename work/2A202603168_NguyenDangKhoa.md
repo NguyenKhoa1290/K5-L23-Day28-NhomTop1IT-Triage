@@ -3,8 +3,8 @@
 - **Họ và tên:** Nguyễn Đăng Khoa
 - **Mã sinh viên:** 2A202603168
 - **Vai trò:** Nhóm trưởng — Điều phối
-- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** [chờ xác nhận].
-- **Ngày thực hiện / cập nhật:** [điền].
+- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** 168.
+- **Ngày thực hiện / cập nhật:** 15/12/2026 (GMT+7).
 - **Sản phẩm phụ trách:** TEAM.md; kiểm hồ sơ và mốc nộp/tag.
 - [Phân công chung](../TEAM.md) · [Báo cáo cá nhân](../report/team/2A202603168_NguyenDangKhoa.md) · [Tiến độ nhóm](README.md).
 
@@ -12,7 +12,7 @@
 
 ## 1. Checklist theo vai trò
 
-- [ ] Đọc README.md, TEAM.md, SUBMISSION.md, CHECKPOINTS.md, RUBRIC.md; xác nhận phần việc.
+- [x] Đọc README.md, TEAM.md, SUBMISSION.md, CHECKPOINTS.md, RUBRIC.md; xác nhận phần việc điều phối theo yêu cầu bắt đầu của Nguyễn Đăng Khoa.
 - [ ] Phút 0–10: xác nhận tên, mã nhóm và vai trò với cả nhóm; cập nhật TEAM.md; kiểm thiết lập.
 - [ ] Theo dõi các mốc 10/30/45/90/110/135; nhận bàn giao, xử lý vướng mắc và nhắc quy định dữ liệu.
 - [ ] Trước phút 90: kiểm đủ 40 episode đúng mẫu, bằng chứng có số 40/40 và mỗi người phản biện ít nhất 5 episode.
@@ -63,6 +63,12 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ:** [số checklist hoàn thành]/[tổng checklist] = [điền]%. Phân loại: [n]/8; phản biện: [n]/5.
+**Tiến độ:** 1/18 mục checklist = 5,6%. Phân loại: 0/8; phản biện: 0/5. Mục T1 chưa hoàn tất vì đầu vào đánh giá chưa sẵn sàng và chưa xác nhận phân công cả nhóm.
 
-**Vướng mắc / hỗ trợ cần thiết:** [vấn đề, người phối hợp, hạn xử lý].
+**Vướng mắc / hỗ trợ cần thiết:** đã xác nhận dùng Data-VF theo thầy; cần xác định nguồn nhãn/dự đoán và cách chuẩn bị đầu vào đánh giá, chưa thể lấy mẫu/đo/triage. Mã 168 đã được xác nhận. Chi tiết kiểm tra và việc tiếp theo: [Nhật ký kiểm tra ban đầu](168_setup_status.md).
+
+**Cập nhật dữ liệu:** đã kiểm kê nguồn VF tại [vf_inventory.md](vf_inventory.md); chưa phân loại episode hoặc suy kết quả từ dữ liệu thô.
+
+## 6. Chuẩn bị tự gán nhãn VF
+
+Nhóm trưởng xác nhận tự gán nhãn Data-VF. Xem [kế hoạch và checklist gán nhãn](manual_annotation.md). Đã tạo manifest 300 frame tại `local/annotation/frame_manifest.csv`; chưa có nhãn. Phần sequence_02 cho Khoa là đề xuất, chờ thống nhất phân công.

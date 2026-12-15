@@ -3,7 +3,7 @@
 - **Họ và tên:** Bùi Văn Thắng
 - **Mã sinh viên:** 2A202603150
 - **Vai trò:** Trưởng báo cáo
-- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** [chờ xác nhận].
+- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** 168.
 - **Ngày thực hiện / cập nhật:** [điền].
 - **Sản phẩm phụ trách:** report/team/group_report.md; ket-qua/decision.md; ket-qua/present.pdf.
 - [Phân công chung](../../TEAM.md) · [File công việc và tiến độ](../../work/2A202603150_BuiVanThang.md) · [Báo cáo nhóm](group_report.md).

@@ -3,7 +3,7 @@
 - **Họ và tên:** Trịnh Xuân Toàn
 - **Mã sinh viên:** 2A202603121
 - **Vai trò:** Trưởng sửa nhãn
-- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** [chờ xác nhận].
+- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** 168.
 - **Ngày thực hiện / cập nhật:** [điền].
 - **Sản phẩm phụ trách:** ket-qua/fixes.csv; căn cứ sửa nhãn.
 - [Phân công chung](../../TEAM.md) · [File công việc và tiến độ](../../work/2A202603121_TrinhXuanToan.md) · [Báo cáo nhóm](group_report.md).

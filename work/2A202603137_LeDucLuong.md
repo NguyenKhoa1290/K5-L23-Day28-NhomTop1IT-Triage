@@ -3,7 +3,7 @@
 - **Họ và tên:** Lê Đức Lượng
 - **Mã sinh viên:** 2A202603137
 - **Vai trò:** Trưởng phân loại
-- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** [chờ xác nhận].
+- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** 168.
 - **Ngày thực hiện / cập nhật:** [điền].
 - **Sản phẩm phụ trách:** ket-qua/triage.json; ket-qua/sample40.json.
 - [Phân công chung](../TEAM.md) · [Báo cáo cá nhân](../report/team/2A202603137_LeDucLuong.md) · [Tiến độ nhóm](README.md).

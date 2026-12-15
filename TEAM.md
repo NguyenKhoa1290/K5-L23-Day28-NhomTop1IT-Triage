@@ -1,7 +1,7 @@
 # Thành viên và phân công · Day 28
 
 - Tên nhóm: **Top1IT** (tạm theo tên thư mục; nhóm kiểm tra lại).
-- Mã nhóm cho evalkit và giao diện: **[CHƯA ĐIỀN — nhóm xác nhận trước khi lấy mẫu]**.
+- Mã nhóm cho evalkit và giao diện: **168** (Nguyễn Đăng Khoa xác nhận trong phiên làm việc ngày 15/12/2026).
 - Nhóm trưởng: **Nguyễn Đăng Khoa — 2A202603168**.
 - Ngày / giờ bắt đầu: [điền]. Mốc phút tính từ lúc bắt đầu lab.
 - Trạng thái: kế hoạch đề xuất, chưa xác nhận công việc đã hoàn thành.

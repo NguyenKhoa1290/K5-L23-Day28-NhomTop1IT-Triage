@@ -24,3 +24,7 @@ Thư mục này chứa kế hoạch, checklist và theo dõi tiến độ. Các 
 - [ ] Phút 175–180: cả 5 người gửi exit ticket; mỗi người nộp URL repo lên LMS theo thông báo coach.
 
 Chỉ tick khi đã kiểm chứng. Xem [báo cáo nhóm](../report/team/group_report.md), [SUBMISSION.md](../SUBMISSION.md), [CHECKPOINTS.md](../CHECKPOINTS.md), [RUBRIC.md](../RUBRIC.md).
+
+## Chuẩn bị nhãn từ dữ liệu thô
+
+Theo xác nhận của nhóm trưởng, nhóm tự gán nhãn VF. Xem [kế hoạch gán nhãn](manual_annotation.md). Các mốc đánh giá bên trên là lịch của đề gốc, chưa thể bắt đầu tính đủ 180 phút khi đầu vào đánh giá chưa sẵn sàng.

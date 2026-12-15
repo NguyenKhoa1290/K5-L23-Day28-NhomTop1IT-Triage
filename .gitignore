@@ -30,7 +30,7 @@ __pycache__/
 .pytest_cache/
 .venv/
 .DS_Store
-
+/graphify-out/
 # Public PandaSet CVAT captures for the README (no VinFast data)
 !/docs/images/cvat/sau-loai-loi-pandaset.png
 !/docs/images/cvat/giao-dien-error-triage-that.png
