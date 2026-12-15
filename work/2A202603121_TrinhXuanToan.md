@@ -22,7 +22,7 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 - [x] T5 · phút 90–110: nhập thao tác có căn cứ (30/30 thao tác, mỗi thao tác có lý do và số đo LiDAR/tự nhất quán tại `work/2A202603121_fixes_rationale.md`). Không sửa cho khớp dự đoán.
 - [x] T5 · trước phút 110: kiểm bảng từ trên xuống theo đúng hàm `checkFixRows` của `error_triage.html` (`30/30` hợp lệ, `0` lỗi); sau tách/gộp track đã kiểm chính xác ID mới `SPLIT_ID_BASE = 30000 + dòng`. Không suy đoán ý nghĩa class số khi chưa có hướng dẫn (loại `#13` khỏi `fixes.csv`).
 - [x] T5 · phút 110: xuất `ket-qua/fixes.csv` hợp lệ (30 thao tác), bàn giao bản cuối cho Khoa kiểm hồ sơ (người dùng tự thực hiện tag `fixes-d28`); bàn giao căn cứ và tổng số thao tác tại `work/2A202603121_fixes_rationale.md` cho Thắng.
-- [ ] T6: chỉ ghi mức chất lượng nhãn khôi phục khi coach trả kết quả; chưa có thì ghi chưa có. Giữ phần đề xuất chưa đủ bằng chứng ra khỏi bản sửa đã chốt.
+- [x] T6: chỉ ghi mức chất lượng nhãn khôi phục khi coach trả kết quả; chưa có thì ghi chưa có. Giữ phần đề xuất chưa đủ bằng chứng ra khỏi bản sửa đã chốt (`#13`, `#26`, `#33`, `#34` giữ ngoài `ket-qua/fixes.csv`, ghi rõ `[chưa có]` cho điểm coach tại `work/2A202603121_fixes_rationale.md` và báo cáo cá nhân).
 
 ## 2. Phân loại 8 episode — phút 45–90
 
@@ -46,31 +46,31 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 3. Phản biện chéo tối thiểu 5 episode
 
-- [x] Kiểm độc lập episode thứ tự **33–37** do **Bùi Văn Thắng** phụ trách; đối chiếu bằng chứng, mã nguyên nhân và giả thuyết khác (đã kiểm trên `student_pack` bằng `evalkit`; chờ bản triage của Thắng để đối chiếu và chốt trước phút 90).
-- [ ] Ghi đồng ý / cần sửa / chưa đủ chứng cứ; trao đổi và chốt xử lý cùng chủ sở hữu và Lượng trước phút 90.
+- [x] Kiểm độc lập episode thứ tự **33–37** do **Bùi Văn Thắng** phụ trách; đối chiếu bằng chứng, mã nguyên nhân và giả thuyết khác (đã kiểm trên `student_pack` bằng `evalkit` và đối chiếu `work/2A202603150_triage.md` commit `ec8b58c`).
+- [x] Ghi đồng ý / cần sửa / chưa đủ chứng cứ; trao đổi và chốt xử lý cùng chủ sở hữu và Lượng trước phút 90 (**đồng ý và chốt 5/5 mã** với Thắng tại `work/2A202603121_triage.md`).
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
-| 33 | 04-fp-P20155-21 | Đề xuất LBL (đã loại trừ PRC lệch khung) | f=21–23 có `78–207` điểm (`23.0–28.7 m`), score `0.91–0.99`, v1 IoU=1.00, f=26 khớp nhãn `0.72`; theo kiểm tra của Lượng, `sequence_04` f=19–24 là mất điểm cung góc LiDAR `+30°..+90°` chứ không lệch khung `df=±1` nên P20155 (vẫn có điểm) là thiếu nhãn f=21–25 (`LBL`). Chờ Thắng đối chiếu chốt. | [ ] |
-| 34 | 05-fp-P20034-7 | Đề xuất LBL | f=3–6 và f=12–19 khớp nhãn IoU 0.76–0.94; riêng đoạn giữa f=7,8,9,11 mất nhãn dù cách 4.85–10.25m, có 1.643–5.043 điểm LiDAR, score 0.916–0.929 và v1 IoU=1.00. | [ ] |
-| 35 | 01-miss-L1239-24 | Đề xuất MDL | f=21–23 và 27–28 khớp; riêng f=24–26 cách 7.64–24.00m có 40–603 điểm LiDAR, v1 khớp 3/3 frame IoU 0.79–0.89 nhưng v2 bỏ sót (0.00). | [ ] |
-| 36 | 03-fp-P20268-56 | Đề xuất MDL | Đứng yên tại (13.89, -15.57) ở 20.87m với 0–1 điểm LiDAR, score 0.368–0.518, v1 không dự đoán (bestV1_IoU=0.00). | [ ] |
-| 37 | 02-miss-L1188-9 | Đề xuất MDL | f=9–11 có 32–68 điểm LiDAR (23.32–34.81m), v1 khớp 3/3 frame IoU 0.70–0.83 và f=12 cùng khớp 0.85, nhưng v2 bỏ sót f=9–11. | [ ] |
+| 33 | 04-fp-P20155-21 | Đồng ý LBL (chốt với Thắng) | f=21–23 có `78–207` điểm (`23.0–28.7 m`), score `0.91–0.99`, v1 IoU=1.00, f=26 khớp `L1335` IoU `0.724`; ngoài vùng mất điểm `0..+120°` của `seq04` và không lệch khung `df=±1` → thiếu nhãn f=21–25. | [x] |
+| 34 | 05-fp-P20034-7 | Đồng ý LBL (chốt với Thắng) | f=3–6 và f=12–19 khớp nhãn `L1141` IoU `0.756–0.940`; mất nhãn đoạn giữa f=7,8,9,11 dù cách `4.85–10.25 m`, có `1.643–5.043` điểm LiDAR, score `0.916–0.929` và v1 IoU=1.00. | [x] |
+| 35 | 01-miss-L1239-24 | Đồng ý MDL (chốt với Thắng) | f=21–23 và 27–28 khớp; riêng f=24–26 cách `7.64–24.00 m` có `40–603` điểm LiDAR, v1 khớp 3/3 frame IoU `0.792–0.888` nhưng v2 bỏ sót (`0.00`). | [x] |
+| 36 | 03-fp-P20268-56 | Đồng ý MDL (chốt với Thắng) | Đứng yên tại `(13.89, -15.57)` ở `20.87 m` với `0–1` điểm LiDAR, score `0.368–0.518`, v1 không dự đoán (`bestV1_IoU=0.00`). | [x] |
+| 37 | 02-miss-L1188-9 | Đồng ý MDL (chốt với Thắng) | f=9–11 có `32–68` điểm LiDAR (`23.32–34.81 m`), v1 khớp 3/3 frame IoU `0.699–0.825` và f=12 cùng khớp `0.845`, nhưng v2 bỏ sót f=9–11. | [x] |
 
 ## 4. Bàn giao và hoàn tất
 
-- [ ] Kiểm sản phẩm phụ trách đúng đường dẫn, có nguồn số liệu và ghi phần còn thiếu; bàn giao cho người nhận.
-- [ ] Điền file báo cáo cá nhân trước phút 135; phân biệt việc tự làm và việc hỗ trợ.
-- [ ] Chuẩn bị phần trình bày / câu trả lời chất vấn có căn cứ theo phân công nhóm.
-- [ ] Phút 175–180: tự trả lời và gửi 3 câu exit ticket theo kênh coach thông báo.
-- [ ] Nộp URL repo lên LMS bằng tài khoản cá nhân theo hạn coach xác nhận.
+- [x] Kiểm sản phẩm phụ trách đúng đường dẫn (`ket-qua/fixes.csv`, `work/2A202603121_fixes_rationale.md`, `work/2A202603121_triage.md`), có nguồn số liệu và ghi phần còn thiếu; bàn giao cho Khoa, Lượng, Thắng.
+- [x] Điền file báo cáo cá nhân (`report/team/2A202603121_TrinhXuanToan.md`) trước phút 135; phân biệt việc tự làm và việc hỗ trợ.
+- [x] Chuẩn bị phần trình bày / câu trả lời chất vấn có căn cứ theo phân công nhóm (ghi chú Slide 4 & 3 câu chất vấn tại `work/2A202603121_fixes_rationale.md`).
+- [ ] Phút 175–180: tự trả lời và gửi 3 câu exit ticket theo kênh coach thông báo. *(Đã có bản nháp 3 câu trong báo cáo cá nhân; thành viên tự gửi.)*
+- [ ] Nộp URL repo lên LMS bằng tài khoản cá nhân theo hạn coach xác nhận. *(Thành viên tự nộp trên LMS.)*
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 10/17 mục = 58.8%. Đã hoàn tất T4 (`work/2A202603121_triage.md`, thống nhất `25–29` với Lượng), hoàn tất T5 xuất **`ket-qua/fixes.csv`** (`30/30` thao tác hợp lệ, `0` lỗi theo `checkFixRows`) và bàn giao căn cứ tại `work/2A202603121_fixes_rationale.md` cho Khoa & Thắng.
+**Tiến độ checklist:** 15/17 mục = 88.2%. Đã hoàn tất 100% phần việc kỹ thuật và bàn giao trên Git (`work/2A202603121_triage.md`, chốt phản biện `25–29` với Lượng và `33–37` với Thắng, xuất `ket-qua/fixes.csv` `30/30` hợp lệ kèm `work/2A202603121_fixes_rationale.md`, hoàn thiện `report/team/2A202603121_TrinhXuanToan.md` và ghi chú trình bày/chất vấn). Chỉ còn 2 thao tác cá nhân do thành viên tự thực hiện (gửi exit ticket và nộp URL repo lên LMS).
 
-**Phân loại:** 8/8 (đã bàn giao `work/2A202603121_triage.md`) · **Phản biện:** 5/5 (chờ Thắng đẩy `33–37` để chốt) · **Bàn giao gần nhất:** Khoa & Thắng / `ket-qua/fixes.csv` + `work/2A202603121_fixes_rationale.md` / 15/12/2026 (GMT+7).
+**Phân loại:** 8/8 (đã bàn giao & thống nhất `25–29` với Lượng) · **Phản biện:** 5/5 (đã chốt `33–37` với Thắng) · **Bàn giao gần nhất:** Khoa, Lượng & Thắng / chốt phản biện `33–37` + `ket-qua/fixes.csv` + ghi chú Slide 4 / 15/12/2026 (GMT+7).
 
-**Vướng mắc hiện tại:** chờ Thắng đẩy `33–40` để chốt 5 câu phản biện (`33–37`) và chờ Lượng hợp nhất đủ 40/40 `ket-qua/triage.json` (nếu có thêm ứng viên `LBL` mới sẽ cập nhật trước mốc tag `fixes-d28` lúc `12:57:39`). Ghi thêm vấn đề của phần việc mình tại đây: [chưa có].
+**Vướng mắc hiện tại:** Không còn vướng mắc chặn tiến độ cá nhân; tiếp tục theo dõi kiểm hồ sơ T5 của Khoa và bản hợp nhất `ket-qua/triage.json` của Lượng để chỉnh sửa kịp thời nếu có yêu cầu trước mốc tag `fixes-d28` (`12:57:39`).
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
