@@ -18,10 +18,10 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 ## 1. Checklist theo vai trò
 
 - [x] Đọc nguồn yêu cầu và xác nhận phần việc tại TEAM.md; dùng student_pack/ và mã nhóm 168. (`check_setup.py` trả `Sẵn sàng.` trên máy local sau khi giải nén `student_pack.zip`).
-- [ ] Trước T5: chuẩn bị bảng sửa theo templates/fixes.csv; nhận ứng viên LBL từ Lượng, kiểm LiDAR và tính nhất quán nhãn theo frame. Sửa nhãn có sẵn trong student_pack, không gán lại toàn bộ VF.
-- [ ] T5 · phút 90–110: nhập thao tác có căn cứ trong tab 4 của error_triage.html; tổng tối đa 30 thao tác cho cả nhóm, mỗi thao tác có lý do và số đo LiDAR. Không sửa cho khớp dự đoán.
-- [ ] T5 · trước phút 110: kiểm bảng từ trên xuống, sửa mọi dòng báo lỗi; sau tách/gộp track, kiểm ID và ảnh hưởng tới các dòng sau. Không suy đoán ý nghĩa class số khi chưa có hướng dẫn.
-- [ ] T5 · phút 110: xuất ket-qua/fixes.csv hợp lệ, bàn giao bản cuối cho Khoa thực hiện mốc fixes-d28; gửi số thứ tự thao tác, căn cứ và tổng số thao tác cho Thắng.
+- [x] Trước T5: chuẩn bị bảng sửa theo templates/fixes.csv; nhận ứng viên LBL từ Lượng (và Hùng, Khoa), kiểm LiDAR và tính nhất quán nhãn theo frame. Sửa nhãn có sẵn trong student_pack, không gán lại toàn bộ VF.
+- [x] T5 · phút 90–110: nhập thao tác có căn cứ (30/30 thao tác, mỗi thao tác có lý do và số đo LiDAR/tự nhất quán tại `work/2A202603121_fixes_rationale.md`). Không sửa cho khớp dự đoán.
+- [x] T5 · trước phút 110: kiểm bảng từ trên xuống theo đúng hàm `checkFixRows` của `error_triage.html` (`30/30` hợp lệ, `0` lỗi); sau tách/gộp track đã kiểm chính xác ID mới `SPLIT_ID_BASE = 30000 + dòng`. Không suy đoán ý nghĩa class số khi chưa có hướng dẫn (loại `#13` khỏi `fixes.csv`).
+- [x] T5 · phút 110: xuất `ket-qua/fixes.csv` hợp lệ (30 thao tác), bàn giao bản cuối cho Khoa kiểm hồ sơ (người dùng tự thực hiện tag `fixes-d28`); bàn giao căn cứ và tổng số thao tác tại `work/2A202603121_fixes_rationale.md` cho Thắng.
 - [ ] T6: chỉ ghi mức chất lượng nhãn khôi phục khi coach trả kết quả; chưa có thì ghi chưa có. Giữ phần đề xuất chưa đủ bằng chứng ra khỏi bản sửa đã chốt.
 
 ## 2. Phân loại 8 episode — phút 45–90
@@ -67,10 +67,10 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 6/17 mục = 35.3%. Đã giải nén `student_pack.zip` kiểm `Sẵn sàng.`, đối chiếu khớp `ket-qua/sample40.json` (mã `168`), hoàn thành và thống nhất phản biện chéo `25–29` với Lượng (`5/5` đồng ý, đã bổ sung số IoU `df=±1`), hoàn thiện bản `25–32` tại `local/toan_triage_25_32.json`, kiểm độc lập 5/5 episode phản biện `33–37` và tiếp nhận 3 ứng viên `LBL` đầu tiên từ Lượng (`#22`, `#23`, `#24`).
+**Tiến độ checklist:** 10/17 mục = 58.8%. Đã hoàn tất T4 (`work/2A202603121_triage.md`, thống nhất `25–29` với Lượng), hoàn tất T5 xuất **`ket-qua/fixes.csv`** (`30/30` thao tác hợp lệ, `0` lỗi theo `checkFixRows`) và bàn giao căn cứ tại `work/2A202603121_fixes_rationale.md` cho Khoa & Thắng.
 
-**Phân loại:** 8/8 (đã thống nhất `25–29` với Lượng, sẵn sàng hợp nhất) · **Phản biện:** 5/5 (chờ Thắng đẩy `33–37` để chốt) · **Bàn giao gần nhất:** Lượng / phần triage `25–32` trong `work/2A202603121_TrinhXuanToan.md` / 15/12/2026 (GMT+7).
+**Phân loại:** 8/8 (đã bàn giao `work/2A202603121_triage.md`) · **Phản biện:** 5/5 (chờ Thắng đẩy `33–37` để chốt) · **Bàn giao gần nhất:** Khoa & Thắng / `ket-qua/fixes.csv` + `work/2A202603121_fixes_rationale.md` / 15/12/2026 (GMT+7).
 
-**Vướng mắc hiện tại:** đã nhận 3 ứng viên `LBL` từ Lượng (`01-id-L1329-38`, `05-id-L1427-33`, `01-cls-L1434-58`); chờ Thắng đẩy phần `33–37` để chốt phản biện và chờ đủ danh sách `LBL` sau khi Lượng hợp nhất `ket-qua/triage.json` để xuất `ket-qua/fixes.csv` (T5, hạn phút 110).
+**Vướng mắc hiện tại:** chờ Thắng đẩy `33–40` để chốt 5 câu phản biện (`33–37`) và chờ Lượng hợp nhất đủ 40/40 `ket-qua/triage.json` (nếu có thêm ứng viên `LBL` mới sẽ cập nhật trước mốc tag `fixes-d28` lúc `12:57:39`). Ghi thêm vấn đề của phần việc mình tại đây: [chưa có].
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.

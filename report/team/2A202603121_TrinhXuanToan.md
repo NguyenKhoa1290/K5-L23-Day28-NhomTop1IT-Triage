@@ -19,13 +19,13 @@ Chỉ điền sau khi làm; không chuyển nguyên kế hoạch thành thành t
 | T1 / Chuẩn bị | Kiểm thiết lập `student_pack/` bằng `check_setup.py` theo mã nhóm `168` | `Sẵn sàng.` (exit code 0) | `check_setup.py`, `work/2A202603121_TrinhXuanToan.md` | Nhóm trưởng / 15/12/2026 |
 | T4 | Phân loại 8 episode (vị trí 25–32 trong `ket-qua/sample40.json` mã `168`) | 8/8 episode (`3 PRC`, `1 LBL`, `4 MDL`); đã thống nhất 5/5 phản biện `25–29` với Lượng | `local/toan_triage_25_32.json`, `work/2A202603121_TrinhXuanToan.md` | Lượng / 15/12/2026 |
 | T4 (phản biện) | Kiểm độc lập 5 episode (vị trí 33–37 của Bùi Văn Thắng) | 5/5 episode có đối chiếu số (`2 LBL`, `3 MDL`) | `work/2A202603121_TrinhXuanToan.md` | Chờ Thắng đẩy `33–37` để chốt trước phút 90 |
-| T5 (chuẩn bị) | Rà ứng viên `LBL` trên `student_pack` và tiếp nhận 3 ứng viên từ Lượng (`#22, #23, #24`) | Đã kiểm chồng lấn `merge` và quy tắc `SPLIT_ID_BASE=30000`; [chưa chốt `fixes.csv`] | `local/toan_lbl_candidates.md` | Chờ đủ `LBL` sau `triage.json`; bàn giao Khoa trước phút 110 |
+| T5 | Tổng hợp ứng viên `LBL` từ nhóm (`#03, #04, #14/#22, #23, #24`) và kiểm tự nhất quán 5 sequence; xuất `ket-qua/fixes.csv` | **30/30** thao tác hợp lệ (`11 delete_label`, `10 merge`, `4 split`, `5 set_class`), `0` lỗi kiểm tra; giữ `#13`, `#26`, `#33`, `#34` ngoài bảng sửa; mức cải thiện nhãn từ coach: [chưa có] | `ket-qua/fixes.csv`, `work/2A202603121_fixes_rationale.md` | Khoa & Thắng / 15/12/2026 |
 
-**Vướng mắc / hỗ trợ cần thiết:** Chờ Lượng chốt `ket-qua/sample40.json` và chuyển danh sách ứng viên `LBL` để kiểm BEV và xuất `ket-qua/fixes.csv` (hạn phút 110).
+**Vướng mắc / hỗ trợ cần thiết:** Chờ Thắng đẩy `33–40` để chốt 5 câu phản biện (`33–37`) và chờ Khoa kiểm tra `ket-qua/fixes.csv` trước mốc tag `fixes-d28`.
 
 ## 2. Kiểm chứng và điều đã học
 
-- Kết quả đã kiểm bằng số liệu tổng hợp: `check_setup.py` đạt `Sẵn sàng.`; 8/8 episode (25–32) và 5/5 episode phản biện (33–37) đã có số đo đối chiếu `v1`/`v2`; kết quả `fixes.csv` và mức khôi phục nhãn: [chưa chốt / chưa có].
+- Kết quả đã kiểm bằng số liệu tổng hợp: `check_setup.py` đạt `Sẵn sàng.`; 8/8 episode (`25–32`) đã bàn giao (`work/2A202603121_triage.md`) và thống nhất `25–29` với Lượng; 5/5 episode phản biện (`33–37`) đã có số đo; `ket-qua/fixes.csv` đạt `30/30` dòng hợp lệ (`0` lỗi theo `checkFixRows`); mức khôi phục nhãn từ coach: [chưa có].
 - Lệnh / cách kiểm, giao thức, nguồn file: `python check_setup.py`; `evalkit` giao thức mặc định (`BEV IoU >= 0,3`, khớp tham lam, không xét class); `student_pack/`.
 - Kết luận và giới hạn phép kiểm: Đã kiểm số đo từ `support.csv` và đối chiếu `v1`/`v2`; chưa kiểm trực quan BEV trên `error_triage.html` và chưa có kết quả chấm `fixes.csv` từ coach.
 - Điều bản thân đã học: Cần kiểm tra chồng lấn frame trước khi đề xuất `merge` track nhãn (4/5 cặp `id` phía `P` bị loại do 2 track nhãn tồn tại đồng thời trên cùng frame).
