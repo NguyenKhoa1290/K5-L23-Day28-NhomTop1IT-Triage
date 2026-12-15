@@ -24,7 +24,7 @@ Giao thức: BEV IoU ≥0,3, khớp tham lam không xét class; cộng tử số
 | Precision | 5683/5869 = 96,83% | 5438/5673 = 95,86% | −0,97 điểm % |
 | IDSW / Frag | 49 / 207 | 94 / 225 | +45 / +18 |
 
-Lượng đã nhận **32/40** JSON, chờ Hùng 01–08; chưa có phân bố nguyên nhân cả nhóm. Riêng 8 episode Thắng: **MDL 3/8, LBL 2/8, SNS 1/8, PRC 2/8**; Lượng giữ yếu tố chồng lấn ở SNS. Mẫu ưu tiên loại lỗi v2 nên tỉ lệ episode không trực tiếp phân rã giảm recall; cần so cùng hộp/frame hai bản. [Bàn giao](../../work/2A202603150_triage.md).
+Đã có các phần bàn giao và [JSON 01–08 do Khoa chuẩn hóa](../../work/2A202603168_support_01_08.md); chờ Lượng xuất triage.json cuối, chưa báo phân bố nguyên nhân cả nhóm. Riêng 8 episode Thắng: **MDL 3/8, LBL 2/8, SNS 1/8, PRC 2/8**; Lượng giữ yếu tố chồng lấn ở SNS. Mẫu ưu tiên loại lỗi v2 nên tỉ lệ episode không trực tiếp phân rã giảm recall; cần so cùng hộp/frame hai bản. [Bàn giao](../../work/2A202603150_triage.md).
 
 ## Ba phát hiện và khuyến nghị
 

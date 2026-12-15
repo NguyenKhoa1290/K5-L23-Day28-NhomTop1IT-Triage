@@ -51,3 +51,5 @@ Theo [mẫu của đề](../../templates/exit_ticket.md); mỗi người tự tr
 Đã tiếp nhận kiểm độc lập bản fixes mới của Khoa (cde4e40): 29/29 hợp lệ, 0 lỗi. Đã xử lý góp ý PDF e98d70e: cập nhật trạng thái tiếp nhận T4, phân biệt Hold phát hành với Rework phần lỗi, thống nhất báo cáo/quyết định/slide. Báo cáo nhóm được rút gọn và kiểm bản dàn A4 đúng 1 trang (Arial 9pt, bảng 8,2pt, lề ngang 30pt/dọc 24pt); bản kiểm giữ trong local/group_report_preview.pdf. PDF trình bày vẫn đúng 5 trang, kiểm lại trực quan không tràn/chồng chữ.
 
 Tiếp nhận phép kiểm Hùng de9c600 và kiểm độc lập seq03 f23–30: cả v1/v2 cùng 7/83 TP bằng giao thức cùng frame. Đã cập nhật phát hiện PRC trên báo cáo/quyết định/PDF: ảnh hưởng recall tuyệt đối, không tạo chênh TP v1–v2 tại đoạn này; không diễn giải tỉ lệ PRC như phần suy giảm v2. Chưa có bản triage 40/40 để chốt phân bố nguyên nhân.
+
+Đối chiếu JSON hỗ trợ 01–08 do Khoa chuẩn hóa (c4ab8fa): đúng 8 ID/thứ tự mẫu, evidence có số 8/8; mã 01–05 trùng cả 5 phản biện Thắng. Đã cập nhật tình trạng bàn giao trên báo cáo/PDF; chờ Lượng rà và xuất triage.json cuối. Không coi bản hỗ trợ là bản xuất trực tiếp của Hùng hoặc xác nhận chốt thay Lượng.

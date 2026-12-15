@@ -79,8 +79,10 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 **Cập nhật tiếp nhận:** Toàn đã chốt 33–37 (3c32024); Lượng tiếp nhận đủ 33–40 và xác nhận #40 SNS, giữ ghi chú f23 có 21 điểm (7a6436d). Khoa bàn giao phương án Hold phát hành kèm Rework mô hình/nhãn/đồng bộ, Hold nguyên nhân vật lý cảm biến và trọng số 4–5=2, 1–3=1 (6245656).
 
-**Vướng mắc hiện tại:** Lượng chờ Hùng 01–08 để hợp nhất đủ 40/40; Hùng/Lượng chưa chốt đủ phản biện của Thắng. Toàn đổi fixes còn 29 thao tác (bỏ xóa vùng nghi SNS), Khoa đã kiểm lại bản 29/29 hợp lệ, 0 lỗi (cde4e40). T6 có PDF nháp, dùng quyết định và trọng số theo bàn giao Khoa, còn chờ thống kê T4 cuối để xuất bản chốt. Chưa có bằng chứng trình bày/gửi exit ticket/LMS.
+**Vướng mắc hiện tại:** Khoa đã bổ sung JSON hỗ trợ 01–08 tại c4ab8fa; Thắng đã đối chiếu 5/5 mã khớp phản biện. Chờ Lượng rà/hợp nhất triage.json 40/40 và xác nhận chốt. Toàn đổi fixes còn 29 thao tác (bỏ xóa vùng nghi SNS), Khoa đã kiểm lại bản 29/29 hợp lệ, 0 lỗi (cde4e40). T6 có PDF nháp, dùng quyết định và trọng số theo bàn giao Khoa, còn chờ thống kê T4 cuối để xuất bản chốt. Chưa có bằng chứng trình bày/gửi exit ticket/LMS.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
 
 **Tiếp nhận de9c600:** đã kiểm độc lập cùng frame seq03 f23–30 v1/v2 đều 7/83 TP; đưa giới hạn PRC vào báo cáo, quyết định và PDF. Đây là cập nhật bằng chứng của mục báo cáo đã tick, không tăng số mục hoàn thành. Hùng ghi đã gửi 8/8 cho Lượng nhưng ket-qua/triage.json chưa có trên Git; chờ Lượng xuất bản hợp nhất chính thức.
+
+**Tiếp nhận c4ab8fa:** đối chiếu JSON hỗ trợ 01–08 đủ 8 ID đúng sample, bằng chứng có số 8/8 và 5/5 mã phản biện Thắng khớp. Đã sửa trạng thái đầu vào trên báo cáo/PDF; giữ 12/21 vì chưa có bản hợp nhất được Lượng xác nhận, không tự tick thay việc chốt của người khác.

@@ -56,7 +56,7 @@ para('Class 5 mất ròng 210/245 TP; 156/210 hộp mất có ≥30 điểm. Tr�
 para('Nguồn: ket-qua/slices.md; docs/class_reference.md. IDSW báo riêng ở slide 2.',44,65,860,small)
 c.showPage()
 page(4,'Có bằng chứng nhiều cơ chế; chưa đủ T4','Không ngoại suy phần 8 episode thành phân bố nguyên nhân của cả mẫu 40.')
-y=table([['Phần đã có','Kết quả / giới hạn'],['8 episode của Thắng','MDL 3/8; LBL 2/8; SNS 1/8; PRC 2/8. Lượng đã tiếp nhận; Toàn đã chốt 33–37, giữ SNS #40 kèm yếu tố chồng lấn.'],['Phản biện 01–05','Đồng ý 5/5 mã nháp Hùng; chờ chủ sở hữu và Lượng chốt.'],['Sửa nhãn','29 thao tác: 10 xóa, 10 gộp, 4 tách, 5 sửa class. Toàn và Khoa xác nhận 29/29 hợp lệ, 0 lỗi; đã bỏ 1 dòng xóa nghi SNS.'],['Chưa có','Lượng đã nhận 32/40 JSON, chờ Hùng 01–08; chưa có triage.json 40/40, chưa báo tỉ lệ MDL/LBL/SNS/PRC toàn nhóm.']],375,[240,630])
+y=table([['Phần đã có','Kết quả / giới hạn'],['8 episode của Thắng','MDL 3/8; LBL 2/8; SNS 1/8; PRC 2/8. Lượng đã tiếp nhận; Toàn đã chốt 33–37, giữ SNS #40 kèm yếu tố chồng lấn.'],['Phản biện 01–05','5/5 mã trùng bản Hùng và JSON hỗ trợ Khoa 01–08; chờ Lượng chốt hợp nhất.'],['Sửa nhãn','29 thao tác: 10 xóa, 10 gộp, 4 tách, 5 sửa class. Toàn và Khoa xác nhận 29/29 hợp lệ, 0 lỗi; đã bỏ 1 dòng xóa nghi SNS.'],['Chưa có','Khoa đã bổ sung JSON 01–08. Chờ Lượng kiểm/hợp nhất triage.json 40/40 trước khi báo tỉ lệ nguyên nhân toàn nhóm.']],375,[240,630])
 para('Mẫu v2 ưu tiên loại lỗi; tỉ lệ episode không trực tiếp phân rã mức giảm recall. Ba ca thiếu nhãn nằm ngoài schema thêm hộp; một ca class giữ ngoài do thiếu chứng cứ.',44,y-14,860,small)
 para('Nguồn: work/2A202603150_triage.md; work/2A202603121_fixes_rationale.md.',44,65,860,small)
 c.showPage()
