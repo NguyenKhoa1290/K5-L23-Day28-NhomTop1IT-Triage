@@ -53,3 +53,7 @@ Theo [mẫu của đề](../../templates/exit_ticket.md); mỗi người tự tr
 Tiếp nhận phép kiểm Hùng de9c600 và kiểm độc lập seq03 f23–30: cả v1/v2 cùng 7/83 TP bằng giao thức cùng frame. Đã cập nhật phát hiện PRC trên báo cáo/quyết định/PDF: ảnh hưởng recall tuyệt đối, không tạo chênh TP v1–v2 tại đoạn này; không diễn giải tỉ lệ PRC như phần suy giảm v2. Chưa có bản triage 40/40 để chốt phân bố nguyên nhân.
 
 Đối chiếu JSON hỗ trợ 01–08 do Khoa chuẩn hóa (c4ab8fa): đúng 8 ID/thứ tự mẫu, evidence có số 8/8; mã 01–05 trùng cả 5 phản biện Thắng. Đã cập nhật tình trạng bàn giao trên báo cáo/PDF; chờ Lượng rà và xuất triage.json cuối. Không coi bản hỗ trợ là bản xuất trực tiếp của Hùng hoặc xác nhận chốt thay Lượng.
+
+## Kết quả bàn giao T6 sau hợp nhất T4
+
+Đã nhận 959a436, kiểm triage.json đủ 40 ID duy nhất, đúng mẫu 168, evidence có số 40/40: MDL 17/40, LBL 10/40, SNS 8/40, PRC 5/40. Năm mã phản biện 01–05 được giữ trong bản hợp nhất. Đã cập nhật bảng nguyên nhân báo cáo nhóm, quyết định và PDF 5 trang, kiểm lại dàn A4 một trang và bố cục PDF trước khi bàn giao qua Git cho Khoa. Giữ mã tạm, giới hạn lấy mẫu và trạng thái chưa xác nhận đồng thuận/trình bày/nộp. Các mô tả thiếu T4 ở phần lịch sử đã được thay thế bởi kết quả này.

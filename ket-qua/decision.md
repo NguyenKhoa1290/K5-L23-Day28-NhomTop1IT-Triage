@@ -15,6 +15,6 @@ Theo [góp ý Khoa](../work/2A202603168_pdf_review.md): **Hold phát hành v2 hi
 
 ## Điều kiện chốt hồ sơ
 
-Lượng bàn giao triage.json đúng mẫu 40/40, bằng chứng có số và các mã tạm được ghi rõ; Khoa đã xác nhận fixes 29/29 hợp lệ (cde4e40); dùng trọng số theo bàn giao Khoa, giữ mã class và giới hạn ánh xạ tạm; Thắng cập nhật báo cáo/PDF theo kết quả rồi nhóm chốt quyết định. Không cần chờ coach trả điểm để tạo bản đề xuất, nhưng không tự điền điểm khôi phục.
+Lượng đã bàn giao triage.json; Thắng kiểm 40/40 ID duy nhất đúng mẫu, evidence có số 40/40; phân bố MDL 17, LBL 10, SNS 8, PRC 5 (mẫu số 40). Giữ mã LBL tạm và ghi chú SNS chồng lấn; Khoa đã xác nhận fixes 29/29 hợp lệ (cde4e40); dùng trọng số theo bàn giao Khoa, giữ mã class và giới hạn ánh xạ tạm; Thắng đã cập nhật báo cáo/PDF theo T4; nhóm rà và chốt quyết định. Không cần chờ coach trả điểm để tạo bản đề xuất, nhưng không tự điền điểm khôi phục.
 
 Nguồn: [metrics](metrics_repro.md), [slices](slices.md), [fixes](fixes.csv), [căn cứ sửa](../work/2A202603121_fixes_rationale.md), [kiểm episode của Thắng](../work/2A202603150_triage.md). Các đầu mối và ngưỡng trên là đề xuất bàn giao, chưa xác nhận họ đã thực hiện hoặc chấp nhận.

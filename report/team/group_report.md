@@ -1,6 +1,6 @@
 # Báo cáo gửi đội mô hình — Top1IT · Mã 168
 
-**Ngày:** 15/12/2026 (GMT+7). **Dự thảo:** chờ triage 40/40; chưa xác nhận đồng thuận tập thể/nộp bài. [Phân công](../../TEAM.md) · [Tiến độ](../../work/README.md).
+**Ngày:** 15/12/2026 (GMT+7). **Hồ sơ T6:** đã kiểm triage 40/40; chờ nhóm rà và nộp, chưa xác nhận đồng thuận tập thể. [Phân công](../../TEAM.md) · [Tiến độ](../../work/README.md).
 
 | Thành viên | MSSV | Phụ trách |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ Giao thức: BEV IoU ≥0,3, khớp tham lam không xét class; cộng tử số
 | Precision | 5683/5869 = 96,83% | 5438/5673 = 95,86% | −0,97 điểm % |
 | IDSW / Frag | 49 / 207 | 94 / 225 | +45 / +18 |
 
-Đã có các phần bàn giao và [JSON 01–08 do Khoa chuẩn hóa](../../work/2A202603168_support_01_08.md); chờ Lượng xuất triage.json cuối, chưa báo phân bố nguyên nhân cả nhóm. Riêng 8 episode Thắng: **MDL 3/8, LBL 2/8, SNS 1/8, PRC 2/8**; Lượng giữ yếu tố chồng lấn ở SNS. Mẫu ưu tiên loại lỗi v2 nên tỉ lệ episode không trực tiếp phân rã giảm recall; cần so cùng hộp/frame hai bản. [Bàn giao](../../work/2A202603150_triage.md).
+[Triage hợp nhất](../../ket-qua/triage.json) đã kiểm **40/40** ID duy nhất, đúng mẫu, bằng chứng có số: **MDL 17/40=42,5%; LBL 10/40=25%; SNS 8/40=20%; PRC 5/40=12,5%**. Có mã tạm LBL về class và yếu tố chồng lấn ở SNS. Mẫu ưu tiên loại lỗi v2 nên tỉ lệ episode không trực tiếp phân rã giảm recall; cần so cùng hộp/frame hai bản.
 
 ## Ba phát hiện và khuyến nghị
 
@@ -42,4 +42,4 @@ Trọng số theo [Hùng/Khoa](../../work/2A202603168_decision_handoff.md): clas
 
 ## Quyết định có điều kiện
 
-**Hold phát hành; Rework mô hình/nhãn/đồng bộ.** Lượng chốt 40/40; đội mô hình/đầu mối dữ liệu sửa; Hùng đo lại trên cùng phiên bản GT và giao thức, v2 không thấp hơn v1 về recall tổng/class 5, không cao hơn về IDSW. Baseline phải tính lại nếu GT đổi; đây là điều kiện đề xuất, chưa là ngưỡng coach. Chi tiết [decision.md](../../ket-qua/decision.md); [PDF 5 trang](../../ket-qua/present.pdf) còn nháp.
+**Hold phát hành; Rework mô hình/nhãn/đồng bộ.** Lượng đã hợp nhất 40/40; đội mô hình/đầu mối dữ liệu sửa; Hùng đo lại trên cùng phiên bản GT và giao thức, v2 không thấp hơn v1 về recall tổng/class 5, không cao hơn về IDSW. Baseline phải tính lại nếu GT đổi; đây là điều kiện đề xuất, chưa là ngưỡng coach. Chi tiết [decision.md](../../ket-qua/decision.md); [PDF 5 trang](../../ket-qua/present.pdf) đã cập nhật T4, chờ nhóm rà/nộp.

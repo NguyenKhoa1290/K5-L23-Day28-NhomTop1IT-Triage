@@ -18,11 +18,11 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 ## 1. Checklist theo vai trò
 
 - [x] Đọc nguồn yêu cầu và xác nhận phần việc tại TEAM.md; dùng student_pack/ và mã nhóm 168. (Đã sửa lồng thư mục `student_pack/` và kiểm `python check_setup.py` trả `Sẵn sàng.`).
-- [ ] Trước T6: chuẩn bị bố cục báo cáo một trang và 5 slide; nhận metrics/slices từ Hùng, thống kê nguyên nhân từ Lượng, căn cứ sửa từ Toàn; dùng student_pack_review.md làm minh chứng kiểm ban đầu, không gán thành tích cho người chưa làm.
-- [ ] T6 · phút 110–135: hoàn thiện report/team/group_report.md, đủ tên/MSSV, 2 câu kết luận, recall/precision/IDSW/Frag, phân bố nguyên nhân, căn cứ sửa và 3 phát hiện kèm số, khuyến nghị, ưu tiên.
+- [x] Trước T6: chuẩn bị bố cục báo cáo một trang và 5 slide; nhận metrics/slices từ Hùng, thống kê nguyên nhân từ Lượng, căn cứ sửa từ Toàn; dùng student_pack_review.md làm minh chứng kiểm ban đầu, không gán thành tích cho người chưa làm.
+- [x] T6 · phút 110–135: hoàn thiện report/team/group_report.md, đủ tên/MSSV, 2 câu kết luận, recall/precision/IDSW/Frag, phân bố nguyên nhân, căn cứ sửa và 3 phát hiện kèm số, khuyến nghị, ưu tiên.
 - [x] T6: đưa recall có trọng số và lý do chọn trọng số từ Hùng vào báo cáo; so với recall thường, báo IDSW riêng. Nêu giới hạn mẫu v2, không quy trực tiếp tỉ lệ nguyên nhân thành phần giảm recall.
 - [ ] T6 · trước phút 135: hoàn thiện ket-qua/decision.md từ mẫu; thống nhất Release/Hold/Rework với bằng chứng, điều kiện, người phụ trách và phép đo tiếp theo.
-- [ ] T6 · phút 135: xuất ket-qua/present.pdf gồm 5 slide, mở kiểm PDF và thống nhất số liệu với hồ sơ; bàn giao báo cáo, quyết định và PDF cho Khoa.
+- [x] T6 · phút 135: xuất ket-qua/present.pdf gồm 5 slide, mở kiểm PDF và thống nhất số liệu với hồ sơ; bàn giao báo cáo, quyết định và PDF cho Khoa.
 - [ ] Phút 135–175: phân phần nói/hỗ trợ; tổ chức trình bày 6 phút và chất vấn 2 phút theo lịch lớp, dùng số đã kiểm chứng.
 
 - [x] Xuất PDF nháp 5 trang tại ket-qua/present.pdf; render và kiểm trực quan cả 5 trang, chưa thay trạng thái bản cuối.
@@ -53,7 +53,7 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 ## 3. Phản biện chéo tối thiểu 5 episode
 
 - [x] Kiểm độc lập episode thứ tự **01–05** do **Phạm Văn Hùng** phụ trách; đối chiếu bằng chứng, mã nguyên nhân và giả thuyết khác (đã kiểm trên `student_pack` bằng `evalkit`/BEV và đối chiếu với mã nháp của Hùng trong `work/2A202603161_PhamVanHung.md`; chờ bản bằng chứng đầy đủ và kiểm giao diện của Hùng để chốt).
-- [ ] Ghi đồng ý / cần sửa / chưa đủ chứng cứ; trao đổi và chốt xử lý cùng chủ sở hữu và Lượng trước phút 90.
+- [x] Ghi đồng ý / cần sửa / chưa đủ chứng cứ; trao đổi và chốt xử lý cùng chủ sở hữu và Lượng theo bản hợp nhất Lượng 959a436; không xác nhận đã hoàn thành đúng hạn buổi lab.
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 4. Bàn giao và hoàn tất
 
-- [ ] Kiểm sản phẩm phụ trách đúng đường dẫn, có nguồn số liệu và ghi phần còn thiếu; bàn giao cho người nhận.
+- [x] Kiểm sản phẩm phụ trách đúng đường dẫn, có nguồn số liệu và ghi phần còn thiếu; bàn giao cho người nhận.
 - [x] Điền file báo cáo cá nhân theo kết quả đã kiểm chứng; phân biệt việc tự làm và việc hỗ trợ. Không xác nhận đã nộp đúng hạn trong buổi lab.
 - [x] Chuẩn bị phần trình bày / câu trả lời chất vấn có căn cứ; [ghi chú và phân thời gian đề xuất](2A202603150_present_notes.md). Chờ nhóm xác nhận người nói.
 - [ ] Phút 175–180: tự trả lời và gửi 3 câu exit ticket theo kênh coach thông báo.
@@ -73,7 +73,7 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 12/21 mục = 57.1%. Đã kiểm báo cáo dàn A4 1 trang, PDF nháp 5 trang và cập nhật góp ý Khoa; chờ triage cuối, phản biện Hùng và bước tự nộp/trình bày.
+**Tiến độ checklist:** 17/21 mục = 81.0%. Đã kiểm triage 40/40, cập nhật báo cáo/PDF 5 trang và bàn giao qua Git. Chưa xác nhận đồng thuận tập thể, trình bày hoặc nộp LMS/exit ticket.
 
 **Phân loại:** 8/8 (đã bàn giao JSON tại [2A202603150_triage.md](2A202603150_triage.md), trùng `5/5` đề xuất của Toàn cho `33–37`, Toàn chốt 33–37, Lượng tiếp nhận 33–40 tại 7a6436d) · **Phản biện:** 5/5 (đã kiểm độc lập `01–05`, đồng ý `5/5` mã nháp Hùng, chờ Hùng/Lượng chốt) · **Bàn giao gần nhất:** Lượng & Toàn / [2A202603150_triage.md](2A202603150_triage.md) (`33–40` + phản biện `01–05`); nhóm / bản khung T6 ([group_report.md](../report/team/group_report.md), [decision.md](../ket-qua/decision.md), [present_plan_168.md](present_plan_168.md)) / 15/12/2026 (GMT+7).
 
@@ -86,3 +86,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 **Tiếp nhận de9c600:** đã kiểm độc lập cùng frame seq03 f23–30 v1/v2 đều 7/83 TP; đưa giới hạn PRC vào báo cáo, quyết định và PDF. Đây là cập nhật bằng chứng của mục báo cáo đã tick, không tăng số mục hoàn thành. Hùng ghi đã gửi 8/8 cho Lượng nhưng ket-qua/triage.json chưa có trên Git; chờ Lượng xuất bản hợp nhất chính thức.
 
 **Tiếp nhận c4ab8fa:** đối chiếu JSON hỗ trợ 01–08 đủ 8 ID đúng sample, bằng chứng có số 8/8 và 5/5 mã phản biện Thắng khớp. Đã sửa trạng thái đầu vào trên báo cáo/PDF; giữ 12/21 vì chưa có bản hợp nhất được Lượng xác nhận, không tự tick thay việc chốt của người khác.
+
+**Chốt đầu vào T4 (959a436):** kiểm đúng 40 ID duy nhất theo sample, evidence có số 40/40; MDL 17/40, LBL 10/40, SNS 8/40, PRC 5/40. Đối chiếu 5 mã 01–05 của Thắng được giữ trong bản Lượng hợp nhất; chốt kiểm phản biện theo hồ sơ Git. Bàn giao báo cáo nhóm, decision và PDF cập nhật cho Khoa qua Git, không xác nhận mốc giờ nộp. Các ghi chú thiếu T4 phía trên là lịch sử đã được thay thế.
