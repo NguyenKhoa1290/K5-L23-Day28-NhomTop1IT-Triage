@@ -88,3 +88,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 **Tiếp nhận c4ab8fa:** đối chiếu JSON hỗ trợ 01–08 đủ 8 ID đúng sample, bằng chứng có số 8/8 và 5/5 mã phản biện Thắng khớp. Đã sửa trạng thái đầu vào trên báo cáo/PDF; giữ 12/21 vì chưa có bản hợp nhất được Lượng xác nhận, không tự tick thay việc chốt của người khác.
 
 **Chốt đầu vào T4 (959a436):** kiểm đúng 40 ID duy nhất theo sample, evidence có số 40/40; MDL 17/40, LBL 10/40, SNS 8/40, PRC 5/40. Đối chiếu 5 mã 01–05 của Thắng được giữ trong bản Lượng hợp nhất; chốt kiểm phản biện theo hồ sơ Git. Bàn giao báo cáo nhóm, decision và PDF cập nhật cho Khoa qua Git, không xác nhận mốc giờ nộp. Các ghi chú thiếu T4 phía trên là lịch sử đã được thay thế.
+
+**Chuẩn bị exit ticket:** đã điền 3 câu trả lời kỹ thuật có căn cứ trong báo cáo cá nhân từ kết quả kiểm episode; có ghi AI hỗ trợ và yêu cầu Thắng tự rà. Mục gửi exit ticket vẫn chưa tick vì không có xác nhận gửi; checklist giữ 17/21.

@@ -38,11 +38,11 @@ Chỉ điền sau khi làm; không chuyển nguyên kế hoạch thành thành t
 
 ## 3. Exit ticket cá nhân
 
-Theo [mẫu của đề](../../templates/exit_ticket.md); mỗi người tự trả lời và gửi theo quy định lớp.
+Theo [mẫu của đề](../../templates/exit_ticket.md). Bản trả lời dưới đây có AI hỗ trợ tổng hợp từ dữ liệu đã kiểm; Thắng cần tự rà và gửi theo quy định lớp. Chưa xác nhận đã gửi.
 
-1. Phép đo nào phân biệt lỗi nhãn với lỗi mô hình khi đều xuất hiện miss, và vì sao? [điền]
-2. Vì sao dùng episode thay cho frame lỗi? Nêu ví dụ thực tế của nhóm khi hai cách đếm cho kết luận khác. [điền]
-3. Kết luận nào còn chưa chắc chắn, và phép đo nào giúp kiểm chứng? [điền]
+1. **Phép đo phân biệt miss do nhãn và mô hình:** kiểm số điểm LiDAR, tính liên tục hình học nhãn và dự đoán v1/v2 tại cùng hộp/frame. Trong phần Thắng, episode miss 3 frame có 40–603 điểm, v1 khớp IoU 0,792–0,888 nhưng v2 không có hộp chồng lấn; bằng chứng ưu tiên MDL. Nếu nhãn nhảy kích thước/vị trí hoặc bị trùng mà dữ liệu độc lập không hỗ trợ, cần kiểm LBL; đồng thuận hai mô hình không phải nhãn chuẩn.
+2. **Dùng episode để tránh đếm lặp cùng lỗi kéo dài:** gộp cùng track/cùng loại khi khoảng trống không quá 2 frame. Trong 8 episode Thắng: LBL và PRC đều có 2 episode, nhưng LBL gồm 9 frame lỗi còn PRC gồm 7 frame lỗi; kết luận “hai nguyên nhân xuất hiện bằng nhau” chỉ đúng theo episode, không đúng theo số frame lỗi. Mẫu này có 3 MDL/10 frame, 2 LBL/9 frame, 2 PRC/7 frame và 1 SNS/3 frame; số frame là số lượt lỗi của các episode, không suy thành số hộp độc lập hay phần giảm recall.
+3. **Chưa chắc SNS giải thích trọn miss khi có 21 điểm:** một frame trong episode SNS vẫn có 21 điểm ở 45,5 m nhưng cả v1/v2 bỏ sót. Cần xem point cloud đầy đủ, phân bố điểm theo chiều cao, vùng che khuất và nhãn/ảnh độc lập; giữ khả năng lỗi chung mô hình hoặc nhãn cho tới khi có phép đo phân biệt. Không kết luận hỏng phần cứng hoặc xóa nhãn chỉ từ 0 điểm.
 
 ## Cập nhật đầu vào sau pull
 
