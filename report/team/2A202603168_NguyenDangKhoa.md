@@ -3,7 +3,7 @@
 - **Họ và tên:** Nguyễn Đăng Khoa
 - **Mã sinh viên:** 2A202603168
 - **Vai trò:** Nhóm trưởng — Điều phối
-- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** 168.
+- **Nhóm:** Top1IT · **Mã nhóm:** 168.
 - **Ngày thực hiện / cập nhật:** 15/12/2026 (GMT+7).
 - **Sản phẩm phụ trách:** TEAM.md; kiểm hồ sơ và mốc nộp/tag.
 - [Phân công chung](../../TEAM.md) · [File công việc và tiến độ](../../work/2A202603168_NguyenDangKhoa.md) · [Báo cáo nhóm](group_report.md).
@@ -39,3 +39,5 @@ Theo [mẫu của đề](../../templates/exit_ticket.md); mỗi người tự tr
 3. Kết luận nào còn chưa chắc chắn, và phép đo nào giúp kiểm chứng? [điền]
 
 Cập nhật ngày 15/12/2026: với hỗ trợ AI, đã kiểm student_pack, tái lập số liệu và đổi tên task VF 68 thành không dùng cho Day28 sau khi kiểm task chưa có annotation; giữ dữ liệu và task dự phòng.
+
+T1 đã hoàn thành: nhóm trưởng chốt tên Top1IT, mã 168, giữ phân công hiện tại và yêu cầu bắt đầu ngay lúc 11:07:39 ngày 15/12/2026 (GMT+7). Đã cập nhật TEAM.md và lịch bàn giao trong work/README.md; kiểm thiết lập trước đó đạt.

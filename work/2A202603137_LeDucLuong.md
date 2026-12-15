@@ -1,7 +1,7 @@
 # Công việc cá nhân — Lê Đức Lượng
 
 - **Họ và tên:** Lê Đức Lượng · **MSSV:** 2A202603137.
-- **Vai trò:** Trưởng phân loại · **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** **168**.
+- **Vai trò:** Trưởng phân loại · **Nhóm:** Top1IT · **Mã nhóm:** **168**.
 - **Cập nhật kế hoạch:** 15/12/2026 (GMT+7). Mốc phút tính từ giờ bắt đầu lab do nhóm xác nhận.
 - **Đầu vào:** student_pack/ · **Công cụ:** error_triage.html và python -m evalkit.
 - **Sản phẩm phụ trách:** ket-qua/sample40.json; ket-qua/triage.json; thống kê nguyên nhân cho báo cáo.

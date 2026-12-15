@@ -1,7 +1,7 @@
 # Công việc cá nhân — Trịnh Xuân Toàn
 
 - **Họ và tên:** Trịnh Xuân Toàn · **MSSV:** 2A202603121.
-- **Vai trò:** Trưởng sửa nhãn · **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** **168**.
+- **Vai trò:** Trưởng sửa nhãn · **Nhóm:** Top1IT · **Mã nhóm:** **168**.
 - **Cập nhật kế hoạch:** 15/12/2026 (GMT+7). Mốc phút tính từ giờ bắt đầu lab do nhóm xác nhận.
 - **Đầu vào:** student_pack/ · **Công cụ:** error_triage.html và python -m evalkit.
 - **Sản phẩm phụ trách:** ket-qua/fixes.csv; căn cứ sửa và tổng số thao tác cho báo cáo.

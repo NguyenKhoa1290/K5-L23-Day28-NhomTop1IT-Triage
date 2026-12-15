@@ -1,7 +1,7 @@
 # Công việc cá nhân — Phạm Văn Hùng
 
 - **Họ và tên:** Phạm Văn Hùng · **MSSV:** 2A202603161.
-- **Vai trò:** Trưởng đánh giá · **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** **168**.
+- **Vai trò:** Trưởng đánh giá · **Nhóm:** Top1IT · **Mã nhóm:** **168**.
 - **Cập nhật kế hoạch:** 15/12/2026 (GMT+7). Mốc phút tính từ giờ bắt đầu lab do nhóm xác nhận.
 - **Đầu vào:** student_pack/ · **Công cụ:** error_triage.html và python -m evalkit.
 - **Sản phẩm phụ trách:** ket-qua/metrics_repro.md; ket-qua/slices.md; bảng recall có trọng số cho báo cáo nhóm.

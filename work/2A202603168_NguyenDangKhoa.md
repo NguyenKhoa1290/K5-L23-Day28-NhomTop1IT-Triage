@@ -1,7 +1,7 @@
 # Công việc cá nhân — Nguyễn Đăng Khoa
 
 - **Họ và tên:** Nguyễn Đăng Khoa · **MSSV:** 2A202603168.
-- **Vai trò:** Nhóm trưởng — Điều phối · **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** **168**.
+- **Vai trò:** Nhóm trưởng — Điều phối · **Nhóm:** Top1IT · **Mã nhóm:** **168**.
 - **Cập nhật kế hoạch:** 15/12/2026 (GMT+7). Mốc phút tính từ giờ bắt đầu lab do nhóm xác nhận.
 - **Đầu vào:** student_pack/ · **Công cụ:** error_triage.html và python -m evalkit.
 - **Sản phẩm phụ trách:** TEAM.md; kiểm tiến độ/hồ sơ, mốc fixes-d28 và nop-d28.
@@ -9,7 +9,7 @@
 
 ## Bắt đầu từ đâu
 
-**Chốt giờ bắt đầu và tiến độ bàn giao; phối hợp Lượng tạo mẫu 168, sau đó nhận episode 09–16 và phản biện 17–21.**
+**T1 đã hoàn thành. Tiếp theo phối hợp Lượng chốt mẫu 168, nhận episode 09–16 và phản biện 17–21; theo dõi Hùng bàn giao số liệu/cắt lát.**
 
 student_pack đã qua kiểm thiết lập và tái lập số liệu. Không tiếp tục tự gán Data-VF hoặc làm job CVAT 68 cho bài này. Bảng tên class Ngày 24 chưa có: dùng mã class có sẵn để phân tích, không tự đặt ý nghĩa hay sửa class dựa trên suy đoán.
 
@@ -19,7 +19,7 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 
 - [x] Đọc README.md, TEAM.md, SUBMISSION.md, CHECKPOINTS.md, RUBRIC.md; xác nhận phần việc điều phối theo yêu cầu của Nguyễn Đăng Khoa.
 - [x] Đã xác nhận mã 168, kiểm student_pack đạt và chuyển nhóm khỏi quy trình gán VF; minh chứng tại student_pack_review.md. Việc chuẩn bị có hỗ trợ AI.
-- [ ] T1 · trước phút 10: xác nhận tên nhóm, phân công và giờ bắt đầu với cả nhóm; cập nhật TEAM.md. Ngày cập nhật tài liệu không phải giờ bắt đầu lab.
+- [x] T1: nhóm trưởng chốt Top1IT, mã 168, giữ phân công hiện tại và bắt đầu lúc 11:07:39 ngày 15/12/2026 (GMT+7); TEAM.md đã cập nhật, thiết lập đạt.
 - [ ] Cả buổi: theo dõi bàn giao của Hùng → Lượng → Toàn → Thắng; ghi vướng mắc và bảo đảm mỗi người dùng cùng bản mẫu 168.
 - [ ] T4 · trước phút 90: kiểm Lượng hợp nhất đúng 40 episode, đúng mẫu, bằng chứng có số 40/40; đủ nhật ký ít nhất 5 phản biện/người và các bất đồng đã được xử lý.
 - [ ] T5 · trước phút 110: kiểm coach đọc được repo theo quy định lớp; nhận fixes.csv từ Toàn, rà tối đa 30 thao tác, không có lỗi định dạng và có căn cứ sửa.
@@ -69,7 +69,7 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 2/19 mục = 10.5%. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 3/19 mục = 15.8%. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
 **Phân loại:** [n]/8 · **Phản biện:** [n]/5 · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
 

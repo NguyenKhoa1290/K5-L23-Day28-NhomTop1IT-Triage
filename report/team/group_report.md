@@ -1,6 +1,6 @@
 # Báo cáo gửi đội mô hình — Nhóm Top1IT
 
-> Mẫu chờ điền kết quả thực tế; tên nhóm tạm theo thư mục. Khi hoàn thiện, giữ trong một trang, chỉ ghi số tổng hợp; không dán ảnh, nhãn hoặc số liệu từng hộp VinFast. Phân công tại [TEAM.md](../../TEAM.md); theo dõi tiến độ tại [work/README.md](../../work/README.md).
+> Mẫu chờ điền kết quả thực tế. Khi hoàn thiện, giữ trong một trang, chỉ ghi số tổng hợp; không dán ảnh, nhãn hoặc số liệu từng hộp VinFast. Phân công tại [TEAM.md](../../TEAM.md); theo dõi tiến độ tại [work/README.md](../../work/README.md).
 
 Mã nhóm: 168 · Ngày thực hiện: [điền] · Repo / commit kiểm chứng: [điền]
 

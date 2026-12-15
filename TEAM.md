@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm: **Top1IT** (tạm theo tên thư mục; nhóm kiểm tra lại).
+- Tên nhóm: **Top1IT**.
 - Mã nhóm cho evalkit và giao diện: **168** (Nguyễn Đăng Khoa xác nhận trong phiên làm việc ngày 15/12/2026).
 - Nhóm trưởng: **Nguyễn Đăng Khoa — 2A202603168**.
-- Ngày / giờ bắt đầu: [điền]. Mốc phút tính từ lúc bắt đầu lab.
+- Ngày / giờ bắt đầu: **11:07:39 ngày 15/12/2026 (GMT+7)**, theo yêu cầu bắt đầu ngay của nhóm trưởng.
 - Nguồn dữ liệu Day28 hiện tại: **student_pack/**, đã kiểm thiết lập và tái lập số liệu. Xem [kết luận kiểm tra](work/student_pack_review.md).
-- Trạng thái: phân công chuyên môn giữ nguyên; bỏ bước tự gán nhãn Data-VF.
+- Trạng thái: **T1 hoàn thành** — đủ thành viên/MSSV, phân công, mã nhóm và kiểm thiết lập đạt. Giữ nguyên phân công hiện tại theo nhóm trưởng; dùng student_pack.
 
 ## Phân công
 
@@ -24,7 +24,7 @@ Nếu đổi vai trò, cập nhật bảng, file công việc và báo cáo cá 
 | Thành viên | Bắt đầu ngay | Bàn giao chính | Người nhận / hạn theo đề |
 | --- | --- | --- | --- |
 | Hùng | Kiểm kết quả tái lập có sẵn, hoàn thiện metrics rồi cắt lát | metrics_repro.md, slices.md; bảng recall có trọng số | Khoa/Thắng: phút 30, 45 và 135 |
-| Khoa | Chốt giờ bắt đầu, xác nhận phân công; theo dõi đầu vào và tiến độ | TEAM.md, kiểm hồ sơ và xác nhận mốc nộp | Cả nhóm; mốc 90/110/135 |
+| Khoa | T1 đã chốt; theo dõi bàn giao, kiểm hồ sơ và xử lý vướng mắc | TEAM.md, kiểm hồ sơ và xác nhận mốc nộp | Cả nhóm; mốc 90/110/135 |
 | Lượng | Tạo/đối chiếu mẫu mã 168, giữ cố định thứ tự và phân ID | sample40.json, triage.json và thống kê nguyên nhân | Cả nhóm trước T4; Khoa/Thắng trước phút 90 |
 | Toàn | Chuẩn bị bảng sửa; nhận và kiểm ứng viên LBL | fixes.csv hợp lệ, tối đa 30 thao tác và căn cứ sửa | Khoa trước phút 110; Thắng trước phút 135 |
 | Thắng | Chuẩn bị bố cục một trang và 5 slide, thu minh chứng | group_report.md, decision.md, present.pdf | Khoa trước phút 135 |

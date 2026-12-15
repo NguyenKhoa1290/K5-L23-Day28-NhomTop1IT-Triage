@@ -1,7 +1,7 @@
 # Công việc cá nhân — Bùi Văn Thắng
 
 - **Họ và tên:** Bùi Văn Thắng · **MSSV:** 2A202603150.
-- **Vai trò:** Trưởng báo cáo · **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** **168**.
+- **Vai trò:** Trưởng báo cáo · **Nhóm:** Top1IT · **Mã nhóm:** **168**.
 - **Cập nhật kế hoạch:** 15/12/2026 (GMT+7). Mốc phút tính từ giờ bắt đầu lab do nhóm xác nhận.
 - **Đầu vào:** student_pack/ · **Công cụ:** error_triage.html và python -m evalkit.
 - **Sản phẩm phụ trách:** report/team/group_report.md; ket-qua/decision.md; ket-qua/present.pdf.

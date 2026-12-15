@@ -14,7 +14,7 @@ Kế hoạch hiện hành dùng **student_pack/**, **error_triage.html** và **e
 
 ## Thứ tự làm việc
 
-1. Khoa chốt giờ bắt đầu và xác nhận phân công. Hùng hoàn thiện số liệu/cắt lát; Lượng chuẩn bị mẫu 40 đồng thời. Không cần chờ bảng tên class để kiểm chỉ số bằng mã class đã có.
+1. T1 đã hoàn thành; nhóm trưởng chốt tên Top1IT, mã 168 và giữ phân công hiện tại. Hùng hoàn thiện số liệu/cắt lát; Lượng chuẩn bị mẫu 40 đồng thời. Không cần chờ bảng tên class để kiểm chỉ số bằng mã class đã có.
 2. Lượng đối chiếu CLI/giao diện cùng mã 168, chốt thứ tự 1–40 và điền ID thật vào bảng mỗi người. Giữ bản mẫu cố định; không lấy mẫu riêng theo MSSV hoặc chia theo các job VF.
 3. Cả 5 người phân loại 8 episode, phản biện ít nhất 5 episode theo TEAM.md. Mỗi mã cần bằng chứng có số; chưa chắc thì ghi mã tạm và phép đo phân biệt.
 4. Lượng hợp nhất triage; Toàn kiểm ứng viên LBL và xuất fixes.csv. Hùng chuyển số liệu/trọng số, Lượng chuyển thống kê và Toàn chuyển căn cứ sửa cho Thắng.
@@ -42,7 +42,7 @@ Hai việc đã kiểm ở trên là chuẩn bị chung có hỗ trợ AI, khôn
 
 ## Mốc bàn giao
 
-- [ ] Phút 10: đủ tên, MSSV, vai trò; mã nhóm hợp lệ 2–24 ký tự A–Z, 0–9, `-`, `_`; kiểm thiết lập.
+- [x] T1: đủ tên/MSSV/vai trò; tên Top1IT và mã 168 đã chốt; thiết lập đạt; giờ bắt đầu được nhóm trưởng xác nhận.
 - [ ] Phút 30: Hùng bàn giao tái lập v1/v2 gộp và theo sequence, tỉ lệ có tử số/mẫu số.
 - [ ] Phút 45: Hùng bàn giao ít nhất 4 lát và phân tích thời gian/khoảng đứt.
 - [ ] Phút 90: Lượng bàn giao triage và mẫu 40; đủ 40/40, bằng chứng có số 40/40; mỗi người phản biện ít nhất 5 episode.
@@ -52,3 +52,18 @@ Hai việc đã kiểm ở trên là chuẩn bị chung có hỗ trợ AI, khôn
 - [ ] Phút 175–180: cả 5 người gửi exit ticket; mỗi người nộp URL repo lên LMS theo thông báo coach.
 
 Chỉ tick khi đã kiểm chứng. Xem [báo cáo nhóm](../report/team/group_report.md), [SUBMISSION.md](../SUBMISSION.md), [CHECKPOINTS.md](../CHECKPOINTS.md), [RUBRIC.md](../RUBRIC.md).
+
+## Giờ bắt đầu và mốc thực tế
+
+**Bắt đầu: 11:07:39 ngày 15/12/2026 (GMT+7).** Tất cả mốc dưới đây trong ngày 15/12/2026, GMT+7. Đây là lịch theo giờ bắt đầu nhóm trưởng vừa chốt; không tự thay thế hạn LMS do coach công bố.
+
+| Phút | Giờ Việt Nam | Sản phẩm / hoạt động |
+| --- | --- | --- |
+| 10 | 11:17:39 | T1 — hoàn thành trước mốc này |
+| 30 | 11:37:39 | T2 — metrics_repro.md |
+| 45 | 11:52:39 | T3 — slices.md |
+| 90 | 12:37:39 | T4 — triage.json và sample40.json |
+| 110 | 12:57:39 | T5 — fixes.csv, tag fixes-d28 |
+| 135 | 13:22:39 | T6 — báo cáo, decision.md, present.pdf, tag nop-d28 |
+| 175 | 14:02:39 | Kết thúc trình bày/chất vấn, bắt đầu exit ticket |
+| 180 | 14:07:39 | Kết thúc lab, gửi exit ticket |
