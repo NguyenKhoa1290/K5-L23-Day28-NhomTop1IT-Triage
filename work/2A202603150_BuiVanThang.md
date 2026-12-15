@@ -17,7 +17,7 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 
 ## 1. Checklist theo vai trò
 
-- [ ] Đọc nguồn yêu cầu và xác nhận phần việc tại TEAM.md; dùng student_pack/ và mã nhóm 168.
+- [x] Đọc nguồn yêu cầu và xác nhận phần việc tại TEAM.md; dùng student_pack/ và mã nhóm 168. (Đã sửa lồng thư mục `student_pack/` và kiểm `python check_setup.py` trả `Sẵn sàng.`).
 - [ ] Trước T6: chuẩn bị bố cục báo cáo một trang và 5 slide; nhận metrics/slices từ Hùng, thống kê nguyên nhân từ Lượng, căn cứ sửa từ Toàn; dùng student_pack_review.md làm minh chứng kiểm ban đầu, không gán thành tích cho người chưa làm.
 - [ ] T6 · phút 110–135: hoàn thiện report/team/group_report.md, đủ tên/MSSV, 2 câu kết luận, recall/precision/IDSW/Frag, phân bố nguyên nhân, căn cứ sửa và 3 phát hiện kèm số, khuyến nghị, ưu tiên.
 - [ ] T6: đưa recall có trọng số và lý do chọn trọng số từ Hùng vào báo cáo; so với recall thường, báo IDSW riêng. Nêu giới hạn mẫu v2, không quy trực tiếp tỉ lệ nguyên nhân thành phần giảm recall.
@@ -27,8 +27,8 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 
 ## 2. Phân loại 8 episode — phút 45–90
 
-- [ ] Nhận episode thứ tự **33–40** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
-- [ ] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode.
+- [x] Nhận episode thứ tự **33–40** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
+- [x] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode (có hỗ trợ AI chạy script `evalkit`/BEV, lưu nháp tại `local/thang_triage_33_40.json`; nên rà thêm trên `error_triage.html` trước khi hợp nhất).
 - [ ] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng.
 - [ ] Xuất phần triage, bàn giao cho Lượng trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
 
@@ -36,27 +36,27 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 | STT mẫu | ID episode thật | Đã xem | Có mã + bằng chứng số | Đã thống nhất sau phản biện | Tham chiếu triage / ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| 33 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 34 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 35 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 36 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 37 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 38 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 39 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 40 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
+| 33 | 04-fp-P20155-21 | [x] | [x] | [ ] | LBL (trùng đề xuất Toàn) — f=21–25 cách 23,0–39,9 m (`pts_med=78`, `14–207` điểm, cụm BEV `3,6–4,0×1,0–1,9 m` ở f=21–23), score TB `0,813`, v1 IoU `1,000`, f=26 khớp `L1335` IoU `0,724` (`L1335` chỉ có 1 frame f=26); ở góc `-163,7°..+127,2°` ngoài vùng mất điểm `0°..+120°`, không lệch khung (`df=0` khớp `24–32/52–55` vs `df=±1` chỉ `1–5`). Thiếu nhãn f=21–25 (khuyến nghị báo cáo, `fixes.csv` không có `add_label`). (`local/thang_triage_33_40.json`) |
+| 34 | 05-fp-P20034-7 | [x] | [x] | [ ] | LBL (trùng đề xuất Toàn) — `P20034` khớp `L1141` ở f=3–6 (IoU `0,883–0,937`) và f=12–19 (IoU `0,756–0,940`), nhưng `L1141` đứt nhãn ở f=7–11 dù cách `4,85–10,25 m` (`pts_med=2.952,5`, `1.643–5.043` điểm, cụm BEV `4,70–4,72×1,73–1,91 m`), score `0,916–0,929`, v1 IoU `1,000`; không gần gap. Thiếu nhãn giữa track (khuyến nghị báo cáo). (`local/thang_triage_33_40.json`) |
+| 35 | 01-miss-L1239-24 | [x] | [x] | [ ] | MDL (trùng đề xuất Toàn) — `sequence_01` không có gap; `L1239` (class 4) ổn định (`lab_size_jump=0,60`, `lab_yaw_jump=10,9°`), f=24–26 cách `7,64–24,00 m`, `40–603` điểm (`pts_med=420`); v1 khớp liên tục 8/8 frame `P1=20128` (f=24–26 IoU `0,888/0,862/0,792`), nhưng v2 bỏ sót 3/3 frame (`bestP2=0,000`) và đổi ID `P20129→P20189` ở f=27. (`local/thang_triage_33_40.json`) |
+| 36 | 03-fp-P20268-56 | [x] | [x] | [ ] | MDL (trùng đề xuất Toàn) — xa gap (`f=5,21`), ego đứng yên (`|tx|,|ty|≤0,001 m`); hộp cố định tại `(13,89, -15,57)`, `d=20,87 m`, `0–1` điểm LiDAR (`pts_med=0`, `0` điểm BEV trong hộp dù cung `-60°..-30°` có `210–244` điểm bình thường), score thấp `0,368–0,518` (TB `0,451`), v1 không dự đoán (`bestV1=0,000`), không có nhãn -> hộp ảo của v2. (`local/thang_triage_33_40.json`) |
+| 37 | 02-miss-L1188-9 | [x] | [x] | [ ] | MDL (trùng đề xuất Toàn) — `L1188` (class 5) xa gap (`f=28,49,52`), f=9–11 cách `23,32–34,81 m` (`d_med=28,92 m`), `32–68` điểm (`pts_med=50`, cung `-150°..-90°` bình thường `240–361` điểm); v1 khớp 3/3 frame `P1=20087` IoU `0,825/0,790/0,699` và f=12 cả v1/v2 cùng khớp IoU `0,845`, riêng v2 miss f=9–11 (`bestP2=0,000`). (`local/thang_triage_33_40.json`) |
+| 38 | 03-fp-P20139-22 | [x] | [x] | [ ] | PRC — ngay sau ego gap f=21 (`dt=2.000 ms`, `near_gap=true`, `co_eps=87`): f=21 khớp `L1269` IoU `0,808` (`578` điểm), f=22–24 có `5–103` điểm (`pts_med=49`, v1 IoU `1,000`), mất khớp ở `df=0` nhưng `P20139[23..24]` khớp `L1269[22..23]` (`df=-1`) IoU `0,910/0,649`; toàn cảnh f=22–24 khớp `30/35, 20/24, 16/16` khi dịch `+1` frame vs `1–2` hộp ở `df=0`. (`local/thang_triage_33_40.json`) |
+| 39 | 03-fp-P20169-24 | [x] | [x] | [ ] | PRC — cùng lỗi lệch `+1` frame kéo dài sau ego gap f=21 (`co_eps=48`): f=21 khớp `L1258` IoU `0,703` (`298` điểm); f=24–27 có `9–43` điểm (`pts_med=20`, v1 IoU `1,000`), 4/4 frame `P20169[24..27]` khớp `L1258[23..26]` (`df=-1`) IoU `0,876/0,580/0,642/0,852`; toàn cảnh f=24–27 khớp `100%` (`16/16, 10/10, 6/6, 5/5`) ở `df=+1` vs `1` hộp ở `df=0`. (`local/thang_triage_33_40.json`) |
+| 40 | 04-miss-L1302-22 | [x] | [x] | [ ] | SNS — ở xa `42,28–52,86 m` (`d_med=45,50 m`), điểm thưa `6/21/0` (`pts_med=6`, `min=0`) và f=24 (`+11,8°`) lọt vùng mất điểm `0°..+120°` của `seq_04` (cung `10°..20°` còn `0` điểm BEV); cả v1/v2 cùng miss f=22–24 rồi cùng khớp lại ngay khi cung `0°..30°` phục hồi lên `170` điểm ở f=25–27 (IoU `0,875/0,543/0,649`). Ghi chú cần trao đổi Lượng: f=23 có `21` điểm ở `45,5 m` vẫn bị v1/v2 miss (có thể chồng lấn nhẹ với ngưỡng phát hiện/che khuất bởi `L1286–L1298`; cần kiểm phân bố z tại f=23). (`local/thang_triage_33_40.json`) |
 
 ## 3. Phản biện chéo tối thiểu 5 episode
 
-- [ ] Kiểm độc lập episode thứ tự **01–05** do **Phạm Văn Hùng** phụ trách; đối chiếu bằng chứng, mã nguyên nhân và giả thuyết khác.
+- [x] Kiểm độc lập episode thứ tự **01–05** do **Phạm Văn Hùng** phụ trách; đối chiếu bằng chứng, mã nguyên nhân và giả thuyết khác (đã kiểm trên `student_pack` bằng `evalkit`/BEV và đối chiếu với mã nháp của Hùng trong `work/2A202603161_PhamVanHung.md`; chờ bản bằng chứng đầy đủ và kiểm giao diện của Hùng để chốt).
 - [ ] Ghi đồng ý / cần sửa / chưa đủ chứng cứ; trao đổi và chốt xử lý cùng chủ sở hữu và Lượng trước phút 90.
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
-| 01 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 02 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 03 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 04 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 05 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
+| 01 | 03-id-L1329-51 | Đồng ý SNS (theo mã nháp Hùng, chờ evidence đầy đủ) | Cung góc `-180°..-60°` của `seq_03` mất sạch điểm LiDAR suốt 13 frame f=38–50 (`0–1` điểm BEV/cung 30° vs `>800` ở f=37, 51). `L1329` (góc `-98,6°`, `22,2 m`) tụt về `0` điểm f=38–50 khiến cả v1/v2 cùng miss (trừ 1 hit yếu f=47 `P2=20236`/`P1=20239`), tới f=51 cung `-120°..-90°` hồi `249` điểm (`L1329` có `78` điểm) thì cả v1/v2 cùng tạo track mới (`P20236→P20246`, `P20239→P20249`, IoU `0,907`). Góp ý bổ sung số liệu mất điểm cung góc và so sánh v1/v2. | [ ] |
+| 02 | 04-id-P20164-23 | Đồng ý MDL (theo mã nháp Hùng, chờ evidence đầy đủ) | Hai xe thật chạy song song cách `~3,5–4 m`: `L1287` (`x≈10,0–10,7 m`) và `L1289` (`x≈13,1–14,5 m`, cùng tồn tại f=21–26). Bản v1 bám đúng liên tục `L1287↔P1=20172` và `L1289↔P1=20174` không đổi ID; riêng v2 tráo chéo `(P20162, P20164)` ngay tại f=23 khi rất gần (`18,5–19,0 m`) và rất dày điểm (`558` và `634` điểm LiDAR, `P20164` IoU `0,870`, score `0,947`) — xảy ra trước khi vào vùng mất điểm f=24. Góp ý ghi rõ bằng chứng tráo cặp chéo và so v1. | [ ] |
+| 03 | 01-id-P20116-20 | Đồng ý LBL (theo mã nháp Hùng, ứng viên `merge` cho Toàn) | `seq_01` không có gap; cả v2 (`P20116`) và v1 (`P1=20115`, IoU `1,000`) bám liên tục 4/4 frame f=18–21 một xe chạy đều (`y: -33,9→-4,2→+26,2→+58,9 m`, `cls=1`, `yaw≈89–92°`, `60/615/102/8` điểm, IoU `0,769–0,956`), nhưng nhãn bị cắt đôi thành `L1225` (f=18–19) và `L1233` (f=20–21), chồng lấn frame `= 0`. Chuyển Toàn ứng viên `merge,sequence_01,1225,1233`. | [ ] |
+| 04 | 01-id-P20271-54 | Đồng ý LBL (theo mã nháp Hùng, ứng viên sửa nhãn cho Toàn) | `seq_01` không có gap; tại vị trí xe đứng yên `(2,90, -34,04)`, `d≈34,1 m`, `152–162` điểm LiDAR, hai track nhãn `L1385` (`cls=1`, f=45–56) và `L1404` (`cls=2`, f=48–59) trùng khít nhau 8 frame f=48–55 (**IoU `0,923–0,960`**, lệch tâm `0,04–0,07 m`), sau đó f=56 `L1385` nhảy `3,3 m` sang xe khác tại `(-0,27, -33,22)`. Cả v1 và v2 đều bị khớp nhảy qua lại giữa 2 nhãn trùng. Không được `merge` (chồng 9 frame); chuyển Toàn kiểm BEV để `delete_label` / `split` trên đoạn trùng. | [ ] |
+| 05 | 05-yaw-L1184-6 | Đồng ý MDL (theo mã nháp Hùng, chờ evidence đầy đủ) | `L1184` (class 4, `2,30×0,77×1,43 m`, đứng yên tốc độ `0,07 m/s`, xa gap) giữ `yaw` nhãn nhất quán `80,8°–93,3°` suốt 8/8 frame f=6–13 (`lab_yaw_jump=10,0°`, cùng hướng các xe lân cận `87–95°`). Bản v1 (`P1=20076`) dự đoán đúng hướng suốt 7/7 frame khớp (`|Δyaw| = 0,1°–2,5°`), trong khi v2 (`P2=20076`) lật ngược 180° ở 4 frame xa f=6–9 (`51,0–75,5 m`, `7–22` điểm, `|Δyaw| = 178,3°–179,9°`) rồi tự xoay lại đúng `|Δyaw| = 0,4°–2,5°` ở f=11–13 (`26,8–35,7 m`, `30–69` điểm). Góp ý bổ sung so sánh trực tiếp `|Δyaw|` v1 vs v2. | [ ] |
 
 ## 4. Bàn giao và hoàn tất
 
@@ -68,10 +68,10 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 0/18 mục = 0.0%. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 4/18 mục = 22.2%. Đã xử lý thư mục `student_pack/` và xác nhận `python check_setup.py` trả `Sẵn sàng.`, đối chiếu `ket-qua/sample40.json` (mã `168`, `v2`, `IoU 0.3`, 40 ID duy nhất), hoàn thành phân loại nháp 8/8 episode `33–40` (`local/thang_triage_33_40.json` và bàn giao JSON tại [2A202603150_triage.md](2A202603150_triage.md): `2 LBL`, `3 MDL`, `2 PRC`, `1 SNS`), kiểm độc lập 5/5 phản biện `01–05` (đồng ý `5/5` mã nháp của Hùng kèm số đo bổ sung), tự kiểm chứng lại T2/T3/T5 (`metrics_repro.md`, `slices.md`, `fixes.csv` 30/30 thao tác) và chuẩn bị sẵn khung T6 ([group_report.md](../report/team/group_report.md), [decision.md](../ket-qua/decision.md), [present_plan_168.md](present_plan_168.md)). Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
-**Phân loại:** [n]/8 · **Phản biện:** [n]/5 · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
+**Phân loại:** 8/8 (đã bàn giao JSON tại [2A202603150_triage.md](2A202603150_triage.md), trùng `5/5` đề xuất của Toàn cho `33–37`, chờ Toàn/Lượng xác nhận chốt) · **Phản biện:** 5/5 (đã kiểm độc lập `01–05`, đồng ý `5/5` mã nháp Hùng, chờ Hùng/Lượng chốt) · **Bàn giao gần nhất:** Lượng & Toàn / [2A202603150_triage.md](2A202603150_triage.md) (`33–40` + phản biện `01–05`); nhóm / bản khung T6 ([group_report.md](../report/team/group_report.md), [decision.md](../ket-qua/decision.md), [present_plan_168.md](present_plan_168.md)) / 15/12/2026 (GMT+7).
 
-**Vướng mắc hiện tại:** mẫu 40 chưa được chốt trong ket-qua/; Lượng cần tạo/đối chiếu trước khi điền ID thật. Ghi thêm vấn đề của phần việc mình tại đây: [điền].
+**Vướng mắc hiện tại:** đang chờ dữ liệu đầu vào cuối từ nhóm để chốt T6: (1) Hùng đẩy file bàn giao triage `01–08` và chốt phản biện `01–05`; (2) Lượng hợp nhất đủ `ket-qua/triage.json` 40/40 và gửi thống kê nguyên nhân (hạn phút 90); (3) Toàn xác nhận chốt phản biện `33–37` và Khoa kiểm độc lập `ket-qua/fixes.csv` (mốc `fixes-d28`, phút 110); (4) Nhóm trưởng và cả nhóm xác nhận tên hiển thị class 4/5 (theo lưu ý kích thước ở `slices.md`), lý do trọng số `2:1` và quyết định Release/Hold/Rework để hoàn thiện `group_report.md`, `decision.md` và xuất `ket-qua/present.pdf` (hạn phút 135). Ghi thêm vấn đề của phần việc mình tại đây: [chưa có thêm].
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.

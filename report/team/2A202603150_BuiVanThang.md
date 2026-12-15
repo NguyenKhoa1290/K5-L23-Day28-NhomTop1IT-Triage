@@ -4,7 +4,7 @@
 - **Mã sinh viên:** 2A202603150
 - **Vai trò:** Trưởng báo cáo
 - **Nhóm:** Top1IT · **Mã nhóm:** 168.
-- **Ngày thực hiện / cập nhật:** [điền].
+- **Ngày thực hiện / cập nhật:** 15/12/2026 (GMT+7).
 - **Sản phẩm phụ trách:** report/team/group_report.md; ket-qua/decision.md; ket-qua/present.pdf.
 - [Phân công chung](../../TEAM.md) · [File công việc và tiến độ](../../work/2A202603150_BuiVanThang.md) · [Báo cáo nhóm](group_report.md).
 
@@ -16,16 +16,18 @@ Chỉ điền sau khi làm; không chuyển nguyên kế hoạch thành thành t
 
 | Chặng | Việc thực tế / phạm vi đóng góp | Kết quả tổng hợp | File / commit kiểm chứng | Người nhận / thời điểm |
 | --- | --- | --- | --- | --- |
-| [điền] | [chưa thực hiện] | [chưa đo] | [chưa có] | [điền] |
-| [điền] | [chưa thực hiện] | [chưa đo] | [chưa có] | [điền] |
+| T1 / Chuẩn bị | Sửa cấu trúc thư mục `student_pack/`, kiểm thiết lập bằng `check_setup.py` và đối chiếu `ket-qua/sample40.json` mã `168` | `Sẵn sàng.` (Python `3.12.6`, exit 0); xác nhận 40 ID duy nhất (`v2`, `IoU 0,3`) trên tổng 1.009 episode | `check_setup.py`, `ket-qua/sample40.json`, [work/2A202603150_BuiVanThang.md](../../work/2A202603150_BuiVanThang.md) | Ghi nhận nội bộ / 15/12/2026 |
+| T4 (phân loại) | Phân loại độc lập 8 episode vị trí 33–40 (có hỗ trợ AI chạy kiểm tra số liệu `evalkit`, `support.csv`, `bev_points.json` và đối chiếu `v1`/`v2`), lập file bàn giao JSON | 8/8 episode có mã và bằng chứng số (`2 LBL`, `3 MDL`, `2 PRC`, `1 SNS`); 5/5 mục `33–37` trùng đề xuất của Toàn; ghi chú yếu tố chồng lấn f=23 ở `#40` | `local/thang_triage_33_40.json`, [work/2A202603150_triage.md](../../work/2A202603150_triage.md), [work/2A202603150_BuiVanThang.md](../../work/2A202603150_BuiVanThang.md) | Bàn giao Lượng (hợp nhất) & Toàn (chốt phản biện `33–37`) / 15/12/2026 |
+| T4 (phản biện) | Kiểm độc lập 5 episode vị trí 01–05 của Phạm Văn Hùng (so sánh v1/v2, cung góc LiDAR, chồng lấn nhãn và góc `yaw`) | 5/5 đồng ý với mã nháp của Hùng (`1 SNS`, `2 MDL`, `2 LBL`), bổ sung bằng chứng định lượng; 2 ca `LBL` (`#03`, `#04`) khớp dòng 1–2 của `ket-qua/fixes.csv` | [work/2A202603150_triage.md](../../work/2A202603150_triage.md), [work/2A202603150_BuiVanThang.md](../../work/2A202603150_BuiVanThang.md) | Chuyển Hùng & Lượng / 15/12/2026 |
+| T6 (chuẩn bị) | Tự kiểm chứng lại số liệu T2/T3, recall có trọng số và tổng hợp T5 (`ket-qua/fixes.csv`); dựng trước khung báo cáo nhóm, bảng quyết định và dàn ý 5 slide | Khớp 100% v1/v2 (`83,4% → 79,8%`, IDSW `49 → 94`, recall có trọng số `83,5% → 78,1%`) và `30/30` thao tác `fixes.csv` (`11 delete_label`, `10 merge`, `4 split`, `5 set_class`); đã lập khung chờ số T4 40/40 | [group_report.md](group_report.md), [decision.md](../../ket-qua/decision.md), [present_plan_168.md](../../work/present_plan_168.md) | Cả nhóm / 15/12/2026 (chưa chốt cuối) |
 
-**Vướng mắc / hỗ trợ cần thiết:** [vấn đề, người phối hợp, hạn xử lý].
+**Vướng mắc / hỗ trợ cần thiết:** Chờ Hùng đẩy bàn giao `01–08` để chốt phản biện `01–05`; chờ Toàn xác nhận chốt `33–37` và Khoa kiểm độc lập `ket-qua/fixes.csv`; chờ Lượng hợp nhất `ket-qua/triage.json` 40/40 (phút 90); chờ nhóm thống nhất tên hiển thị class 4/5, lý do trọng số `2:1` và quyết định cuối để hoàn thiện `group_report.md`, `decision.md` và xuất `ket-qua/present.pdf` (phút 135).
 
 ## 2. Kiểm chứng và điều đã học
 
-- Kết quả đã kiểm bằng số liệu tổng hợp: [chưa đo].
-- Lệnh / cách kiểm, giao thức, nguồn file: [điền].
-- Kết luận và giới hạn phép kiểm: [điền].
+- Kết quả đã kiểm bằng số liệu tổng hợp: `check_setup.py` đạt `Sẵn sàng.`; tái lập độc lập v1/v2 khớp `ket-qua/metrics_repro.md` (recall `5.683/6.816 = 83,4%` → `5.438/6.816 = 79,8%`, precision `96,8%` → `95,9%`, IDSW `49 → 94`, Frag `207 → 225`); recall có trọng số (class 4–5 = 2, class 1–3 = 1) khớp `ket-qua/slices.md` (`7.231/8.658 = 83,5%` → `6.762/8.658 = 78,1%`); đối chiếu `ket-qua/fixes.csv` đủ `30/30` thao tác (`11 delete_label`, `10 merge`, `4 split`, `5 set_class`); hoàn thành bàn giao nháp 8/8 phân loại (`2 LBL, 3 MDL, 2 PRC, 1 SNS`) và 5/5 phản biện (`1 SNS, 2 MDL, 2 LBL`); hồ sơ T6 cuối và `present.pdf`: [chưa chốt].
+- Lệnh / cách kiểm, giao thức, nguồn file: `python check_setup.py`, `python -m evalkit --metrics all --v1`, `python -m evalkit --metrics all`, kiểm đếm `ket-qua/fixes.csv`, và script kiểm tra cục bộ dùng `evalkit.load_seq`, `match_all`, `build_episodes`, `iou_bev`, `support.csv`, `ego.json`, `bev_points.json` trên `student_pack/` (giao thức mặc định `BEV IoU ≥ 0,3`, khớp tham lam, không xét class, gộp tử số/mẫu số 5 sequence).
+- Kết luận và giới hạn phép kiểm: Dữ liệu định lượng đã tách rõ 4 cơ chế lỗi trên 13 episode đã kiểm (`33–40` và `01–05`), gồm thiếu nhãn (`LBL`), nhãn đứt/trùng hộp (`LBL`), suy giảm/hộp ảo/tráo ID/lật hướng ở v2 (`MDL`), lệch `+1` frame sau khoảng đứt `f=21` ở `sequence_03` (`PRC`) và mất điểm cung góc LiDAR ở `sequence_03`/`sequence_04` (`SNS`). Giới hạn: phần triage hiện dựa trên phân tích số liệu/BEV bằng script, chưa rà trực quan toàn bộ trên trình duyệt `error_triage.html`; chưa có bản hợp nhất 40/40 (`ket-qua/triage.json`) và chưa có kết quả chấm `fixes.csv` từ coach nên chưa chốt quyết định cuối.
 - Điều bản thân đã học: [tự điền sau khi làm].
 
 ## 3. Exit ticket cá nhân
