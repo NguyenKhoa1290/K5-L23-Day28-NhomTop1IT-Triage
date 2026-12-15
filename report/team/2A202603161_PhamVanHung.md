@@ -33,12 +33,15 @@ Việc chạy lệnh, viết script cắt lát và soạn bảng có hỗ trợ 
 - Kết quả đã kiểm bằng số liệu tổng hợp: tái lập khớp số công bố (recall 83,4% → 79,8%, IDSW 49 → 94); so cùng hộp nhãn, v2 mất 245 hộp mà v1 khớp và không khớp thêm hộp nào, trong đó 210 hộp là class 5, toàn bộ 210 hộp ở 10–50 m.
 - Lệnh / cách kiểm, giao thức, nguồn file: `python check_setup.py` ("Sẵn sàng."); hai lệnh `--metrics` ở trên; BEV IoU ≥ 0,3, khớp tham lam, không xét class, cộng tử số/mẫu số qua 5 sequence; đối chiếu tự động 5 chỉ số × 5 sequence × 2 bản với model_report.json, 0 chỗ lệch; thử thêm `--consecutive-idsw` (IDSW 27 → 51) để xác nhận số công bố dùng quy tắc mặc định.
 - Kết luận và giới hạn phép kiểm: phần giảm recall tập trung ở class 5, không giảm đều; chưa quy phần giảm cho từng nguyên nhân gốc vì phân loại chỉ có trên mẫu 40 episode của v2. Tên class đang theo quy ước tạm, kích thước nhãn cho thấy class 4/5 có thể bị đảo tên.
-- Điều bản thân đã học: [tự điền sau khi làm].
+- Điều bản thân đã học:
+  - Một con số gộp có thể che chỗ hỏng thật: recall chỉ giảm 3,6 điểm, nhưng cắt theo class thì class 5 giảm 40,2 điểm (441/522 → 231/522), còn bỏ class 5 thì gần như không đổi (83,3% → 82,7%). Cần so cùng hộp nhãn giữa hai bản trước khi kết luận "giảm nhẹ".
+  - Lát thấp ở cả hai bản (hộp < 8 điểm LiDAR: 8,2% → 8,0%; lệch frame seq03 f23–30: cùng frame khớp 7/83 ở cả v1 và v2) kéo recall tuyệt đối xuống nhưng không giải thích phần giảm v1 → v2; phải tách hai câu hỏi "vì sao thấp" và "vì sao giảm".
+  - Không quy nguyên nhân theo loại lỗi: trong 8 episode được giao, 7 episode cùng loại `id` cho ra 3 mã khác nhau (SNS, MDL, LBL) khi đo số điểm, quỹ đạo nhãn và đối chiếu v1.
 
 ## 3. Exit ticket cá nhân
 
 Theo [mẫu của đề](../../templates/exit_ticket.md); mỗi người tự trả lời và gửi theo quy định lớp.
 
-1. Phép đo nào phân biệt lỗi nhãn với lỗi mô hình khi đều xuất hiện miss, và vì sao? [điền]
-2. Vì sao dùng episode thay cho frame lỗi? Nêu ví dụ thực tế của nhóm khi hai cách đếm cho kết luận khác. [điền]
-3. Kết luận nào còn chưa chắc chắn, và phép đo nào giúp kiểm chứng? [điền]
+1. Phép đo nào phân biệt lỗi nhãn với lỗi mô hình khi đều xuất hiện miss, và vì sao? Đo số điểm LiDAR trong hộp nhãn ở các frame miss, rồi đối chiếu cùng hộp/frame với bản mô hình kia. Nếu hộp có nhiều điểm mà v2 miss trong khi v1 khớp (ví dụ một xe đỗ ở 17–24 m có 76–264 điểm, v2 miss 3 frame, v1 khớp liên tục), vật có thật trong dữ liệu và nhãn đúng chỗ, nên lỗi ở mô hình. Nếu hộp nhãn có 0 điểm và cả hai bản đều miss, cần xét tiếp nhãn sai vị trí/thời điểm (LBL/PRC) hoặc vùng mất điểm (SNS) bằng số hộp lân cận cùng mất điểm và phép ghép với frame kề.
+2. Vì sao dùng episode thay cho frame lỗi? Nêu ví dụ thực tế của nhóm khi hai cách đếm cho kết luận khác. Một nguyên nhân thường kéo dài nhiều frame liên tiếp trên cùng track; episode gom chúng thành một sự kiện để mỗi nguyên nhân được đếm một lần và có thể xem đủ bối cảnh trước/sau. Ví dụ: track xe đỗ trong vùng mất điểm ở seq03 có 12 frame miss (f38–50) chỉ do một lần mất điểm theo cung góc; đếm theo frame thì nguyên nhân này nặng gấp 12 lần một lần đổi ID một frame, còn theo episode là 1 miss + 2 đổi ID. Toàn v2 có 1.378 hộp miss nhưng chỉ 724 episode miss, nên tỉ lệ nguyên nhân theo frame thiên về các sự kiện kéo dài.
+3. Kết luận nào còn chưa chắc chắn, và phép đo nào giúp kiểm chứng? Tên class của mã 4 và 5: nhóm dùng quy ước tạm 4 Pedestrian, 5 Cyclist, nhưng kích thước trung vị nhãn là 2,3×0,8×1,4 m (class 4) và 0,8×0,8×1,7 m (class 5), giống thứ tự ngược lại. Kết luận "v2 hỏng nặng ở class 5" về số liệu thì chắc, nhưng tên đối tượng chưa chắc. Phép đo: đối chiếu bảng class chính thức của Ngày 24 hoặc ảnh camera của một số hộp class 4/5; nếu tên đổi thì chỉ sửa tên hiển thị, trọng số 4–5 = 2 và số liệu giữ nguyên.

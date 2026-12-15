@@ -60,14 +60,14 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 ## 4. Bàn giao và hoàn tất
 
 - [ ] Kiểm sản phẩm phụ trách đúng đường dẫn, có nguồn số liệu và ghi phần còn thiếu; bàn giao cho người nhận.
-- [ ] Điền file báo cáo cá nhân trước phút 135; phân biệt việc tự làm và việc hỗ trợ.
+- [x] Điền file báo cáo cá nhân trước phút 135; phân biệt việc tự làm và việc hỗ trợ.
 - [ ] Chuẩn bị phần trình bày / câu trả lời chất vấn có căn cứ theo phân công nhóm.
 - [ ] Phút 175–180: tự trả lời và gửi 3 câu exit ticket theo kênh coach thông báo.
 - [ ] Nộp URL repo lên LMS bằng tài khoản cá nhân theo hạn coach xác nhận.
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 11/17 mục = 64,7%. T2/T3 đã push và được Khoa kiểm đạt; phân loại 8/8 đã gửi Lượng (Thắng đồng ý 5/5 mã ở 01–05); phản biện 09–13 được Khoa chấp nhận (65ec711). Recall có trọng số: Khoa chốt lý do (work/2A202603168_decision_handoff.md), Thắng đưa vào báo cáo nhóm. Đã đo lệch frame theo decision.md: chỉ sequence_03 f23–30, như nhau ở v1/v2. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 12/17 mục = 70,6%. Báo cáo cá nhân đã điền đủ (có hỗ trợ AI theo cho phép của giảng viên). T2/T3 đã push và được Khoa kiểm đạt; phân loại 8/8 đã gửi Lượng (Thắng đồng ý 5/5 mã ở 01–05); phản biện 09–13 được Khoa chấp nhận (65ec711). Recall có trọng số: Khoa chốt lý do (work/2A202603168_decision_handoff.md), Thắng đưa vào báo cáo nhóm. Đã đo lệch frame theo decision.md: chỉ sequence_03 f23–30, như nhau ở v1/v2. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
 **Phân loại:** 8/8 đã gửi Lượng (2 LBL, 5 MDL, 1 SNS) · **Phản biện:** 5/5 đã chốt · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
 
