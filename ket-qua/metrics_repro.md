@@ -76,4 +76,5 @@ Số theo sequence của cả hai bản cũng khớp `per_sequence` trong `model
 - Có xét class không: không (class-agnostic, trùng `protocol.class_agnostic = true`).
 - Cách gộp sequence: cộng tử số và mẫu số của 5 sequence rồi mới chia (`summarize`), không lấy trung bình tỉ lệ.
 - IDSW: quy tắc mặc định, không bật `--consecutive-idsw`. Phép thử bổ sung: với `--consecutive-idsw` (chỉ đếm khi lần khớp trước ở frame liền kề), IDSW gộp v1 = 27, v2 = 51; số công bố 49/94 chỉ khớp với quy tắc mặc định.
-- Nếu có số không khớp công bố: không có — mọi số gộp và theo sequence khớp chính xác, nên không cần đổi `--iou` hay quy tắc IDSW để giải thích.
+- Nếu có số không khớp công bố: không có — mọi số gộp và theo sequence khớp chính xác ở giao thức mặc định.
+- Phép thử ngưỡng IoU (`python -m evalkit --metrics all --v1 --iou 0.5` và `python -m evalkit --metrics all --iou 0.5`): recall v1 82,1% (5.598/6.816), v2 78,6% (5.359/6.816), giảm 3,5 điểm (−239 TP) so với 3,6 điểm (−245 TP) ở IoU 0,3; precision 95,4% (5.598/5.869) → 94,5% (5.359/5.673); IDSW 48 → 92; Frag 221 → 233. Mức suy giảm v1 → v2 gần như không đổi khi siết ngưỡng, nên không phải hệ quả của việc chọn IoU 0,3.

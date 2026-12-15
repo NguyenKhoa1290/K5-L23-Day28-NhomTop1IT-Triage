@@ -74,6 +74,7 @@ Phép đo: với mỗi frame f, khớp dự đoán của frame f lần lượt v
 - **Chỉ sequence_03, frame 23–30 (8 frame)** bị lệch, và lệch đúng +1 frame: dự đoán ở frame f khớp nhãn frame f−1. Ví dụ f23: v1 31 cặp với nhãn f22 so với 1 cặp cùng frame (v2: 30 so với 1); f30: 6 so với 1. sequence_01, 02, 04, 05: 0 frame lệch ở cả hai bản.
 - Khoảng lệch bắt đầu 2 frame sau khoảng đứt f21 (2.000 ms) của sequence_03.
 - Trong f23–30 có 83 hộp nhãn; khớp cùng frame chỉ 7/83 ở **cả v1 và v2**. Nếu ghép dự đoán frame f với nhãn frame f−1 thì khớp 99/107 (v1) và 98/107 (v2) hộp nhãn của f22–29. 57/83 hộp nhãn f23–30 có 0 điểm LiDAR, phù hợp với nhãn đặt sai thời điểm.
+- Liên hệ với các lát ở trên: lát "gần khoảng đứt" chỉ lấy ±2 frame quanh frame sau khoảng đứt, nên chỉ chứa 24/83 hộp của đoạn lệch f23–30; kết luận "khoảng đứt không giải thích phần giảm" vẫn đúng cho v1 → v2 nhưng lát đó không đo được tác động của đoạn lệch. Lát "< 8 điểm LiDAR" có 64/888 hộp nằm trong đoạn lệch (57 hộp 0 điểm), nên nguyên nhân khả dĩ của lát này gồm cả PRC (nhãn sai thời điểm), không chỉ SNS/LBL.
 - Hệ quả: khoảng lệch làm khoảng 76 hộp nhãn bị tính là miss ở **cả hai bản như nhau**, nên kéo recall tuyệt đối của sequence_03 xuống nhưng không đóng góp vào phần giảm v1 → v2 (cùng 7/83 TP ở hai bản). Không tự dịch nhãn để tính lại recall chính thức; cần đầu mối dữ liệu kiểm timestamp/ghép khung sau gap rồi chạy lại cả v1/v2.
 
 ## Lát nào suy giảm nhiều nhất từ v1 sang v2?
@@ -100,9 +101,9 @@ Các lát gần như không đổi: 0–10 m, ≥ 50 m, class 2, class 3, < 8 đ
 
 ## Lát nào có recall thấp ở cả hai bản (khả năng không phải do mô hình)?
 
-- **< 8 điểm LiDAR**: 8,2% (73/888) → 8,0% (71/888). Hộp nhãn có rất ít điểm LiDAR thì gần như không được phát hiện ở cả hai bản. Đây là ứng viên cho nguyên nhân cảm biến hoặc nhãn (SNS/LBL), chưa kết luận: cần xem từng episode trong error_triage.html.
+- **< 8 điểm LiDAR**: 8,2% (73/888) → 8,0% (71/888). Hộp nhãn có rất ít điểm LiDAR thì gần như không được phát hiện ở cả hai bản. Đây là ứng viên cho nguyên nhân cảm biến, nhãn hoặc quy trình (SNS/LBL/PRC; 64/888 hộp nằm trong đoạn lệch frame seq03 f23–30), chưa kết luận: cần xem từng episode trong error_triage.html.
 - **≥ 50 m**: 74,5% → 74,4%, thấp như nhau ở cả hai bản.
-- **Cuối sequence (frame 40–59)**: 76,9% → 74,6%, do các đoạn sequence_01 cuối, sequence_03 giữa/cuối, sequence_04 đầu/giữa và sequence_05 cuối thấp từ v1.
+- **Cuối sequence (frame 40–59)**: 76,9% → 74,6%, chủ yếu do sequence_03 (230/360 → 228/360) và sequence_05 (206/312 → 205/312) thấp từ v1.
 
 Các nhận xét trên là giả thuyết từ số tổng hợp. Nguyên nhân gốc phải xác định bằng phân loại episode (MDL/LBL/SNS/PRC) có bằng chứng số.
 
@@ -115,4 +116,4 @@ Trọng số dương: class 4 (tạm: Pedestrian) và class 5 (tạm: Cyclist) =
 | v1 | 83,4% (5.683/6.816) | 83,5% (7.231/8.658) | 49 |
 | v2 | 79,8% (5.438/6.816) | 78,1% (6.762/8.658) | 94 |
 
-Với trọng số này, recall có trọng số giảm 5,4 điểm, nhiều hơn recall thường (3,6 điểm), vì phần lớn hộp bị mất là class 5. Lý do chọn trọng số: người đi bộ và người đi xe hai bánh là người tham gia giao thông dễ bị tổn thương, không có khung xe bảo vệ; bỏ sót họ có hậu quả nặng hơn bỏ sót xe con/xe tải/xe buýt, nên mỗi hộp được tính gấp đôi. Lý do này dựa trên quy ước class **tạm**; nếu bảng chính thức gán mã 4–5 cho loại khác thì phải chọn lại trọng số và tính lại bảng này. Mức 2:1 là lựa chọn của nhóm, chưa hiệu chỉnh theo dữ liệu tai nạn. [Nhóm xác nhận lý do trước khi đưa vào báo cáo.]
+Với trọng số này, recall có trọng số giảm 5,4 điểm, nhiều hơn recall thường (3,6 điểm), vì phần lớn hộp bị mất là class 5. Lý do chọn trọng số: người đi bộ và người đi xe hai bánh là người tham gia giao thông dễ bị tổn thương, không có khung xe bảo vệ; bỏ sót họ có hậu quả nặng hơn bỏ sót xe con/xe tải/xe buýt, nên mỗi hộp được tính gấp đôi. Lý do này dựa trên quy ước class **tạm**; nếu bảng chính thức gán mã 4–5 cho loại khác thì phải chọn lại trọng số và tính lại bảng này. Mức 2:1 là lựa chọn của nhóm, chưa hiệu chỉnh theo dữ liệu tai nạn.

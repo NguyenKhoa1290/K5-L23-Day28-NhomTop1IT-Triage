@@ -69,9 +69,9 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 **Tiến độ checklist:** 12/17 mục = 70,6%. Báo cáo cá nhân đã điền đủ (có hỗ trợ AI theo cho phép của giảng viên). T2/T3 đã push và được Khoa kiểm đạt; phân loại 8/8 đã gửi Lượng (Thắng đồng ý 5/5 mã ở 01–05); phản biện 09–13 được Khoa chấp nhận (65ec711). Recall có trọng số: Khoa chốt lý do (work/2A202603168_decision_handoff.md), Thắng đưa vào báo cáo nhóm. Đã đo lệch frame theo decision.md: chỉ sequence_03 f23–30, như nhau ở v1/v2. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
-**Phân loại:** 8/8 đã gửi Lượng (2 LBL, 5 MDL, 1 SNS) · **Phản biện:** 5/5 đã chốt · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
+**Phân loại:** 8/8 đã gửi Lượng (2 LBL, 5 MDL, 1 SNS) · **Phản biện:** 5/5 đã chốt · **Bàn giao gần nhất:** Lượng / triage 01–08 hợp nhất vào ket-qua/triage.json (959a436) / 15/12/2026; bằng chứng sửa cho episode #01 cần gửi Lượng để thay.
 
-**Vướng mắc hiện tại:** mẫu 40 chưa được chốt trong ket-qua/; Lượng cần tạo/đối chiếu trước khi điền ID thật. Ghi thêm vấn đề của phần việc mình tại đây: [điền].
+**Vướng mắc hiện tại:** ket-qua/triage.json (959a436) còn bằng chứng cũ của episode #01; cần gửi Lượng câu thay. Tên class 4/5 chờ nguồn chính thức.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
 
