@@ -9,6 +9,7 @@ Phương pháp: dùng `evalkit.load_seq` và `evalkit.match_all` (BEV IoU ≥ 0,
 - Số điểm LiDAR: cột `n_points` của dòng `src=label` trong `support.csv`, ghép theo frame và track_id (6.816/6.816 hộp có dòng support).
 - Vị trí: frame 0–19 / 20–39 / 40–59 (mỗi sequence có 60 frame).
 - Khoảng đứt: frame k có `ego.T[k] = null` (k ≥ 1); "gần khoảng đứt" = |frame − k| ≤ 2 với k gần nhất.
+- Tên class: theo quy ước **tạm** được nhóm trưởng cho phép ngày 15/12/2026 ([docs/class_reference.md](../docs/class_reference.md)), chưa phải class map chính thức. Mọi số liệu tính theo mã `cls` gốc; nếu bảng chính thức khác thì chỉ đổi tên hiển thị, trừ phần lý do chọn trọng số.
 
 ## Bảng chính
 
@@ -19,11 +20,11 @@ Phương pháp: dùng `evalkit.load_seq` và `evalkit.match_all` (BEV IoU ≥ 0,
 | Khoảng cách 20–30 m | 20 ≤ d < 30 m | 84,8% (1.077/1.270) | 79,1% (1.004/1.270) | −73 hộp |
 | Khoảng cách 30–50 m | 30 ≤ d < 50 m | 83,2% (1.985/2.386) | 80,4% (1.919/2.386) | −66 hộp |
 | Khoảng cách ≥ 50 m | d ≥ 50 m | 74,5% (1.085/1.456) | 74,4% (1.083/1.456) | Thấp ở cả hai bản, gần như không đổi |
-| Class 1 | `cls = 1` | 82,8% (3.808/4.597) | 82,4% (3.787/4.597) | −21 hộp |
-| Class 2 | `cls = 2` | 91,0% (202/222) | 91,0% (202/222) | Không đổi |
-| Class 3 | `cls = 3` | 80,6% (125/155) | 80,6% (125/155) | Không đổi |
-| Class 4 | `cls = 4` | 83,9% (1.107/1.320) | 82,8% (1.093/1.320) | −14 hộp |
-| **Class 5** | `cls = 5` | **84,5% (441/522)** | **44,3% (231/522)** | **Giảm 40,2 điểm (−210 hộp); giảm ở cả 5 sequence** |
+| Class 1 (tạm quy ước: Car) | `cls = 1` | 82,8% (3.808/4.597) | 82,4% (3.787/4.597) | −21 hộp |
+| Class 2 (tạm quy ước: Truck) | `cls = 2` | 91,0% (202/222) | 91,0% (202/222) | Không đổi |
+| Class 3 (tạm quy ước: Bus) | `cls = 3` | 80,6% (125/155) | 80,6% (125/155) | Không đổi |
+| Class 4 (tạm quy ước: Pedestrian) | `cls = 4` | 83,9% (1.107/1.320) | 82,8% (1.093/1.320) | −14 hộp |
+| **Class 5 (tạm quy ước: Cyclist)** | `cls = 5` | **84,5% (441/522)** | **44,3% (231/522)** | **Giảm 40,2 điểm (−210 hộp); giảm ở cả 5 sequence** |
 | < 8 điểm LiDAR trong hộp | `n_points` 0–7 | 8,2% (73/888) | 8,0% (71/888) | Rất thấp ở cả hai bản |
 | 8–29 điểm | `n_points` 8–29 | 92,8% (1.637/1.764) | 89,3% (1.576/1.764) | −61 hộp |
 | 30–99 điểm | `n_points` 30–99 | 93,2% (1.615/1.732) | 86,1% (1.492/1.732) | −123 hộp |
@@ -67,9 +68,23 @@ Lát gần khoảng đứt (±2 frame) có recall cao hơn phần còn lại ở
 
 ## Lát nào suy giảm nhiều nhất từ v1 sang v2?
 
-**Class 5**: 84,5% (441/522) → 44,3% (231/522), mất 210 hộp. Đây là 210/245 hộp v1 khớp mà v2 không khớp, và mức giảm xuất hiện ở cả 5 sequence. Khi bỏ class 5, recall chỉ đổi từ 83,3% (5.242/6.294) xuống 82,7% (5.207/6.294). Lát này làm thay đổi kết luận: phần giảm recall gộp (83,4% → 79,8%) tập trung ở một class chứ không giảm đều. Model report ghi "v2 ổn định hơn ở xe lớn", nhưng nhóm chưa có bảng tên class Ngày 24 nên **chưa xác định class 5 là loại đối tượng nào**. Không suy luận tên class từ số.
+**Class 5**: 84,5% (441/522) → 44,3% (231/522), mất 210 hộp. Đây là 210/245 hộp v1 khớp mà v2 không khớp, và mức giảm xuất hiện ở cả 5 sequence. Khi bỏ class 5, recall chỉ đổi từ 83,3% (5.242/6.294) xuống 82,7% (5.207/6.294). Lát này làm thay đổi kết luận: phần giảm recall gộp (83,4% → 79,8%) tập trung ở một class chứ không giảm đều. Theo quy ước tạm, class 5 là Cyclist. Model report ghi "v2 ổn định hơn ở xe lớn"; với cùng quy ước, class 2 (tạm: Truck) giữ 202/222 và class 3 (tạm: Bus) giữ 125/155 ở cả hai bản, tức không đổi chứ không tốt hơn, trong khi class 5 giảm mạnh. Nhận định này phụ thuộc ánh xạ tạm.
 
-Theo khoảng cách, 10–20 m giảm nhiều nhất (−98 hộp). Theo số điểm, 30–99 điểm giảm nhiều nhất (−123 hộp). Chưa tách các lát này theo class, nên chưa biết phần giảm ở đây có trùng với class 5 hay không. Phép đo tiếp theo: lát class 5 × khoảng cách và class 5 × số điểm.
+Theo khoảng cách, 10–20 m giảm nhiều nhất (−98 hộp). Theo số điểm, 30–99 điểm giảm nhiều nhất (−123 hộp). Tách theo class 5 để kiểm phần giảm này có trùng class 5 không (cột "mất" = số hộp v1 khớp mà v2 không khớp):
+
+| Lát con | Class 5: v1 → v2 (a/b) | Mất | Class khác 5: v1 → v2 (a/b) | Mất |
+| --- | --- | --- | --- | --- |
+| 0–10 m | 13/14 → 13/14 (ít mẫu) | 0 | 479/519 → 473/519 | 6 |
+| 10–20 m | 108/118 → 22/118 | 86 | 936/1.053 → 924/1.053 | 12 |
+| 20–30 m | 88/97 → 19/97 | 69 | 989/1.173 → 985/1.173 | 4 |
+| 30–50 m | 191/218 → 136/218 | 55 | 1.794/2.168 → 1.783/2.168 | 11 |
+| ≥ 50 m | 41/75 → 41/75 | 0 | 1.044/1.381 → 1.042/1.381 | 2 |
+| < 8 điểm | 8/64 → 6/64 | 2 | 65/824 → 65/824 | 0 |
+| 8–29 điểm | 220/236 → 168/236 | 52 | 1.417/1.528 → 1.408/1.528 | 9 |
+| 30–99 điểm | 153/160 → 36/160 | 117 | 1.462/1.572 → 1.456/1.572 | 6 |
+| ≥ 100 điểm | 60/62 → 21/62 | 39 | 2.298/2.370 → 2.278/2.370 | 20 |
+
+Phần giảm ở 10–20 m, 20–30 m và 30–99 điểm gần như toàn bộ là class 5: cả 210/210 hộp class 5 bị mất nằm ở 10–50 m, và 156/210 hộp có từ 30 điểm LiDAR trở lên. Với các class khác, mọi lát con đổi không quá 20 hộp. Hộp class 5 bị mất phần lớn có đủ điểm LiDAR và ở cự ly trung bình, nên giả thuyết cảm biến (thiếu điểm, quá xa) khó giải thích phần giảm này. Giả thuyết mô hình (MDL) được ưu tiên kiểm, nhưng vẫn phải xác nhận bằng episode: xem dự đoán v2 bị thiếu hẳn, lệch hộp (IoU < 0,3) hay đổi class tại các frame đó.
 
 Các lát gần như không đổi: 0–10 m, ≥ 50 m, class 2, class 3, < 8 điểm, gần khoảng đứt so với xa khoảng đứt.
 
@@ -81,13 +96,13 @@ Các lát gần như không đổi: 0–10 m, ≥ 50 m, class 2, class 3, < 8 đ
 
 Các nhận xét trên là giả thuyết từ số tổng hợp. Nguyên nhân gốc phải xác định bằng phân loại episode (MDL/LBL/SNS/PRC) có bằng chứng số.
 
-## Recall có trọng số theo class (nháp, chờ nhóm chốt lý do)
+## Recall có trọng số theo class
 
-Trọng số dương dùng tạm theo ví dụ trong mục T6 của guide: class 4–5 = 2, class 1–3 = 1. Áp dụng cùng trọng số và cùng cách khớp cho v1 và v2. Mẫu số = tổng trọng số của mọi hộp nhãn = 6.816 + 1.320 + 522 = 8.658.
+Trọng số dương: class 4 (tạm: Pedestrian) và class 5 (tạm: Cyclist) = 2; class 1–3 (tạm: Car, Truck, Bus) = 1. Mức này trùng ví dụ trong mục T6 của guide. Áp dụng cùng trọng số và cùng cách khớp cho v1 và v2. Mẫu số = tổng trọng số của mọi hộp nhãn = 6.816 + 1.320 + 522 = 8.658.
 
 | Bản | Recall thường | Recall có trọng số | IDSW (báo riêng) |
 | --- | --- | --- | --- |
 | v1 | 83,4% (5.683/6.816) | 83,5% (7.231/8.658) | 49 |
 | v2 | 79,8% (5.438/6.816) | 78,1% (6.762/8.658) | 94 |
 
-Với trọng số này, recall có trọng số giảm 5,4 điểm, nhiều hơn recall thường (3,6 điểm), vì phần lớn hộp bị mất là class 5. Lý do chọn trọng số: [điền — nhóm xác nhận theo mức độ nghiêm trọng của từng class; bảng tên class Ngày 24 chưa có, chưa gán ý nghĩa cho class số].
+Với trọng số này, recall có trọng số giảm 5,4 điểm, nhiều hơn recall thường (3,6 điểm), vì phần lớn hộp bị mất là class 5. Lý do chọn trọng số: người đi bộ và người đi xe hai bánh là người tham gia giao thông dễ bị tổn thương, không có khung xe bảo vệ; bỏ sót họ có hậu quả nặng hơn bỏ sót xe con/xe tải/xe buýt, nên mỗi hộp được tính gấp đôi. Lý do này dựa trên quy ước class **tạm**; nếu bảng chính thức gán mã 4–5 cho loại khác thì phải chọn lại trọng số và tính lại bảng này. Mức 2:1 là lựa chọn của nhóm, chưa hiệu chỉnh theo dữ liệu tai nạn. [Nhóm xác nhận lý do trước khi đưa vào báo cáo.]
