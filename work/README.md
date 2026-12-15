@@ -70,4 +70,4 @@ Chỉ tick khi đã kiểm chứng. Xem [báo cáo nhóm](../report/team/group_r
 
 ## Bàn giao của Khoa trên Git
 
-Đã hoàn thành [phân loại 09–16 và phản biện 17–21](2A202603168_triage.md), [báo cáo cá nhân](../report/team/2A202603168_NguyenDangKhoa.md) và [ghi chú nói/chất vấn](2A202603168_present_notes.md). Chờ Hùng phản biện 09–13, Lượng tích hợp triage nhóm (đã chốt phản biện của Khoa ở 2554966), Toàn bàn giao fixes và Thắng hoàn thiện hồ sơ. [Bảng kiểm điều phối](2A202603168_coordinator_audit.md). Phần nộp LMS/exit ticket/tag nộp do người dùng tự làm theo xác nhận mới.
+Đã hoàn thành [phân loại 09–16 và phản biện 17–21](2A202603168_triage.md), [báo cáo cá nhân](../report/team/2A202603168_NguyenDangKhoa.md) và [ghi chú nói/chất vấn](2A202603168_present_notes.md). Đã nhận/chấp nhận 5 phản biện của Hùng (b6d8644); chờ Lượng tích hợp triage nhóm (đã chốt phản biện của Khoa ở 2554966), Toàn bàn giao fixes và Thắng hoàn thiện hồ sơ. [Bảng kiểm điều phối](2A202603168_coordinator_audit.md). Phần nộp LMS/exit ticket/tag nộp do người dùng tự làm theo xác nhận mới.

@@ -32,17 +32,18 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 - [x] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode.
 - [x] Ghi mã tạm và phép đo phân biệt cho trường hợp chưa chắc chắn; bàn giao ghi chú cho Lượng qua [phần triage của Khoa](2A202603168_triage.md), không tự nhận đã được reviewer chốt.
 - [x] Xuất phần triage 09–16 và bàn giao cho Lượng qua [mảng JSON cùng evidence](2A202603168_triage.md); có 8/8 mã và bằng chứng số.
-- [ ] Nhận phản biện của Hùng, xử lý phần chưa chắc chắn cùng Lượng và xác nhận bản hợp nhất đã giữ đúng evidence.
+- [x] Nhận phản biện 09–13 của Hùng (b6d8644), đối chiếu và chấp nhận 5/5 mã; giữ LBL tạm ở vị trí 13 và yêu cầu chưa sửa class. Đã ghi phản hồi cho Lượng trong phần bàn giao.
+- [ ] Kiểm bản hợp nhất cuối của Lượng giữ đúng 8 ID/evidence của Khoa, ghi chú mã tạm và phản biện đã thống nhất.
 
 Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo episode lưu trong hồ sơ triage được phép; file báo cáo cá nhân chỉ dùng số tổng hợp.
 
 | STT mẫu | ID episode thật | Đã xem | Có mã + bằng chứng số | Đã thống nhất sau phản biện | Tham chiếu triage / ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| 09 | `04-id-P20227-39` | [x] | [x] | [ ] | MDL — xem [bàn giao](2A202603168_triage.md) |
-| 10 | `02-yaw-L1142-6` | [x] | [x] | [ ] | MDL — xem [bàn giao](2A202603168_triage.md) |
-| 11 | `03-id-L1334-48` | [x] | [x] | [ ] | SNS — xem [bàn giao](2A202603168_triage.md) |
-| 12 | `04-id-L1183-25` | [x] | [x] | [ ] | SNS — xem [bàn giao](2A202603168_triage.md) |
-| 13 | `01-cls-L1116-0` | [x] | [x] | [ ] | LBL tạm — xem [bàn giao](2A202603168_triage.md) |
+| 09 | `04-id-P20227-39` | [x] | [x] | [x] | MDL — xem [bàn giao](2A202603168_triage.md) |
+| 10 | `02-yaw-L1142-6` | [x] | [x] | [x] | MDL — xem [bàn giao](2A202603168_triage.md) |
+| 11 | `03-id-L1334-48` | [x] | [x] | [x] | SNS — xem [bàn giao](2A202603168_triage.md) |
+| 12 | `04-id-L1183-25` | [x] | [x] | [x] | SNS — xem [bàn giao](2A202603168_triage.md) |
+| 13 | `01-cls-L1116-0` | [x] | [x] | [x] | LBL tạm — xem [bàn giao](2A202603168_triage.md) |
 | 14 | `01-id-L1324-38` | [x] | [x] | [ ] | LBL — xem [bàn giao](2A202603168_triage.md) |
 | 15 | `05-size-L1366-26` | [x] | [x] | [ ] | MDL — xem [bàn giao](2A202603168_triage.md) |
 | 16 | `04-id-L1183-21` | [x] | [x] | [ ] | SNS — xem [bàn giao](2A202603168_triage.md) |
@@ -71,11 +72,11 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 13/21 mục = 61.9%. Các mục người dùng tự nộp được giữ nguyên chưa tick, không thuộc hành động AI tự thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 14/22 mục = 63.6%. Các mục người dùng tự nộp được giữ nguyên chưa tick, không thuộc hành động AI tự thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
-**Phân loại:** 8/8 có mã và bằng chứng số, chờ Hùng phản biện · **Phản biện:** 5/5 đã chốt với Lượng (2554966) · **Bàn giao:** [triage và phản biện Khoa](2A202603168_triage.md).
+**Phân loại:** 8/8 có mã/bằng chứng số, đã tiếp nhận 5 phản biện của Hùng; 1 LBL giữ mã tạm · **Phản biện:** 5/5 đã chốt với Lượng (2554966) · **Bàn giao:** [triage và phản biện Khoa](2A202603168_triage.md).
 
-**Trạng thái hiện tại:** chờ Hùng phản biện 09–13, phần còn lại để Lượng hợp nhất đủ 40/40, fixes của Toàn và hồ sơ của Thắng. Đã kiểm độc lập metrics/slices hiện có: 10 dòng sequence, 40 ô recall theo lát và số có trọng số khớp; [bảng kiểm điều phối](2A202603168_coordinator_audit.md). Tiếp tục pull main để kiểm bàn giao mới.
+**Trạng thái hiện tại:** đã nhận/chấp nhận 5 phản biện của Hùng; chờ phần còn lại để Lượng hợp nhất đủ 40/40, fixes của Toàn và hồ sơ của Thắng. Đã kiểm độc lập metrics/slices hiện có: 10 dòng sequence, 40 ô recall theo lát và số có trọng số khớp; [bảng kiểm điều phối](2A202603168_coordinator_audit.md). Tiếp tục pull main để kiểm bàn giao mới.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
 
@@ -89,3 +90,5 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 - Đã chuẩn bị báo cáo cá nhân, ghi chú nói/chất vấn và dự thảo exit ticket; phát hiện/sửa 5 ID phản biện bị lệch trong file Hùng, không đánh dấu thay việc Hùng chưa làm. Người dùng đã nhận phần tự nộp.
 
 - Pull tới 043e211, xác nhận Lượng chốt phản biện 17–21 (2554966). Kiểm độc lập số liệu T2/T3 và trọng số đạt; các tệp triage/fixes/decision/PDF cuối chưa có tại lần kiểm này.
+
+- Pull và đọc bản phản biện Hùng b6d8644, chấp nhận 5/5 mã với ghi chú mã tạm; không chờ nộp bài để tiếp tục kiểm hồ sơ. Chưa tick cổng bản hợp nhất cuối khi triage.json chưa tồn tại.

@@ -9,7 +9,7 @@ Nguồn: main đã pull tới commit 043e211 và các kết quả kiểm độc 
 | T3 | Tính độc lập 20 lát × 2 phiên bản theo đúng mask, mỗi tử số/mẫu số và phần trăm khớp slices.md | Đã kiểm 40 ô recall; có ít nhất 4 lát và phần thời gian/gap; Hùng giữ bản chính |
 | Recall có trọng số | Tính lại với class 4–5 hệ số 2, class 1–3 hệ số 1 | v1 7.231/8.658; v2 6.762/8.658, khớp bản Hùng. Tên class vẫn tạm; số đo theo mã nguồn |
 | Mẫu T4 | 40 ID duy nhất, mã 168, v2, IoU 0.3; CLI và hàm lấy mẫu thật của web cùng thứ tự | Đạt; không lấy mẫu mới |
-| Phần Khoa | 8/8 triage có evidence số; 5/5 phản biện Lượng thống nhất | Đã push 2019d42; Lượng xác nhận tiếp nhận/chốt phản biện ở 2554966 |
+| Phần Khoa | 8/8 triage có evidence số; 5/5 phản biện Lượng thống nhất | Đã push 2019d42; Lượng xác nhận tiếp nhận/chốt phản biện ở 2554966. Khoa đã chấp nhận phản biện 09–13 của Hùng (b6d8644), giữ LBL tạm |
 | Tổng thể T4 | Lượng báo nhận 24/40, còn chờ phần Hùng và Thắng; triage.json chưa có | Chưa đạt cổng 40/40; không đánh dấu đã hoàn tất T4 |
 | T5 | fixes.csv chưa có | Chờ Toàn bàn giao; chưa có kết luận hợp lệ/hiệu quả sửa |
 | T6 | decision.md và present.pdf chưa có; báo cáo nhóm còn mẫu | Chờ Thắng, chưa chốt hồ sơ cuối |
