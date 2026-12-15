@@ -22,8 +22,8 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 - [x] Trước T4: mở error_triage.html, nhập 168, đối chiếu danh sách mẫu với JSON; chốt thứ tự 1–40 và bàn giao ID thật theo TEAM.md. Không lấy mẫu riêng theo MSSV hoặc chia theo sequence CVAT. *(Đã đối chiếu trực tiếp hàm `fnv1a`/`sampleEps('168')` của `error_triage.html` trên `student_pack/triage_data.js`: khớp 40/40 thứ tự và ID với `ket-qua/sample40.json`, đã push commit `32e495d`.)*
 - [x] T4 · phút 45–90: thống nhất MDL/LBL/SNS/PRC và bằng chứng có số; chưa đủ chứng cứ thì ghi mã tạm, giả thuyết còn lại và phép đo phân biệt. *(Đã đủ 40/40 mã hợp lệ và bằng chứng có số; 5 cặp phản biện chéo 5/5 đều đồng thuận; giữ mã tạm `LBL` cho `#13` kèm giả thuyết còn lại và phép đo phân biệt.)*
 - [x] T4 · trước phút 90: nhận bản xuất từng người, nhập/hợp nhất và rà cảnh báo trùng/thiếu; xử lý bất đồng cùng chủ sở hữu và người phản biện, giữ bằng chứng thống nhất. *(Đã nhận đủ 5/5 thành viên: Hùng `01–08`, Khoa `09–16`, Lượng `17–24`, Toàn `25–32`, Thắng `33–40`; hợp nhất vào `ket-qua/triage.json`, 0 trùng, 0 thiếu, 0 lỗi định dạng.)*
-- [ ] T4 · phút 90: xuất ket-qua/triage.json và ket-qua/sample40.json; kiểm đủ 40 episode duy nhất đúng mẫu, evidence có số 40/40; bàn giao cho Khoa và gửi kênh coach theo thông báo. *(Đã xuất và kiểm đạt 40/40 tại `ket-qua/triage.json`; còn bước commit/push bàn giao cho Khoa và gửi kênh coach theo thông báo.)*
-- [ ] T5–T6: bàn giao ứng viên LBL và căn cứ cho Toàn; gửi số MDL/LBL/SNS/PRC, mẫu số, trường hợp mã tạm và giới hạn suy luận cho Thắng. *(Số liệu tổng hợp 40/40 và danh sách 10/40 `LBL` đã sẵn sàng bên dưới; chờ push và xác nhận bàn giao tới Thắng/Toàn.)*
+- [ ] T4 · phút 90: xuất ket-qua/triage.json và ket-qua/sample40.json; kiểm đủ 40 episode duy nhất đúng mẫu, evidence có số 40/40; bàn giao cho Khoa và gửi kênh coach theo thông báo. *(Đã xuất, kiểm đạt 40/40 bằng cả Python và nguyên hàm JS của `error_triage.html` [`skip=0, dup=0, noNum=0`], đẩy lên `main` commit `959a436` và lập bàn giao tại [2A202603137_triage_handoff.md](2A202603137_triage_handoff.md); chỉ còn bước người dùng tự gửi qua kênh coach theo thông báo.)*
+- [x] T5–T6: bàn giao ứng viên LBL và căn cứ cho Toàn; gửi số MDL/LBL/SNS/PRC, mẫu số, trường hợp mã tạm và giới hạn suy luận cho Thắng. *(Đã bàn giao đầy đủ 40/40 thống kê, mã tạm `#13`, giới hạn suy luận và đối chiếu 10/40 `LBL` với `ket-qua/fixes.csv` bản 29 dòng tại [2A202603137_triage_handoff.md](2A202603137_triage_handoff.md).)*
 
 ## 2. Phân loại 8 episode — phút 45–90
 
@@ -60,15 +60,15 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 4. Bàn giao và hoàn tất
 
-- [ ] Kiểm sản phẩm phụ trách đúng đường dẫn, có nguồn số liệu và ghi phần còn thiếu; bàn giao cho người nhận.
-- [ ] Điền file báo cáo cá nhân trước phút 135; phân biệt việc tự làm và việc hỗ trợ.
-- [ ] Chuẩn bị phần trình bày / câu trả lời chất vấn có căn cứ theo phân công nhóm.
-- [ ] Phút 175–180: tự trả lời và gửi 3 câu exit ticket theo kênh coach thông báo.
-- [ ] Nộp URL repo lên LMS bằng tài khoản cá nhân theo hạn coach xác nhận.
+- [x] Kiểm sản phẩm phụ trách đúng đường dẫn, có nguồn số liệu và ghi phần còn thiếu; bàn giao cho người nhận. *(Đã kiểm `ket-qua/sample40.json` và `ket-qua/triage.json` bằng Python + nguyên hàm JS của `error_triage.html`, ghi SHA-256 và bàn giao tại [2A202603137_triage_handoff.md](2A202603137_triage_handoff.md).)*
+- [ ] Điền file báo cáo cá nhân trước phút 135; phân biệt việc tự làm và việc hỗ trợ. *(Đã cập nhật phần công việc thực tế và kiểm chứng có hỗ trợ AI tại `report/team/2A202603137_LeDucLuong.md`; giữ chưa tick chờ người dùng tự điền mục `Điều bản thân đã học` và 3 câu `Exit ticket`.)*
+- [x] Chuẩn bị phần trình bày / câu trả lời chất vấn có căn cứ theo phân công nhóm. *(Đã soạn bản nháp kịch bản nói Slide 4 và 6 câu hỏi chất vấn có số liệu tại [2A202603137_present_notes.md](2A202603137_present_notes.md); người dùng rà lại và tự trình bày.)*
+- [ ] Phút 175–180: tự trả lời và gửi 3 câu exit ticket theo kênh coach thông báo. *(Phần người dùng tự thực hiện.)*
+- [ ] Nộp URL repo lên LMS bằng tài khoản cá nhân theo hạn coach xác nhận. *(Phần người dùng tự thực hiện.)*
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 11/18 mục = 61.1%. Đã kiểm `python check_setup.py` (`Sẵn sàng.`), tạo và đối chiếu khớp 40/40 `ket-qua/sample40.json` với `error_triage.html` mã `168`, hoàn thành và chốt phản biện `17–21` với Khoa (`5/5` đồng ý tại `2019d42`), hoàn thành và chốt phản biện `25–29` với Toàn (`5/5` đồng ý tại `c3187a5`), tiếp nhận đủ **`40/40` mảng JSON của cả 5 thành viên** (Hùng `01–08` lưu tạm tại `local/hung_triage_01_08.json`, Khoa `09–16`, Lượng `17–24`, Toàn `25–32`, Thắng `33–40`), và **hợp nhất hoàn chỉnh vào `ket-qua/triage.json`** (đã kiểm đạt: đúng 40/40 ID theo thứ tự `ket-qua/sample40.json`, 0 trùng, 0 thiếu, mã hợp lệ 40/40, bằng chứng có số 40/40). Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 14/18 mục = 77.8% *(4 mục còn lại thuộc phần người dùng tự thực hiện: gửi `triage.json`+`sample40.json` qua kênh coach, tự điền phần học được/exit ticket trong báo cáo cá nhân, gửi exit ticket phút 175–180 và nộp URL repo lên LMS)*. Đã kiểm `python check_setup.py` (`Sẵn sàng.`), tạo và đối chiếu khớp 40/40 `ket-qua/sample40.json` với `error_triage.html` mã `168`, hoàn thành và chốt phản biện `17–21` với Khoa (`5/5`), chốt phản biện `25–29` với Toàn (`5/5`), hợp nhất và kiểm chuẩn đủ **`40/40`** vào `ket-qua/triage.json` (`959a436`, JS checker `skip=0, dup=0, noNum=0`), lập bàn giao chính thức tại [2A202603137_triage_handoff.md](2A202603137_triage_handoff.md) và soạn ghi chú trình bày/chất vấn tại [2A202603137_present_notes.md](2A202603137_present_notes.md). Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
 **Phân loại:** 8/8 (đã thống nhất `17–21` với Khoa; lưu `local/luong_triage_17_24.json`: `2 MDL, 3 LBL, 3 SNS, 0 PRC`) · **Phản biện:** 5/5 (đã chốt `25–29` với Toàn) · **Hợp nhất nhóm (`ket-qua/triage.json` — đủ `40/40`):**
 - **Theo nguyên nhân gốc (`n = 40`):** `MDL`: **17/40 (42,5%)** · `LBL`: **10/40 (25,0%)** *(gồm 1 mã tạm `#13`)* · `SNS`: **8/40 (20,0%)** · `PRC`: **5/40 (12,5%)**.
@@ -86,6 +86,6 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 - `#13 (01-cls-L1116-0)` *(mã tạm LBL từ Khoa, Hùng đồng ý `65ec711`)*: giữ ngoài `fixes.csv` khi chưa có bảng class chính thức/camera.
 - `#26 (01-fp-P20206-33)` *(Toàn)*, `#33 (04-fp-P20155-21)` & `#34 (05-fp-P20034-7)` *(Thắng, Toàn đồng ý `3c32024`)*: 3 ca thiếu nhãn vật thể thật — không có thao tác `add_label` trong `fixes.csv`, chuyển thành khuyến nghị trong báo cáo nhóm.
 
-**Vướng mắc hiện tại:** `ket-qua/triage.json` đã hợp nhất và kiểm chuẩn đủ `40/40`; còn bước người dùng xác nhận commit/push để bàn giao chính thức cho Khoa (kiểm điều phối), Thắng (điền bảng T4 trong `group_report.md`, `decision.md`, `present.pdf`), và gửi `triage.json` + `sample40.json` qua kênh coach trước mốc phút 90 (12:37:39).
+**Vướng mắc hiện tại:** toàn bộ phần việc chuyên môn của Trưởng phân loại (`sample40.json`, `triage.json` 40/40, bàn giao thống kê & 10/40 `LBL` cho Khoa/Thắng/Toàn, ghi chú trình bày Slide 4) đã hoàn tất và đẩy lên `main`. Chỉ còn 4 thao tác cá nhân của người dùng: (1) gửi `ket-qua/triage.json` + `ket-qua/sample40.json` qua kênh coach mốc phút 90, (2) tự điền `Điều bản thân đã học` & 3 câu `Exit ticket` trong `report/team/2A202603137_LeDucLuong.md` trước phút 135, (3) gửi exit ticket phút 175–180 và (4) nộp URL repo lên LMS.
 
 **Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.
