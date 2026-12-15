@@ -10,6 +10,7 @@ Phương pháp: dùng `evalkit.load_seq` và `evalkit.match_all` (BEV IoU ≥ 0,
 - Vị trí: frame 0–19 / 20–39 / 40–59 (mỗi sequence có 60 frame).
 - Khoảng đứt: frame k có `ego.T[k] = null` (k ≥ 1); "gần khoảng đứt" = |frame − k| ≤ 2 với k gần nhất.
 - Tên class: theo quy ước **tạm** được nhóm trưởng cho phép ngày 15/12/2026 ([docs/class_reference.md](../docs/class_reference.md)), chưa phải class map chính thức. Mọi số liệu tính theo mã `cls` gốc; nếu bảng chính thức khác thì chỉ đổi tên hiển thị, trừ phần lý do chọn trọng số.
+- **Lưu ý về ánh xạ class 4/5:** kích thước trung vị của hộp nhãn (toàn bộ 5 sequence) là class 4: 2,3×0,8×1,4 m (n = 1.320) và class 5: 0,8×0,8×1,7 m (n = 522). Hình dạng class 4 giống xe hai bánh, class 5 giống người đi bộ, tức ngược với quy ước tạm (4 Pedestrian, 5 Cyclist). Tài liệu Ngày 24 cũng liệt kê hai lớp này theo thứ tự khác nhau. Nhóm trưởng cần xác nhận lại; số liệu và trọng số (4–5 = 2) không đổi, chỉ đổi tên hiển thị.
 
 ## Bảng chính
 

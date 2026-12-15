@@ -35,14 +35,14 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 | STT mẫu | ID episode thật | Đã xem | Có mã + bằng chứng số | Đã thống nhất sau phản biện | Tham chiếu triage / ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| 01 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 02 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 03 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 04 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 05 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 06 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 07 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
-| 08 | [điền ID thật] | [ ] | [ ] | [ ] | [chưa có] |
+| 01 | 03-id-L1329-51 | [ ] | [ ] | [ ] | nháp SNS trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
+| 02 | 04-id-P20164-23 | [ ] | [ ] | [ ] | nháp MDL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
+| 03 | 01-id-P20116-20 | [ ] | [ ] | [ ] | nháp LBL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
+| 04 | 01-id-P20271-54 | [ ] | [ ] | [ ] | nháp LBL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
+| 05 | 05-yaw-L1184-6 | [ ] | [ ] | [ ] | nháp MDL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
+| 06 | 02-id-L1221-24 | [ ] | [ ] | [ ] | nháp MDL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
+| 07 | 03-id-P20066-18 | [ ] | [ ] | [ ] | nháp MDL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
+| 08 | 03-id-L1140-15 | [ ] | [ ] | [ ] | nháp MDL trong local/triage_2A202603161_PhamVanHung_01-08.json; chờ Hùng kiểm trong error_triage.html |
 
 ## 3. Phản biện chéo tối thiểu 5 episode
 
@@ -51,11 +51,11 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
-| 09 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 10 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 11 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 12 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
-| 13 | [điền ID thật] | [chưa kiểm] | [chưa có] | [ ] |
+| 09 | 02-yaw-L1142-6 | [chưa kiểm] | [chưa có] | [ ] |
+| 10 | 03-id-L1334-48 | [chưa kiểm] | [chưa có] | [ ] |
+| 11 | 04-id-L1183-25 | [chưa kiểm] | [chưa có] | [ ] |
+| 12 | 01-cls-L1116-0 | [chưa kiểm] | [chưa có] | [ ] |
+| 13 | 01-id-L1324-38 | [chưa kiểm] | [chưa có] | [ ] |
 
 ## 4. Bàn giao và hoàn tất
 
