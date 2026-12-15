@@ -19,9 +19,9 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 
 - [x] Đọc nguồn yêu cầu và xác nhận phần việc tại TEAM.md; dùng student_pack/ và mã nhóm 168. (`check_setup.py` trả `Sẵn sàng.` trên máy local sau khi giải nén `student_pack.zip`).
 - [x] Trước T5: chuẩn bị bảng sửa theo templates/fixes.csv; nhận ứng viên LBL từ Lượng (và Hùng, Khoa), kiểm LiDAR và tính nhất quán nhãn theo frame. Sửa nhãn có sẵn trong student_pack, không gán lại toàn bộ VF.
-- [x] T5 · phút 90–110: nhập thao tác có căn cứ (30/30 thao tác, mỗi thao tác có lý do và số đo LiDAR/tự nhất quán tại `work/2A202603121_fixes_rationale.md`). Không sửa cho khớp dự đoán.
-- [x] T5 · trước phút 110: kiểm bảng từ trên xuống theo đúng hàm `checkFixRows` của `error_triage.html` (`30/30` hợp lệ, `0` lỗi); sau tách/gộp track đã kiểm chính xác ID mới `SPLIT_ID_BASE = 30000 + dòng`. Không suy đoán ý nghĩa class số khi chưa có hướng dẫn (loại `#13` khỏi `fixes.csv`).
-- [x] T5 · phút 110: xuất `ket-qua/fixes.csv` hợp lệ (30 thao tác), bàn giao bản cuối cho Khoa kiểm hồ sơ (người dùng tự thực hiện tag `fixes-d28`); bàn giao căn cứ và tổng số thao tác tại `work/2A202603121_fixes_rationale.md` cho Thắng.
+- [x] T5 · phút 90–110: nhập thao tác có căn cứ (`29/30` thao tác sau khi tiếp thu góp ý kiểm độc lập của Khoa bỏ `seq05 L1488`, mỗi thao tác có lý do và số đo LiDAR/tự nhất quán tại `work/2A202603121_fixes_rationale.md`). Không sửa cho khớp dự đoán.
+- [x] T5 · trước phút 110: kiểm bảng từ trên xuống theo đúng hàm `checkFixRows` của `error_triage.html` (`29/29` hợp lệ, `0` lỗi); sau tách/gộp track đã kiểm chính xác ID mới `SPLIT_ID_BASE = 30000 + dòng` (`30004, 30005, 30008, 30009`). Không suy đoán ý nghĩa class số khi chưa có hướng dẫn (loại `#13` và `seq05 L1488` khỏi `fixes.csv`).
+- [x] T5 · phút 110: xuất `ket-qua/fixes.csv` hợp lệ (`29` thao tác), bàn giao bản chốt cho Khoa kiểm lại hash/định dạng (người dùng tự thực hiện tag `fixes-d28`); bàn giao căn cứ và tổng số thao tác tại `work/2A202603121_fixes_rationale.md` cho Thắng.
 - [x] T6: chỉ ghi mức chất lượng nhãn khôi phục khi coach trả kết quả; chưa có thì ghi chưa có. Giữ phần đề xuất chưa đủ bằng chứng ra khỏi bản sửa đã chốt (`#13`, `#26`, `#33`, `#34` giữ ngoài `ket-qua/fixes.csv`, ghi rõ `[chưa có]` cho điểm coach tại `work/2A202603121_fixes_rationale.md` và báo cáo cá nhân).
 
 ## 2. Phân loại 8 episode — phút 45–90
@@ -67,7 +67,7 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 15/17 mục = 88.2%. Đã hoàn tất 100% phần việc kỹ thuật và bàn giao trên Git (`work/2A202603121_triage.md`, chốt phản biện `25–29` với Lượng và `33–37` với Thắng, xuất `ket-qua/fixes.csv` `30/30` hợp lệ kèm `work/2A202603121_fixes_rationale.md`, hoàn thiện `report/team/2A202603121_TrinhXuanToan.md` và ghi chú trình bày/chất vấn). Chỉ còn 2 thao tác cá nhân do thành viên tự thực hiện (gửi exit ticket và nộp URL repo lên LMS).
+**Tiến độ checklist:** 15/17 mục = 88.2%. Đã hoàn tất 100% phần việc kỹ thuật và bàn giao trên Git (`work/2A202603121_triage.md`, chốt phản biện `25–29` với Lượng và `33–37` với Thắng, cập nhật `ket-qua/fixes.csv` còn `29/30` dòng hợp lệ theo góp ý kiểm độc lập của Khoa tại `work/2A202603168_fixes_review.md` kèm `work/2A202603121_fixes_rationale.md`, hoàn thiện `report/team/2A202603121_TrinhXuanToan.md` và ghi chú trình bày/chất vấn). Chỉ còn 2 thao tác cá nhân do thành viên tự thực hiện (gửi exit ticket và nộp URL repo lên LMS).
 
 **Phân loại:** 8/8 (đã bàn giao & thống nhất `25–29` với Lượng) · **Phản biện:** 5/5 (đã chốt `33–37` với Thắng) · **Bàn giao gần nhất:** Khoa, Lượng & Thắng / chốt phản biện `33–37` + `ket-qua/fixes.csv` + ghi chú Slide 4 / 15/12/2026 (GMT+7).
 
