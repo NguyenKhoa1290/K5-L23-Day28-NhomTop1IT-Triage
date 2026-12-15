@@ -1,6 +1,5 @@
-"""Xuất PDF nháp 5 slide, chỉ dùng số tổng hợp. Cần reportlab>=4,<5.
+"""Xuất PDF 5 slide (quyết định Hold, T4 40/40, T5 29/29), chỉ dùng số tổng hợp. Cần reportlab>=4,<5.
 Chạy từ gốc repo: python work/export_present.py
-Chỉ cập nhật bản cuối sau khi Lượng bàn giao triage và nhóm chốt quyết định.
 """
 from pathlib import Path
 from reportlab.pdfgen import canvas
@@ -17,7 +16,7 @@ pdfmetrics.registerFont(TTFont('VN',os.environ.get('D28_FONT',str(fontdir/'arial
 pdfmetrics.registerFont(TTFont('VNB',os.environ.get('D28_FONT_BOLD',str(fontdir/'arialbd.ttf'))))
 W,H=960,540
 c=canvas.Canvas(str(ROOT/'ket-qua/present.pdf'),pagesize=(W,H))
-c.setTitle('Top1IT - Day28 - Ban nhap cho T4 va xac nhan nhom')
+c.setTitle('Top1IT - Day28 - Quyet dinh Hold (Ma 168)')
 c.setAuthor('Bui Van Thang - 2A202603150')
 style=ParagraphStyle('body',fontName='VN',fontSize=18,leading=26,textColor=HexColor('#16324f'))
 small=ParagraphStyle('small',parent=style,fontSize=13,leading=18)
@@ -64,4 +63,4 @@ page(5,'Quyết định: HOLD phát hành v2','Thắng xác nhận ngày 15/12/2
 y=table([['Ưu tiên','Việc tiếp theo / điều kiện','Đầu mối đề xuất'],['P0 · Quy trình','Lệch frame seq03 f23–30: v1/v2 cùng 7/83 TP. Ảnh hưởng recall tuyệt đối; không tạo chênh TP giữa hai bản trong đoạn này.','Khoa + nguồn dữ liệu'],['P0 · Mô hình','Đo lại v1/v2 sau xác minh nhãn/đồng bộ; báo riêng class 5, IDSW, precision và Frag.','Hùng + đội mô hình'],['P1 · Nhãn/T4','Triage đã đủ 40/40, fixes 29/29 đã kiểm; rà các mã tạm, giữ mã class và lý do trọng số đã bàn giao.','Lượng, Toàn, Khoa'],['Chốt T6','T4 đủ 40/40; Hold đã được Thắng xác nhận. Rà/nộp hồ sơ; điểm coach, LMS và trình bày chưa xác nhận.','Thắng + cả nhóm']],375,[145,510,215])
 para('Nguồn: ket-qua/decision.md; report/team/group_report.md. Ngưỡng đo lại là đề xuất, phải thống nhất trước khi đánh giá.',44,65,860,small)
 c.save()
-print('Exported ket-qua/present.pdf (5 pages, draft).')
+print('Exported ket-qua/present.pdf (5 pages, Hold/T4 40-40).')

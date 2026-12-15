@@ -8,17 +8,17 @@ Bản chuẩn bị có hỗ trợ AI, chưa xác nhận đã tập nói, đượ
 | --- | --- | --- | --- |
 | 1 | 0:00–1:00 | Khoa | Câu hỏi độc lập, dữ liệu, giao thức, giới hạn lấy mẫu. |
 | 2 | 1:00–2:00 | Hùng | Recall giảm 3,59 điểm, precision giảm 0,97 điểm; IDSW tăng 45, Frag tăng 18. |
-| 3 | 2:00–3:15 | Hùng / Thắng | Class 5 mất 210/245 TP; trọng số 1–3=1, 4–5=2 làm mức giảm thành 5,42 điểm. Nêu lý do còn chờ nhóm xác nhận. |
-| 4 | 3:15–4:45 | Lượng / Toàn | Chỉ báo phần triage đã có; 29 thao tác sửa, căn cứ và giới hạn schema. Không đọc số cả nhóm khi chưa có bản hợp nhất. |
-| 5 | 4:45–6:00 | Thắng | Hold phát hành kèm Rework phần lỗi, căn cứ PRC theo đối chiếu lệch frame; điều kiện đo lại, ai tiếp nhận và điểm còn chờ. |
+| 3 | 2:00–3:15 | Hùng / Thắng | Class 5 mất 210/245 TP (156/210 hộp có ≥ 30 điểm); trọng số 1–3=1, 4–5=2 làm mức giảm thành 5,42 điểm (`83,52% → 78,10%`), giữ mã số gốc do class 4/5 nghi đảo tên tạm. |
+| 4 | 3:15–4:45 | Lượng / Toàn | T4 đủ `40/40` (`MDL 17/40 = 42,5%`, `LBL 10/40 = 25%` gồm 1 mã tạm `#13`, `SNS 8/40 = 20%`, `PRC 5/40 = 12,5%`); `29/29` thao tác sửa hợp lệ 0 lỗi (`10 xóa, 10 gộp, 4 tách, 5 sửa class`), 3 ca thiếu nhãn ngoài schema và 1 ca class chưa đủ chứng cứ. |
+| 5 | 4:45–6:00 | Thắng | Quyết định **Hold phát hành v2** (đã xác nhận), kèm Rework mô hình/nhãn/đồng bộ `seq03` và Hold nguyên nhân vật lý cảm biến; nêu điều kiện đo lại, đầu mối và kết quả coach `[chưa có]`. |
 
 ## Chất vấn 2 phút: căn cứ cần nắm
 
-- Vì sao đề xuất Rework? Recall/IDSW xấu đi và có lệch frame; chưa đủ căn cứ tách lỗi trước khi triển khai. Đây là đề xuất, không giả định nhóm đã đồng ý.
-- Vì sao không quy 3/8 MDL thành 37,5% phần giảm recall? Mẫu chỉ là phần v2, ưu tiên loại episode, đơn vị episode khác hộp/frame và có cơ chế chồng lấn.
-- Tại sao PRC dù có gap? Không dựa gap đơn thuần: khớp nhãn frame trước ở f23–27 tăng lên 30/30 đến 6/6 dự đoán, cùng frame chỉ 1 hộp/frame. Cần kiểm timestamp để tìm nguồn lệch.
-- Vì sao 0 điểm không luôn là LBL? Có thể mất điểm theo vùng hoặc che khuất; phải kiểm lịch sử, vùng xung quanh và cả v1/v2 trước khi sửa.
-- Trọng số 2:1 có phải chuẩn? Không. Đây là đề xuất ưu tiên class 4–5, dùng cùng hai bản; chưa hiệu chỉnh theo rủi ro, tên class còn tạm.
+- Vì sao chọn **Hold phát hành** kèm các việc **Rework**? Recall v2 giảm `3,59` điểm (`5.683 → 5.438/6.816`), class 5 mất `210/245` TP và IDSW tăng `49 → 94`, đồng thời có lỗi nhãn và lệch frame `seq03`; cần khắc phục và đo lại trên cùng GT/giao thức trước khi xét Release.
+- Vì sao không quy `17/40 MDL (42,5%)` thành `42,5%` phần giảm recall? Mẫu 40 chỉ lấy trên v2 và ưu tiên episode cấu trúc (`24/40`), đơn vị episode khác hộp/frame và có cơ chế chồng lấn; muốn quy chênh lệch phải so cùng hộp/frame giữa hai bản (như lát class 5 mất `210/245` TP).
+- Tại sao `PRC` ở `seq03` không giải thích phần giảm recall v1→v2? Hùng kiểm cả 5 sequence (`de9c600`) và Thắng kiểm độc lập xác nhận chỉ `seq03 f23–30` lệch `+1` frame (`f23–27` khớp nhãn frame trước `30/30 → 6/6`, cùng frame cả v1/v2 đều `7/83` TP) → kéo recall tuyệt đối cả hai bản xuống như nhau, chênh TP giữa v1 và v2 bằng `0` trên đoạn này.
+- Vì sao 0 điểm không luôn là `LBL`? Có thể mất điểm theo cung góc LiDAR (`seq03 f38–50`, `seq04 f18–24`) hoặc che khuất; phải kiểm lịch sử, cung góc xung quanh và cả v1/v2 trước khi sửa (nhóm đã bỏ thao tác xóa `seq05 L1488` nghi SNS khỏi `fixes.csv`).
+- Trọng số 2:1 có phải chuẩn? Không. Đây là lựa chọn ưu tiên nhóm dễ bị tổn thương (class 4–5 = 2, class 1–3 = 1), dùng cùng bộ trọng số cho cả v1/v2; chưa hiệu chỉnh theo rủi ro tai nạn, giữ mã số gốc vì tên class 4/5 còn tạm.
 
 ## Câu trả lời exit ticket gợi ý để Thắng tự rà và gửi
 
@@ -28,7 +28,7 @@ Bản chuẩn bị có hỗ trợ AI, chưa xác nhận đã tập nói, đượ
 
 ## Điều kiện bàn giao cuối
 
-Chờ Lượng hợp nhất triage.json, Hùng/Toàn xác nhận phản biện và Khoa kiểm fixes. Cập nhật tổng nguyên nhân, quyết định đồng thuận và bỏ nhãn nháp trên PDF chỉ sau khi có bằng chứng. Chưa gửi LMS/coach hoặc tự xác nhận trình bày. Không tạo tag nộp của nhóm thay Khoa.
+T4 đã đủ `40/40` (`959a436`), T5 chốt `29/29` hợp lệ (`7498139`/`cde4e40`), quyết định **Hold** đã xác nhận (`e297640`), báo cáo nhóm 1 trang A4 và PDF 5 trang đã cập nhật đồng bộ. Còn lại trước khi đóng buổi: Hùng và Lượng chốt đồng bộ câu evidence `#01` (nếu cập nhật bản chung), Lượng hoàn thiện phần cá nhân còn trống, Thắng tự điền *Điều bản thân đã học*, cả nhóm xác nhận người nói/trình bày, tự gửi exit ticket + nộp URL LMS và Khoa tự tạo/push tag `fixes-d28`, `nop-d28`.
 
 ## Bổ sung từ Hùng de9c600
 
