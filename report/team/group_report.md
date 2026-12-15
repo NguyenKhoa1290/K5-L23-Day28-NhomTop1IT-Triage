@@ -31,7 +31,7 @@ Lượng đã nhận **32/40** JSON, chờ Hùng 01–08; chưa có phân bố n
 | Nguyên nhân / bằng chứng | Khuyến nghị / ưu tiên / đầu mối |
 | --- | --- |
 | MDL: class 5 từ 441/522 xuống 231/522; 156/210 hộp mất có ≥30 điểm | Rà phát hiện class 5, liên kết ID/yaw; đo lại trên cùng nhãn đã QC. P0 · đội mô hình/Hùng. |
-| PRC: seq03 f23–27 khớp nhãn frame trước 30/30→6/6 dự đoán, cùng frame chỉ 1 hộp/frame | Kiểm timestamp/index sau gap, sửa nguồn đồng bộ. P0 · Khoa/đầu mối dữ liệu. |
+| PRC: seq03 f23–30 cả hai bản cùng khớp 7/83 nhãn; lệch frame kéo recall tuyệt đối xuống, không tạo chênh TP v1–v2 trong đoạn này | Kiểm timestamp/index sau gap, sửa nguồn đồng bộ. P0 · Khoa/đầu mối dữ liệu. |
 | LBL/SNS: nhãn trùng IoU 0,908–0,960; lát <8 điểm chỉ đạt 73/888→71/888 | Rà nhãn độc lập và vùng thiếu điểm; không xóa chỉ vì 0 điểm. P1 · Toàn/Lượng. |
 
 ## Sửa nhãn và trọng số

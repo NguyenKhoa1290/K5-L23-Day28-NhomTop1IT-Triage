@@ -29,3 +29,7 @@ Bản chuẩn bị có hỗ trợ AI, chưa xác nhận đã tập nói, đượ
 ## Điều kiện bàn giao cuối
 
 Chờ Lượng hợp nhất triage.json, Hùng/Toàn xác nhận phản biện và Khoa kiểm fixes. Cập nhật tổng nguyên nhân, quyết định đồng thuận và bỏ nhãn nháp trên PDF chỉ sau khi có bằng chứng. Chưa gửi LMS/coach hoặc tự xác nhận trình bày. Không tạo tag nộp của nhóm thay Khoa.
+
+## Bổ sung từ Hùng de9c600
+
+Trong seq03 f23–30, cùng frame v1/v2 đều 7/83 TP; Thắng đã kiểm độc lập bằng load_seq/match_all. Không nói lỗi lệch frame này giải thích phần suy giảm recall v2: nó làm thấp recall tuyệt đối của cả hai bản, còn chênh TP ở đoạn kiểm là 0. Kiểm dịch frame là chẩn đoán, không thay chỉ số chính thức.
