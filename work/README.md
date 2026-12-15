@@ -1,16 +1,44 @@
-# Công việc và tiến độ nhóm
+# Công việc và tiến độ nhóm — Day28, mã 168
 
-Thư mục này chứa kế hoạch, checklist và theo dõi tiến độ. Các mẫu báo cáo nằm trong `report/team/` và không có ô tick. Chỉ đánh dấu hoàn thành khi đã kiểm chứng sản phẩm.
+Kế hoạch hiện hành dùng **student_pack/**, **error_triage.html** và **evalkit**. Không làm các job tự gán VF của task CVAT 68 cho bài này. [Kết quả kiểm đầu vào](student_pack_review.md) đã ghi thiết lập đạt và số v1/v2 khớp đề. Báo cáo ở report/team/ chỉ ghi nội dung/kết quả, không có ô tick.
 
-## File của từng thành viên
+## Ai làm gì
 
-| Thành viên | MSSV | Công việc và checklist | Báo cáo cá nhân |
-| --- | --- | --- | --- |
-| Trịnh Xuân Toàn | 2A202603121 | [Công việc](2A202603121_TrinhXuanToan.md) | [Báo cáo](../report/team/2A202603121_TrinhXuanToan.md) |
-| Lê Đức Lượng | 2A202603137 | [Công việc](2A202603137_LeDucLuong.md) | [Báo cáo](../report/team/2A202603137_LeDucLuong.md) |
-| Bùi Văn Thắng | 2A202603150 | [Công việc](2A202603150_BuiVanThang.md) | [Báo cáo](../report/team/2A202603150_BuiVanThang.md) |
-| Phạm Văn Hùng | 2A202603161 | [Công việc](2A202603161_PhamVanHung.md) | [Báo cáo](../report/team/2A202603161_PhamVanHung.md) |
-| Nguyễn Đăng Khoa | 2A202603168 | [Công việc](2A202603168_NguyenDangKhoa.md) | [Báo cáo](../report/team/2A202603168_NguyenDangKhoa.md) |
+| Thành viên | MSSV | Trách nhiệm chính | Checklist | Báo cáo |
+| --- | --- | --- | --- | --- |
+| Phạm Văn Hùng | 2A202603161 | Tái lập, cắt lát, recall có trọng số | [Công việc](2A202603161_PhamVanHung.md) | [Báo cáo](../report/team/2A202603161_PhamVanHung.md) |
+| Nguyễn Đăng Khoa — Nhóm trưởng | 2A202603168 | Điều phối, kiểm hồ sơ, các mốc nộp | [Công việc](2A202603168_NguyenDangKhoa.md) | [Báo cáo](../report/team/2A202603168_NguyenDangKhoa.md) |
+| Lê Đức Lượng | 2A202603137 | Chốt mẫu 168, hợp nhất và kiểm triage | [Công việc](2A202603137_LeDucLuong.md) | [Báo cáo](../report/team/2A202603137_LeDucLuong.md) |
+| Trịnh Xuân Toàn | 2A202603121 | Sửa nhãn có căn cứ, giữ fixes.csv cuối | [Công việc](2A202603121_TrinhXuanToan.md) | [Báo cáo](../report/team/2A202603121_TrinhXuanToan.md) |
+| Bùi Văn Thắng | 2A202603150 | Báo cáo nhóm, quyết định và PDF 5 slide | [Công việc](2A202603150_BuiVanThang.md) | [Báo cáo](../report/team/2A202603150_BuiVanThang.md) |
+
+## Thứ tự làm việc
+
+1. Khoa chốt giờ bắt đầu và xác nhận phân công. Hùng hoàn thiện số liệu/cắt lát; Lượng chuẩn bị mẫu 40 đồng thời. Không cần chờ bảng tên class để kiểm chỉ số bằng mã class đã có.
+2. Lượng đối chiếu CLI/giao diện cùng mã 168, chốt thứ tự 1–40 và điền ID thật vào bảng mỗi người. Giữ bản mẫu cố định; không lấy mẫu riêng theo MSSV hoặc chia theo các job VF.
+3. Cả 5 người phân loại 8 episode, phản biện ít nhất 5 episode theo TEAM.md. Mỗi mã cần bằng chứng có số; chưa chắc thì ghi mã tạm và phép đo phân biệt.
+4. Lượng hợp nhất triage; Toàn kiểm ứng viên LBL và xuất fixes.csv. Hùng chuyển số liệu/trọng số, Lượng chuyển thống kê và Toàn chuyển căn cứ sửa cho Thắng.
+5. Thắng hoàn thiện báo cáo/quyết định/PDF; Khoa kiểm hồ sơ, thực hiện mốc nộp theo SUBMISSION.md; mỗi người hoàn thiện báo cáo và exit ticket của mình.
+
+## Chia phần phân loại và phản biện
+
+| Thành viên | 8 episode phụ trách | Ít nhất 5 episode phản biện |
+| --- | --- | --- |
+| Hùng | 01–08 | 09–13 của Khoa |
+| Khoa | 09–16 | 17–21 của Lượng |
+| Lượng | 17–24 | 25–29 của Toàn |
+| Toàn | 25–32 | 33–37 của Thắng |
+| Thắng | 33–40 | 01–05 của Hùng |
+
+Đây là thứ tự trong cùng mẫu đã chốt, không phải ID. Mỗi người dùng trình duyệt/profile riêng và xuất phần việc thường xuyên vào local/; Lượng giữ bản hợp nhất cuối, tránh ghi đè lẫn nhau. Xem [TEAM.md](../TEAM.md) để kiểm người phụ trách và sản phẩm.
+
+## Chuẩn bị đã kiểm chứng
+
+- [x] student_pack đã qua python check_setup.py, kết quả Sẵn sàng.
+- [x] Tái lập v1/v2 khớp công bố; ghi bằng chứng tại student_pack_review.md.
+- [ ] Lượng chốt sample40.json và bàn giao ID; hiện ket-qua/ chưa có bản mẫu.
+
+Hai việc đã kiểm ở trên là chuẩn bị chung có hỗ trợ AI, không đánh dấu thay phần chuyên môn của từng thành viên. Chỉ tick khi đã kiểm sản phẩm.
 
 ## Mốc bàn giao
 
@@ -24,7 +52,3 @@ Thư mục này chứa kế hoạch, checklist và theo dõi tiến độ. Các 
 - [ ] Phút 175–180: cả 5 người gửi exit ticket; mỗi người nộp URL repo lên LMS theo thông báo coach.
 
 Chỉ tick khi đã kiểm chứng. Xem [báo cáo nhóm](../report/team/group_report.md), [SUBMISSION.md](../SUBMISSION.md), [CHECKPOINTS.md](../CHECKPOINTS.md), [RUBRIC.md](../RUBRIC.md).
-
-## Chuẩn bị nhãn từ dữ liệu thô
-
-Theo xác nhận của nhóm trưởng, nhóm tự gán nhãn VF. Xem [kế hoạch gán nhãn](manual_annotation.md). Các mốc đánh giá bên trên là lịch của đề gốc, chưa thể bắt đầu tính đủ 180 phút khi đầu vào đánh giá chưa sẵn sàng.

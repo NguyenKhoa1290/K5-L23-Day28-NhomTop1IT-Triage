@@ -19,13 +19,15 @@ Chỉ điền sau khi làm; không chuyển nguyên kế hoạch thành thành t
 | Chuẩn bị T1 | Xác nhận mã nhóm 168; với hỗ trợ AI, kiểm môi trường và tình trạng hồ sơ | Python 3.11.9, NumPy 2.4.6; CLI chạy được; thiếu student_pack nên thiết lập chưa đạt | [Nhật ký kiểm tra](../../work/168_setup_status.md), TEAM.md | Ghi nhận nội bộ ngày 15/12/2026; chưa bàn giao bên ngoài |
 | Chuẩn bị dữ liệu | Với hỗ trợ AI, kiểm kê cấu trúc Data-VF và đối chiếu đầu vào công cụ | 5 sequence, 300 tệp LiDAR, 2100 tệp ảnh; chưa tính chỉ số mô hình | [Kiểm kê VF](../../work/vf_inventory.md) | Ghi nhận nội bộ ngày 15/12/2026 |
 
-**Vướng mắc / hỗ trợ cần thiết:** dùng Data-VF theo chỉ dẫn thầy được nhóm trưởng truyền đạt; cần xác định nguồn nhãn/dự đoán và quy trình chuẩn bị đầu vào đánh giá; chưa lấy mẫu, chưa phân loại và chưa có số liệu đánh giá.
+**Cập nhật đầu vào:** student_pack đã kiểm hợp lệ; bỏ bước tự gán VF khỏi Day28. Chưa lấy mẫu và phân loại episode. Xem [kết quả kiểm tra](../../work/student_pack_review.md).
+
+Đã chuẩn bị task CVAT local số **68** với hỗ trợ AI: **300 frame 3D, 5 job không overlap và 2.100 ảnh camera**. Đã kiểm thứ tự frame và metadata; chưa tạo cuboid. Xem [bàn giao task](../../work/cvat_task_168.md).
 
 ## 2. Kiểm chứng và điều đã học
 
-- Kết quả đã kiểm: Python và NumPy nhập được, CLI evalkit hoạt động; kiểm dữ liệu chưa đạt. Chưa có kết quả recall/IDSW.
+- Kết quả kiểm mới nhất: thiết lập đạt; recall tái lập 83,4% → 79,8%, IDSW 49 → 94, Frag 207 → 225; khớp số công bố.
 - Lệnh / cách kiểm: `python --version`, `python -m evalkit --help`, `python check_setup.py`; nguồn yêu cầu: README.md, check_setup.py, evalkit/core.py.
-- Kết luận và giới hạn: môi trường có thể gọi công cụ nhưng chưa đủ đầu vào để đánh giá; kiểm local không xác minh được quyền đọc repo của coach.
+- Kết luận và giới hạn: đủ đầu vào cho đánh giá Day28; chưa phân loại nguyên nhân hay quy phần giảm recall. Chưa xác minh quyền đọc repo của coach.
 - Điều bản thân đã học: [tự điền sau khi làm].
 
 ## 3. Exit ticket cá nhân
@@ -35,3 +37,5 @@ Theo [mẫu của đề](../../templates/exit_ticket.md); mỗi người tự tr
 1. Phép đo nào phân biệt lỗi nhãn với lỗi mô hình khi đều xuất hiện miss, và vì sao? [điền]
 2. Vì sao dùng episode thay cho frame lỗi? Nêu ví dụ thực tế của nhóm khi hai cách đếm cho kết luận khác. [điền]
 3. Kết luận nào còn chưa chắc chắn, và phép đo nào giúp kiểm chứng? [điền]
+
+Cập nhật ngày 15/12/2026: với hỗ trợ AI, đã kiểm student_pack, tái lập số liệu và đổi tên task VF 68 thành không dùng cho Day28 sau khi kiểm task chưa có annotation; giữ dữ liệu và task dự phòng.

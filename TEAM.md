@@ -4,7 +4,8 @@
 - Mã nhóm cho evalkit và giao diện: **168** (Nguyễn Đăng Khoa xác nhận trong phiên làm việc ngày 15/12/2026).
 - Nhóm trưởng: **Nguyễn Đăng Khoa — 2A202603168**.
 - Ngày / giờ bắt đầu: [điền]. Mốc phút tính từ lúc bắt đầu lab.
-- Trạng thái: kế hoạch đề xuất, chưa xác nhận công việc đã hoàn thành.
+- Nguồn dữ liệu Day28 hiện tại: **student_pack/**, đã kiểm thiết lập và tái lập số liệu. Xem [kết luận kiểm tra](work/student_pack_review.md).
+- Trạng thái: phân công chuyên môn giữ nguyên; bỏ bước tự gán nhãn Data-VF.
 
 ## Phân công
 
@@ -18,9 +19,21 @@
 
 Nếu đổi vai trò, cập nhật bảng, file công việc và báo cáo cá nhân cùng lúc. Mỗi người vẫn thực hiện phân loại, phản biện, báo cáo và exit ticket của mình.
 
+## Việc cần bắt đầu và bàn giao
+
+| Thành viên | Bắt đầu ngay | Bàn giao chính | Người nhận / hạn theo đề |
+| --- | --- | --- | --- |
+| Hùng | Kiểm kết quả tái lập có sẵn, hoàn thiện metrics rồi cắt lát | metrics_repro.md, slices.md; bảng recall có trọng số | Khoa/Thắng: phút 30, 45 và 135 |
+| Khoa | Chốt giờ bắt đầu, xác nhận phân công; theo dõi đầu vào và tiến độ | TEAM.md, kiểm hồ sơ và xác nhận mốc nộp | Cả nhóm; mốc 90/110/135 |
+| Lượng | Tạo/đối chiếu mẫu mã 168, giữ cố định thứ tự và phân ID | sample40.json, triage.json và thống kê nguyên nhân | Cả nhóm trước T4; Khoa/Thắng trước phút 90 |
+| Toàn | Chuẩn bị bảng sửa; nhận và kiểm ứng viên LBL | fixes.csv hợp lệ, tối đa 30 thao tác và căn cứ sửa | Khoa trước phút 110; Thắng trước phút 135 |
+| Thắng | Chuẩn bị bố cục một trang và 5 slide, thu minh chứng | group_report.md, decision.md, present.pdf | Khoa trước phút 135 |
+
+Hùng có thể làm số liệu/cắt lát đồng thời với Lượng chuẩn bị mẫu. Cả nhóm chỉ bắt đầu phần 8 episode sau khi Lượng chốt cùng một sample40.json. Các đường dẫn sản phẩm trong bảng là mục phải hoàn thiện, chưa xác nhận đã có tệp.
+
 ## Chia 40 episode và phản biện chéo
 
-Lượng tạo một sample40.json cố định theo mã nhóm đã thống nhất. Số thứ tự dưới đây là vị trí **1–40 trong cùng bản mẫu đã xuất**, không phải ID episode. Ghi ID thật vào bảng cá nhân sau khi xuất mẫu. Không sắp xếp lại hay lấy mẫu riêng cho từng người.
+Lượng kiểm bản mẫu đã có trước khi tạo. Nếu chưa có, chạy `python -m evalkit --sample 168`, đối chiếu mẫu trong `error_triage.html` với mã **168**, rồi chốt một `ket-qua/sample40.json` cố định. Số thứ tự dưới đây là vị trí **1–40 trong cùng bản mẫu đã xuất**, không phải ID episode. Ghi ID thật vào bảng cá nhân sau khi xuất mẫu. Không sắp xếp lại hay lấy mẫu riêng cho từng người.
 
 | Thành viên | 8 episode phụ trách | 5 episode phải phản biện | Chủ sở hữu phần phản biện |
 | --- | --- | --- | --- |
@@ -37,3 +50,7 @@ Mỗi episode cần MDL/LBL/SNS/PRC và bằng chứng có số. Chưa đủ ch�
 Checklist mốc bàn giao và liên kết công việc của 5 thành viên nằm tại [work/README.md](work/README.md). Báo cáo trong `report/team/` chỉ ghi nội dung và kết quả, không có ô tick.
 
 Nguồn yêu cầu: [SUBMISSION.md](SUBMISSION.md), [CHECKPOINTS.md](CHECKPOINTS.md), [RUBRIC.md](RUBRIC.md).
+
+## Lịch sử task gán nhãn VF
+
+Task 68 đã đổi tên thành `[KHONG-DUNG-D28] ...`; nhóm không làm các job VF cho bài này. Dùng student_pack và error_triage.html theo [kết luận kiểm tra](work/student_pack_review.md). [Hồ sơ task cũ](work/cvat_task_168.md) được giữ để tra cứu.

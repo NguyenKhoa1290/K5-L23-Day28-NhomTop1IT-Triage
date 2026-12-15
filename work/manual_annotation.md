@@ -1,5 +1,8 @@
 # Kế hoạch tự gán nhãn Data-VF — Nhóm 168
 
+> **Cập nhật 15/12/2026:** student_pack đã được kiểm hợp lệ. Bỏ bước tự gán nhãn VF khỏi quy trình Day28; nội dung dưới đây là lịch sử. Xem [kết luận nguồn dữ liệu](student_pack_review.md).
+
+
 ## Phạm vi đã xác nhận
 
 Nguyễn Đăng Khoa xác nhận nhóm tự gán nhãn trên Data-VF. Chuẩn bị nhãn thủ công trước; các nhiệm vụ triage 40 episode trong TEAM.md chỉ thực hiện khi đã có đầu vào đánh giá. Không coi nhãn thủ công là dự đoán v1/v2.

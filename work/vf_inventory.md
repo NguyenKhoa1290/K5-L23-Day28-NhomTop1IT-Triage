@@ -1,5 +1,8 @@
 # Kiểm kê dữ liệu VF — Nhóm 168
 
+> **Cập nhật 15/12/2026:** student_pack đã được kiểm hợp lệ. Bỏ bước tự gán nhãn VF khỏi quy trình Day28; nội dung dưới đây là lịch sử. Xem [kết luận nguồn dữ liệu](student_pack_review.md).
+
+
 Ngày kiểm tra: 15/12/2026 (GMT+7). Nguồn dữ liệu được dùng: **Data-VF**, theo thông tin Nguyễn Đăng Khoa truyền đạt từ thầy. Đường dẫn local: `Data-VF/Data-VF/`.
 
 Chỉ kiểm kê số lượng tệp và metadata cấu trúc; không xuất ảnh, điểm LiDAR, ma trận hiệu chuẩn hoặc timestamp từng frame vào hồ sơ.

@@ -1,30 +1,36 @@
 # Công việc cá nhân — Lê Đức Lượng
 
-- **Họ và tên:** Lê Đức Lượng
-- **Mã sinh viên:** 2A202603137
-- **Vai trò:** Trưởng phân loại
-- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** 168.
-- **Ngày thực hiện / cập nhật:** [điền].
-- **Sản phẩm phụ trách:** ket-qua/triage.json; ket-qua/sample40.json.
-- [Phân công chung](../TEAM.md) · [Báo cáo cá nhân](../report/team/2A202603137_LeDucLuong.md) · [Tiến độ nhóm](README.md).
+- **Họ và tên:** Lê Đức Lượng · **MSSV:** 2A202603137.
+- **Vai trò:** Trưởng phân loại · **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** **168**.
+- **Cập nhật kế hoạch:** 15/12/2026 (GMT+7). Mốc phút tính từ giờ bắt đầu lab do nhóm xác nhận.
+- **Đầu vào:** student_pack/ · **Công cụ:** error_triage.html và python -m evalkit.
+- **Sản phẩm phụ trách:** ket-qua/sample40.json; ket-qua/triage.json; thống kê nguyên nhân cho báo cáo.
+- [Phân công nhóm](../TEAM.md) · [Tiến độ nhóm](README.md) · [Báo cáo cá nhân](../report/team/2A202603137_LeDucLuong.md) · [Kiểm tra đầu vào](student_pack_review.md).
 
-Đây là kế hoạch theo dõi công việc. Đổi `- [ ]` thành `- [x]` khi hoàn thành và kiểm chứng; trong bảng đổi `[ ]` thành `[x]`. Tiến độ = số mục checklist hoàn thành / tổng mục checklist × 100%; các dòng bảng là chi tiết, không cộng lặp vào tổng checklist.
+## Bắt đầu từ đâu
+
+**Tạo và chốt một mẫu 40 episode bằng mã 168, đối chiếu giao diện rồi gửi thứ tự/ID cho cả nhóm.**
+
+student_pack đã qua kiểm thiết lập và tái lập số liệu. Không tiếp tục tự gán Data-VF hoặc làm job CVAT 68 cho bài này. Bảng tên class Ngày 24 chưa có: dùng mã class có sẵn để phân tích, không tự đặt ý nghĩa hay sửa class dựa trên suy đoán.
+
+Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episode phản biện**. Số thứ tự là vị trí trong cùng mẫu 40, không phải ID hoặc số frame. Việc kiểm môi trường trước đây không xác nhận mỗi thành viên đã hoàn thành phần chuyên môn.
 
 ## 1. Checklist theo vai trò
 
-- [ ] Đọc README.md, TEAM.md, SUBMISSION.md, CHECKPOINTS.md, RUBRIC.md; xác nhận phần việc.
-- [ ] Trước T4: tạo một ket-qua/sample40.json theo mã nhóm đã thống nhất; cố định thứ tự 1–40, chia mẫu theo TEAM.md và bàn giao ID thật.
-- [ ] Phút 45–90: hướng dẫn dùng MDL/LBL/SNS/PRC và bằng chứng có số; chưa chắc thì ghi mã tạm, giả thuyết còn lại, phép đo phân biệt.
-- [ ] Trước phút 90: nhập các phần triage, rà trùng và thiếu; xử lý bất đồng cùng chủ sở hữu và người phản biện, giữ bằng chứng đã thống nhất.
-- [ ] Phút 90: xuất ket-qua/triage.json và ket-qua/sample40.json; kiểm đúng 40 episode duy nhất, đúng mẫu, bằng chứng có số 40/40; gửi qua kênh coach thông báo.
-- [ ] T5–T6: chuyển ứng viên LBL cho Toàn; bàn giao số MDL/LBL/SNS/PRC, mẫu số và giới hạn suy luận cho Thắng.
+- [ ] Đọc nguồn yêu cầu và xác nhận phần việc tại TEAM.md; dùng student_pack/ và mã nhóm 168.
+- [ ] Trước T4: kiểm ket-qua/sample40.json đã tồn tại hay chưa. Nếu chưa có, chạy python -m evalkit --sample 168; nếu đã có bản chốt, giữ nguyên và xác nhận mã 168, version v2, IoU 0.3.
+- [ ] Trước T4: mở error_triage.html, nhập 168, đối chiếu danh sách mẫu với JSON; chốt thứ tự 1–40 và bàn giao ID thật theo TEAM.md. Không lấy mẫu riêng theo MSSV hoặc chia theo sequence CVAT.
+- [ ] T4 · phút 45–90: thống nhất MDL/LBL/SNS/PRC và bằng chứng có số; chưa đủ chứng cứ thì ghi mã tạm, giả thuyết còn lại và phép đo phân biệt.
+- [ ] T4 · trước phút 90: nhận bản xuất từng người, nhập/hợp nhất và rà cảnh báo trùng/thiếu; xử lý bất đồng cùng chủ sở hữu và người phản biện, giữ bằng chứng thống nhất.
+- [ ] T4 · phút 90: xuất ket-qua/triage.json và ket-qua/sample40.json; kiểm đủ 40 episode duy nhất đúng mẫu, evidence có số 40/40; bàn giao cho Khoa và gửi kênh coach theo thông báo.
+- [ ] T5–T6: bàn giao ứng viên LBL và căn cứ cho Toàn; gửi số MDL/LBL/SNS/PRC, mẫu số, trường hợp mã tạm và giới hạn suy luận cho Thắng.
 
 ## 2. Phân loại 8 episode — phút 45–90
 
-- [ ] Nhận episode thứ tự **17–24** từ cùng bản sample40.json, điền ID thật vào bảng.
+- [ ] Nhận episode thứ tự **17–24** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
 - [ ] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode.
-- [ ] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng.
-- [ ] Xuất phần triage, bàn giao cho Lượng trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
+- [ ] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; ghi rõ giả thuyết và trao đổi với người phản biện hoặc Khoa.
+- [ ] Xuất phần triage, đưa vào bản hợp nhất nhóm trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
 
 Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo episode lưu trong hồ sơ triage được phép; file báo cáo cá nhân chỉ dùng số tổng hợp.
 
@@ -62,6 +68,10 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ:** [số checklist hoàn thành]/[tổng checklist] = [điền]%. Phân loại: [n]/8; phản biện: [n]/5.
+**Tiến độ checklist:** 0/18 mục = 0.0%. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
-**Vướng mắc / hỗ trợ cần thiết:** [vấn đề, người phối hợp, hạn xử lý].
+**Phân loại:** [n]/8 · **Phản biện:** [n]/5 · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
+
+**Vướng mắc hiện tại:** mẫu 40 chưa được chốt trong ket-qua/; Lượng cần tạo/đối chiếu trước khi điền ID thật. Ghi thêm vấn đề của phần việc mình tại đây: [điền].
+
+**Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.

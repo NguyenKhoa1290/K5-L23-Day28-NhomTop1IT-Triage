@@ -1,28 +1,34 @@
 # Công việc cá nhân — Nguyễn Đăng Khoa
 
-- **Họ và tên:** Nguyễn Đăng Khoa
-- **Mã sinh viên:** 2A202603168
-- **Vai trò:** Nhóm trưởng — Điều phối
-- **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** 168.
-- **Ngày thực hiện / cập nhật:** 15/12/2026 (GMT+7).
-- **Sản phẩm phụ trách:** TEAM.md; kiểm hồ sơ và mốc nộp/tag.
-- [Phân công chung](../TEAM.md) · [Báo cáo cá nhân](../report/team/2A202603168_NguyenDangKhoa.md) · [Tiến độ nhóm](README.md).
+- **Họ và tên:** Nguyễn Đăng Khoa · **MSSV:** 2A202603168.
+- **Vai trò:** Nhóm trưởng — Điều phối · **Nhóm:** Top1IT (tạm theo tên thư mục) · **Mã nhóm:** **168**.
+- **Cập nhật kế hoạch:** 15/12/2026 (GMT+7). Mốc phút tính từ giờ bắt đầu lab do nhóm xác nhận.
+- **Đầu vào:** student_pack/ · **Công cụ:** error_triage.html và python -m evalkit.
+- **Sản phẩm phụ trách:** TEAM.md; kiểm tiến độ/hồ sơ, mốc fixes-d28 và nop-d28.
+- [Phân công nhóm](../TEAM.md) · [Tiến độ nhóm](README.md) · [Báo cáo cá nhân](../report/team/2A202603168_NguyenDangKhoa.md) · [Kiểm tra đầu vào](student_pack_review.md).
 
-Đây là kế hoạch theo dõi công việc. Đổi `- [ ]` thành `- [x]` khi hoàn thành và kiểm chứng; trong bảng đổi `[ ]` thành `[x]`. Tiến độ = số mục checklist hoàn thành / tổng mục checklist × 100%; các dòng bảng là chi tiết, không cộng lặp vào tổng checklist.
+## Bắt đầu từ đâu
+
+**Chốt giờ bắt đầu và tiến độ bàn giao; phối hợp Lượng tạo mẫu 168, sau đó nhận episode 09–16 và phản biện 17–21.**
+
+student_pack đã qua kiểm thiết lập và tái lập số liệu. Không tiếp tục tự gán Data-VF hoặc làm job CVAT 68 cho bài này. Bảng tên class Ngày 24 chưa có: dùng mã class có sẵn để phân tích, không tự đặt ý nghĩa hay sửa class dựa trên suy đoán.
+
+Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episode phản biện**. Số thứ tự là vị trí trong cùng mẫu 40, không phải ID hoặc số frame. Việc kiểm môi trường trước đây không xác nhận mỗi thành viên đã hoàn thành phần chuyên môn.
 
 ## 1. Checklist theo vai trò
 
-- [x] Đọc README.md, TEAM.md, SUBMISSION.md, CHECKPOINTS.md, RUBRIC.md; xác nhận phần việc điều phối theo yêu cầu bắt đầu của Nguyễn Đăng Khoa.
-- [ ] Phút 0–10: xác nhận tên, mã nhóm và vai trò với cả nhóm; cập nhật TEAM.md; kiểm thiết lập.
-- [ ] Theo dõi các mốc 10/30/45/90/110/135; nhận bàn giao, xử lý vướng mắc và nhắc quy định dữ liệu.
-- [ ] Trước phút 90: kiểm đủ 40 episode đúng mẫu, bằng chứng có số 40/40 và mỗi người phản biện ít nhất 5 episode.
-- [ ] Trước phút 110: kiểm quyền đọc repo của coach theo phương án lớp xác nhận; rà fixes.csv hợp lệ và không quá 30 thao tác.
-- [ ] Phút 110: theo SUBMISSION.md, kiểm danh sách stage, commit fixes.csv trên nhánh nộp, tạo/push tag fixes-d28 và kiểm trên remote.
-- [ ] Phút 135: kiểm đủ hồ sơ T1–T6 và 5 báo cáo cá nhân; theo SUBMISSION.md commit hồ sơ, tạo/push tag nop-d28, push nhánh nộp và kiểm trên remote.
+- [x] Đọc README.md, TEAM.md, SUBMISSION.md, CHECKPOINTS.md, RUBRIC.md; xác nhận phần việc điều phối theo yêu cầu của Nguyễn Đăng Khoa.
+- [x] Đã xác nhận mã 168, kiểm student_pack đạt và chuyển nhóm khỏi quy trình gán VF; minh chứng tại student_pack_review.md. Việc chuẩn bị có hỗ trợ AI.
+- [ ] T1 · trước phút 10: xác nhận tên nhóm, phân công và giờ bắt đầu với cả nhóm; cập nhật TEAM.md. Ngày cập nhật tài liệu không phải giờ bắt đầu lab.
+- [ ] Cả buổi: theo dõi bàn giao của Hùng → Lượng → Toàn → Thắng; ghi vướng mắc và bảo đảm mỗi người dùng cùng bản mẫu 168.
+- [ ] T4 · trước phút 90: kiểm Lượng hợp nhất đúng 40 episode, đúng mẫu, bằng chứng có số 40/40; đủ nhật ký ít nhất 5 phản biện/người và các bất đồng đã được xử lý.
+- [ ] T5 · trước phút 110: kiểm coach đọc được repo theo quy định lớp; nhận fixes.csv từ Toàn, rà tối đa 30 thao tác, không có lỗi định dạng và có căn cứ sửa.
+- [ ] T5 · phút 110: theo SUBMISSION.md, kiểm danh sách stage, commit fixes.csv trên nhánh nộp, tạo/push tag fixes-d28 và kiểm tag trên remote khi thực hiện nộp.
+- [ ] T6 · phút 135: kiểm đủ T1–T6, 5 báo cáo cá nhân và PDF; theo SUBMISSION.md commit hồ sơ, tạo/push tag nop-d28, push nhánh nộp và kiểm trên remote khi thực hiện nộp.
 
 ## 2. Phân loại 8 episode — phút 45–90
 
-- [ ] Nhận episode thứ tự **09–16** từ cùng bản sample40.json, điền ID thật vào bảng.
+- [ ] Nhận episode thứ tự **09–16** từ cùng bản ket-qua/sample40.json đã chốt theo mã 168, điền ID thật vào bảng.
 - [ ] Kiểm đủ 8 episode: xem các frame liên quan, nhãn, v1/v2, LiDAR; có mã MDL/LBL/SNS/PRC và bằng chứng ít nhất một con số cho mỗi episode.
 - [ ] Trường hợp chưa chắc chắn: ghi mã tạm, giả thuyết còn lại và phép đo phân biệt; trao đổi với Lượng.
 - [ ] Xuất phần triage, bàn giao cho Lượng trước phút 90; nhận phản biện và xác nhận phần đã thống nhất.
@@ -63,12 +69,10 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ:** 1/18 mục checklist = 5,6%. Phân loại: 0/8; phản biện: 0/5. Mục T1 chưa hoàn tất vì đầu vào đánh giá chưa sẵn sàng và chưa xác nhận phân công cả nhóm.
+**Tiến độ checklist:** 2/19 mục = 10.5%. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
-**Vướng mắc / hỗ trợ cần thiết:** đã xác nhận dùng Data-VF theo thầy; cần xác định nguồn nhãn/dự đoán và cách chuẩn bị đầu vào đánh giá, chưa thể lấy mẫu/đo/triage. Mã 168 đã được xác nhận. Chi tiết kiểm tra và việc tiếp theo: [Nhật ký kiểm tra ban đầu](168_setup_status.md).
+**Phân loại:** [n]/8 · **Phản biện:** [n]/5 · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
 
-**Cập nhật dữ liệu:** đã kiểm kê nguồn VF tại [vf_inventory.md](vf_inventory.md); chưa phân loại episode hoặc suy kết quả từ dữ liệu thô.
+**Vướng mắc hiện tại:** mẫu 40 chưa được chốt trong ket-qua/; Lượng cần tạo/đối chiếu trước khi điền ID thật. Ghi thêm vấn đề của phần việc mình tại đây: [điền].
 
-## 6. Chuẩn bị tự gán nhãn VF
-
-Nhóm trưởng xác nhận tự gán nhãn Data-VF. Xem [kế hoạch và checklist gán nhãn](manual_annotation.md). Đã tạo manifest 300 frame tại `local/annotation/frame_manifest.csv`; chưa có nhãn. Phần sequence_02 cho Khoa là đề xuất, chờ thống nhất phân công.
+**Quy tắc lưu và bàn giao:** mỗi người dùng trình duyệt/profile riêng với cùng mã 168; xuất phần triage của mình thường xuyên vì dữ liệu nhập được lưu localStorage. Giữ bản xuất tạm trong local/ để tránh ghi đè bản nhóm. Chỉ Lượng hợp nhất triage cuối, Toàn giữ fixes cuối, Thắng giữ báo cáo cuối. Không tải student_pack, ảnh, nhãn hoặc dữ liệu chi tiết lên dịch vụ bên ngoài.

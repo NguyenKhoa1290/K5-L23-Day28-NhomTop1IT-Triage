@@ -25,6 +25,12 @@
 - Dùng một mã nhóm được nhóm xác nhận cho evalkit và giao diện; không tự điền mã còn trống, đổi mã hay lấy mẫu lại giữa chừng.
 - Chia episode theo TEAM.md trên cùng bản sample40.json; số thứ tự trong mẫu không phải ID episode.
 
+## Nguồn dữ liệu đã xác nhận
+
+- Dùng student_pack/ cho Day28; đã qua check_setup.py và tái lập khớp số công bố. Xem work/student_pack_review.md.
+- Không giao thêm việc gán nhãn VF/task CVAT 68 cho bài này. Các kế hoạch VF trước đó chỉ là lịch sử; không tự xóa dữ liệu hoặc task cũ.
+- Dùng mã nhóm 168; bảng tên class Ngày 24 vẫn chưa có, không tự đặt ý nghĩa cho class số.
+
 ## Chuyên môn và dữ liệu
 
 - Tái lập v1/v2 theo sequence và gộp; tỉ lệ có tử số/mẫu số; IDSW/Frag có số đếm và cách đếm.

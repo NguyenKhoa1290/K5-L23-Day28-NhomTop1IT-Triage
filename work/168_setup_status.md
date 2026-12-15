@@ -1,5 +1,8 @@
 # Kiểm tra ban đầu — Nguyễn Đăng Khoa
 
+> **Cập nhật 15/12/2026:** student_pack đã được kiểm hợp lệ. Bỏ bước tự gán nhãn VF khỏi quy trình Day28; nội dung dưới đây là lịch sử. Xem [kết luận nguồn dữ liệu](student_pack_review.md).
+
+
 Ngày kiểm tra: 15/12/2026 (GMT+7). Đây là ngày kiểm tra, không phải giờ bắt đầu buổi lab.
 
 ## Quyết định đã xác nhận
