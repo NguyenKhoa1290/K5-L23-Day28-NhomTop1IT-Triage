@@ -19,9 +19,9 @@ Mỗi thành viên vẫn có **8 episode phân loại** và **ít nhất 5 episo
 
 - [ ] Đọc nguồn yêu cầu và xác nhận phần việc tại TEAM.md; dùng student_pack/ và mã nhóm 168.
 - [x] T2 · trước phút 30: kiểm lại số đã tái lập trong student_pack_review.md, chạy hai lệnh metrics khi cần xác minh; ghi nguyên lệnh, IoU, cách khớp, cách gộp và cách đếm IDSW.
-- [ ] T2 · trước phút 30: hoàn thiện ket-qua/metrics_repro.md từ templates/metrics_repro.md; đủ v1/v2, 5 sequence và gộp, tỉ lệ có tử số/mẫu số, số đếm IDSW/Frag và đối chiếu công bố. Bàn giao cho Khoa và Thắng.
-- [ ] T3 · trước phút 45: hoàn thiện ket-qua/slices.md từ mẫu; ít nhất 4 lát, cùng điều kiện lọc nhãn v1/v2; mỗi recall có a/b; ghi ít mẫu khi mẫu số dưới 30.
-- [ ] T3 · trước phút 45: phân tích vị trí đầu/giữa/cuối sequence và khoảng đứt; chỉ ra lát làm thay đổi kết luận và lát thấp ở cả hai bản. Chuyển phát hiện cho Lượng và Thắng.
+- [x] T2 · trước phút 30: hoàn thiện ket-qua/metrics_repro.md từ templates/metrics_repro.md; đủ v1/v2, 5 sequence và gộp, tỉ lệ có tử số/mẫu số, số đếm IDSW/Frag và đối chiếu công bố. Bàn giao cho Khoa và Thắng.
+- [x] T3 · trước phút 45: hoàn thiện ket-qua/slices.md từ mẫu; ít nhất 4 lát, cùng điều kiện lọc nhãn v1/v2; mỗi recall có a/b; ghi ít mẫu khi mẫu số dưới 30.
+- [x] T3 · trước phút 45: phân tích vị trí đầu/giữa/cuối sequence và khoảng đứt; chỉ ra lát làm thay đổi kết luận và lát thấp ở cả hai bản. Chuyển phát hiện cho Lượng và Thắng.
 - [ ] T6 · trước phút 135: tính recall có trọng số class dương; dùng cùng trọng số cho v1/v2, ghi lý do và tử số/mẫu số; bàn giao bảng so với recall thường cho Thắng, báo IDSW riêng.
 
 ## 2. Phân loại 8 episode — phút 45–90
@@ -46,16 +46,16 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 3. Phản biện chéo tối thiểu 5 episode
 
-- [ ] Kiểm độc lập episode thứ tự **09–13** do **Nguyễn Đăng Khoa** phụ trách; đối chiếu bằng chứng, mã nguyên nhân và giả thuyết khác.
-- [ ] Ghi đồng ý / cần sửa / chưa đủ chứng cứ; trao đổi và chốt xử lý cùng chủ sở hữu và Lượng trước phút 90.
+- [x] Kiểm độc lập episode thứ tự **09–13** do **Nguyễn Đăng Khoa** phụ trách; đối chiếu bằng chứng, mã nguyên nhân và giả thuyết khác.
+- [x] Ghi đồng ý / cần sửa / chưa đủ chứng cứ; trao đổi và chốt xử lý cùng chủ sở hữu và Lượng trước phút 90. Khoa chấp nhận 5/5 (commit 65ec711); vị trí 13 giữ LBL tạm, chưa sửa class.
 
 | STT mẫu | ID episode thật | Kết luận phản biện | Căn cứ số / phép đo cần thêm | Đã trao đổi, chốt xử lý |
 | --- | --- | --- | --- | --- |
-| 09 | 04-id-P20227-39 | Nháp: đồng ý MDL | Đo độc lập: P20227 theo nhãn 1361 (class 2, 6,7×2,4 m, chạy khoảng 22 m/frame) ở f36–38 với IoU 0,89–0,92, rồi ở f39 nhảy khoảng 22 m sang nhãn 1358 (class 1, 4,1×2,1 m, đứng gần 37 m), IoU 0,87; class và kích thước dự đoán đổi theo. Hai nhãn giữ vị trí ổn định, v1 không có episode id ở frame này. | [ ] |
-| 10 | 02-yaw-L1142-6 | Nháp: đồng ý MDL | Đo độc lập ở f6: yaw nhãn 186°; v1 dự đoán −171° (lệch khoảng 3°), v2 dự đoán 9° (lệch khoảng 177°); IoU 0,80, 37 điểm, 30,9 m. Yaw nhãn f4–7 ổn định (nhảy tối đa 8,7°). Cùng kiểu với 05-yaw-L1184-6 (class 4, v2 lật hướng). | [ ] |
-| 11 | 03-id-L1334-48 | Nháp: đồng ý SNS | Bổ sung: L1334 ở góc khoảng −96°, nằm trong cung mất điểm của seq03 f43–50 (10–16/17–21 hộp nhãn mỗi frame có 0 điểm, góc từ −176° đến −66°); 0 điểm ở f45–50, hồi 25 điểm ở f51; v1 cũng đổi ID ở f48. Cùng cơ chế với 03-id-L1329-51. | [ ] |
-| 12 | 04-id-L1183-25 | Nháp: đồng ý SNS | Bổ sung: L1183 (xe chạy 9,97 m/s) ở góc khoảng 99°, nằm trong cung mất điểm của seq04 f10–24 (8–28 hộp nhãn mỗi frame có 0 điểm, góc khoảng 11°–113°); 0 điểm ở f22–24, hồi 153 điểm ở f25; v1 cũng đổi ID ở f21 và f25. | [ ] |
-| 13 | 01-cls-L1116-0 | Nháp: đồng ý LBL (mã tạm) | Bổ sung tính nhất quán nhãn, không dựa vào dự đoán: L1116 có kích thước trung vị 4,19×1,80×1,46 m; trong toàn bộ dữ liệu, 17/222 hộp class 2 có l ≤ 4,8 m và h ≤ 1,6 m (tính cả các frame của chính L1116), so với 3.342/4.597 hộp class 1. Chiều cao class 2 ở phân vị 10 là 1,83 m. Ứng viên set_class 2→1 cho Toàn, vẫn chờ nguồn class chính thức. | [ ] |
+| 09 | 04-id-P20227-39 | đồng ý MDL | Đo độc lập: P20227 theo nhãn 1361 (class 2, 6,7×2,4 m, chạy khoảng 22 m/frame) ở f36–38 với IoU 0,89–0,92, rồi ở f39 nhảy khoảng 22 m sang nhãn 1358 (class 1, 4,1×2,1 m, đứng gần 37 m), IoU 0,87; class và kích thước dự đoán đổi theo. Hai nhãn giữ vị trí ổn định, v1 không có episode id ở frame này. | [x] Khoa chấp nhận, commit 65ec711 |
+| 10 | 02-yaw-L1142-6 | đồng ý MDL | Đo độc lập ở f6: yaw nhãn 186°; v1 dự đoán −171° (lệch khoảng 3°), v2 dự đoán 9° (lệch khoảng 177°); IoU 0,80, 37 điểm, 30,9 m. Yaw nhãn f4–7 ổn định (nhảy tối đa 8,7°). Cùng kiểu với 05-yaw-L1184-6 (class 4, v2 lật hướng). | [x] Khoa chấp nhận, commit 65ec711 |
+| 11 | 03-id-L1334-48 | đồng ý SNS | Bổ sung: L1334 ở góc khoảng −96°, nằm trong cung mất điểm của seq03 f43–50 (10–16/17–21 hộp nhãn mỗi frame có 0 điểm, góc từ −176° đến −66°); 0 điểm ở f45–50, hồi 25 điểm ở f51; v1 cũng đổi ID ở f48. Cùng cơ chế với 03-id-L1329-51. | [x] Khoa chấp nhận, commit 65ec711 |
+| 12 | 04-id-L1183-25 | đồng ý SNS | Bổ sung: L1183 (xe chạy 9,97 m/s) ở góc khoảng 99°, nằm trong cung mất điểm của seq04 f10–24 (8–28 hộp nhãn mỗi frame có 0 điểm, góc khoảng 11°–113°); 0 điểm ở f22–24, hồi 153 điểm ở f25; v1 cũng đổi ID ở f21 và f25. | [x] Khoa chấp nhận, commit 65ec711 |
+| 13 | 01-cls-L1116-0 | đồng ý LBL (mã tạm) | Bổ sung tính nhất quán nhãn, không dựa vào dự đoán: L1116 có kích thước trung vị 4,19×1,80×1,46 m; trong toàn bộ dữ liệu, 17/222 hộp class 2 có l ≤ 4,8 m và h ≤ 1,6 m (tính cả các frame của chính L1116), so với 3.342/4.597 hộp class 1. Chiều cao class 2 ở phân vị 10 là 1,83 m. Ứng viên set_class 2→1 cho Toàn, vẫn chờ nguồn class chính thức. | [x] Khoa chấp nhận, commit 65ec711 |
 
 ## 4. Bàn giao và hoàn tất
 
@@ -67,9 +67,9 @@ Số thứ tự là vị trí trong mẫu, không phải ID. Chi tiết theo epi
 
 ## 5. Tổng hợp tiến độ và vướng mắc
 
-**Tiến độ checklist:** 1/17 mục = 5,9%. Đã có bản nháp ket-qua/metrics_repro.md và ket-qua/slices.md (15/12/2026), chưa bàn giao cho Khoa/Thắng/Lượng. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
+**Tiến độ checklist:** 6/17 mục = 35,3%. metrics_repro.md và slices.md đã push (c10c437, fd090a8, cffed71) và được Khoa kiểm độc lập đạt (work/2A202603168_coordinator_audit.md); phản biện 09–13 được Khoa chấp nhận (65ec711). Recall có trọng số đã được Khoa tính lại khớp, nhưng lý do chọn trọng số chưa chốt nên chưa tick. Đây là trạng thái có minh chứng trong phiên làm việc; thành viên cập nhật sau khi thực hiện. Bảng episode là chi tiết, không cộng lặp vào số mục checklist.
 
-**Phân loại:** [n]/8 · **Phản biện:** [n]/5 · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
+**Phân loại:** 8/8 bản nháp, chờ xuất từ error_triage.html gửi Lượng · **Phản biện:** 5/5 đã chốt · **Bàn giao gần nhất:** [người nhận / file / thời điểm].
 
 **Vướng mắc hiện tại:** mẫu 40 chưa được chốt trong ket-qua/; Lượng cần tạo/đối chiếu trước khi điền ID thật. Ghi thêm vấn đề của phần việc mình tại đây: [điền].
 
